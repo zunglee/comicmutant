@@ -88,3 +88,7 @@ Rulings below were decided by engineering under owner delegation (memory: delega
 Result 2026-12-03: 295 images for 220 of 260 Hindu figures (all 67 deities but Gayatri), 363 wonders
 (67 deities + 10 themes). Four critics opened every source of the first 60 figure files and the themes;
 scores before fixes: accuracy 6-7, astonishment 5, respect 7-8, kids 6-8. Fixes applied; not re-scored.
+
+Re-score 2026-12-03 (two fresh rounds, all sources opened). Before the last fixes: accuracy 8, respect 8-9,
+kids 7-8, astonishment 6.2-7.2 (mean about 6.8; target 8 not met). After that round 34 were cut and 34 reworded
+or retitled; 291 remain (minimum 3 per figure), not scored again.

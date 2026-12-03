@@ -21,7 +21,7 @@ export type Wonder = z.infer<typeof Wonder>;
 
 export const FigureWonders = z.object({
   slug: z.string(),
-  wonders: z.array(Wonder).min(4).max(6),
+  wonders: z.array(Wonder).min(3).max(6),
 });
 export type FigureWonders = z.infer<typeof FigureWonders>;
 
