@@ -85,7 +85,7 @@ export function shouldRevalidate({
   formAction,
   defaultShouldRevalidate,
 }: ShouldRevalidateFunctionArgs) {
-  if (formAction === '/api/react' || formAction === '/api/report') return false;
+  if (formAction === '/api/report') return false;
   return defaultShouldRevalidate;
 }
 
