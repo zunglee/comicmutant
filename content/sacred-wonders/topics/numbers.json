@@ -1,0 +1,52 @@
+{
+  "id": "numbers",
+  "title": "Numbers, zero and early mathematics",
+  "intro": "Indian scholars worked out place value, zero, binary counting and infinite series. Here is the history, with its disputes.",
+  "wonders": [
+    {
+      "title": "The zero that got centuries younger",
+      "text": "A villager dug up the Bakhshali manuscript in a field in 1881. Its 70 birch-bark leaves use a dot as a placeholder zero. In 2017 tests on three leaves gave three different centuries, the oldest 224 to 383 CE, and scholars objected. In 2024 Oxford, which keeps it, revised the date to 799 to 1102 CE.",
+      "source": "https://en.wikipedia.org/wiki/Bakhshali_manuscript"
+    },
+    {
+      "title": "A garden of garlands that recorded a zero",
+      "text": "A stone tablet from Gwalior dated 876 CE records a garden of 187 by 270 hastas, big enough to give 50 garlands a day to the local temple. The 270 and 50 look almost as we write them today, with a smaller, slightly raised 0. Historians call it the first Indian zero whose date everyone accepts.",
+      "source": "https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/"
+    },
+    {
+      "title": "He wrote rules for zero, and got one wrong",
+      "text": "In 628 CE, at the age of 30, Brahmagupta wrote a book that is the earliest known to treat zero as a number in its own right. It says a negative plus zero is negative, and zero times anything is zero. It also says zero divided by zero is zero. Modern maths leaves division by zero undefined.",
+      "source": "https://en.wikipedia.org/wiki/Brahmagupta"
+    },
+    {
+      "title": "Counting poems the way computers count",
+      "text": "Pingala, around the 3rd or 2nd century BCE, studied rhythm in Sanskrit verse. His method lists every possible pattern of light and heavy syllables, which matches listing every row of 0s and 1s. The tradition's meru-prastara, a pyramid of numbers, is the one Europe later called Pascal's triangle.",
+      "source": "https://en.wikipedia.org/wiki/Pingala"
+    },
+    {
+      "title": "Geometry for building a falcon-shaped altar",
+      "text": "The Shulba Sutras, roughly from the first millennium BCE, are rope manuals for building fire altars, one of them shaped like a falcon. They use triangles such as 3, 4, 5 and state what we call the Pythagorean rule. They also give a value for the square root of 2 equal to 577/408, or 1.4142.",
+      "source": "https://en.wikipedia.org/wiki/Shulba_Sutras"
+    },
+    {
+      "title": "Pi to eleven places around 1400",
+      "text": "Madhava of Sangamagrama, in Kerala, found infinite series for sine, cosine and arctangent around 1400, over two hundred years before they were rediscovered in Europe. With 21 terms of one series he could reach pi as 3.14159265359. All his mathematical writings are lost. We know of them through his followers.",
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/"
+    },
+    {
+      "title": "A book of proofs two centuries before calculus",
+      "text": "Around 1530 Jyeshtadeva wrote the Yuktibhasha in Malayalam. It proved series for sine, cosine and inverse tangent that an earlier book had only stated. The Kerala work came about two centuries before calculus was invented in Europe. The historian Victor Katz notes that it had not yet joined these ideas into calculus.",
+      "source": "https://en.wikipedia.org/wiki/Kerala_school_of_astronomy_and_mathematics"
+    },
+    {
+      "title": "Why Arabic numerals were called Indian arithmetic",
+      "text": "Al-Khwarizmi wrote about calculating with Hindu numerals around 825 CE, and medieval Arabs called the system al-hisab al-hindi, Indian arithmetic. Europeans met the digits by the Codex Vigilanus of 976, yet later called them Arabic. Adam Ries's 1522 book helped ordinary traders learn them.",
+      "source": "https://en.wikipedia.org/wiki/Hindu%E2%80%93Arabic_numeral_system"
+    },
+    {
+      "title": "Pi as 3.1416 and a sine table in 499 CE",
+      "text": "Aryabhata gave pi as 3.1416, accurate to about two parts in a million. He also made sine tables at 3.75-degree steps, correct to four decimal places. He wrote that he was 23 in 499 CE. His Aryabhatiya has 108 verses plus 13 introductory ones.",
+      "source": "https://en.wikipedia.org/wiki/Aryabhata"
+    }
+  ]
+}

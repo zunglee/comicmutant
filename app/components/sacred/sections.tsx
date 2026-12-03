@@ -269,13 +269,15 @@ export function ChipRow({
   );
 }
 
-export function Respect() {
+export function Respect({ images = false }: { images?: boolean }) {
   return (
     <p className="panel p-4 text-muted text-sm">
       This page tells what the tradition says, in our own words, and links its sources. Where
-      tellings differ we name them and never rank them. We show no pictures of deities, Gurus or
-      saints: the pattern above is an original, generic design. If something here is wrong, the
-      sources are linked so it can be checked and corrected.
+      tellings differ we name them and never rank them.{' '}
+      {images
+        ? 'The images are traditional art and photographs shared under free licences on Wikimedia Commons; each artist or source is credited.'
+        : 'We show no picture here: the pattern above is an original, generic design.'}{' '}
+      If something here is wrong, the sources are linked so it can be checked and corrected.
     </p>
   );
 }

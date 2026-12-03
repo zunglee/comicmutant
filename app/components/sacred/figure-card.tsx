@@ -6,6 +6,7 @@
  */
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router';
+import { ArtThumb } from './art';
 import { SymbolArt } from './symbol-art';
 import { groupLabel, type SacredCardData } from './types';
 import { UNNUMBERED } from './unnumbered';
@@ -81,7 +82,11 @@ export function FigureCard({
           )}
           <button ref={front} type="button" className="sc-hit" onClick={() => flip(true)}>
             <span className="sc-art">
-              <SymbolArt symbol={card.symbol} c1={c1} c2={c2} live={false} />
+              {card.art ? (
+                <ArtThumb art={card.art} priority={priority} />
+              ) : (
+                <SymbolArt symbol={card.symbol} c1={c1} c2={c2} live={false} />
+              )}
             </span>
             <span className="sc-name">{card.name}</span>
             {card.native && (

@@ -1,0 +1,42 @@
+{
+  "id": "cosmos",
+  "title": "Time, creation and the sky",
+  "intro": "Old Indian texts imagine huge spans of time, ask big questions about the start of everything, and track the Moon with care.",
+  "wonders": [
+    {
+      "title": "A creation hymn that ends with a question",
+      "text": "Rigveda 10.129 has only seven verses. It asks when and how the world began, and who really knows. It closes by wondering whether even the highest overseer knows. Carl Sagan quoted it in Cosmos as an example of humble, questioning thought in India.",
+      "source": "https://en.wikipedia.org/wiki/Nasadiya_Sukta"
+    },
+    {
+      "title": "A calendar that adds a whole extra month",
+      "text": "Twelve Moon months make only about 354 days, so a calendar of Moon months would drift through the seasons. The Hindu calendar keeps its Moon months whole and instead adds an entire extra month, about once every 32 to 33 months, so that festivals and farm rituals stay in the right season.",
+      "source": "https://en.wikipedia.org/wiki/Hindu_calendar"
+    },
+    {
+      "title": "A star map cut into 27 equal slices",
+      "text": "Nakshatras divide the Moon's path in the sky into 27 equal parts, each 13 degrees 20 minutes wide. Older lists, such as the Atharvaveda's, had 28. The Vedic count began at Krittika, the Pleiades. Some have argued that those stars may have marked the start of the year when the Vedas were compiled.",
+      "source": "https://en.wikipedia.org/wiki/Nakshatra"
+    },
+    {
+      "title": "A 210-day calendar with ten weeks running at once",
+      "text": "The Balinese Pawukon is a Hindu-rooted calendar of 210 days. Ten weeks, from one day long to ten days long, run together. They all start on the first day of the cycle. Special days come from pairing weeks, such as the five-day and seven-day weeks.",
+      "source": "https://en.wikipedia.org/wiki/Pawukon_calendar"
+    },
+    {
+      "title": "A sundial so big you can watch its shadow crawl",
+      "text": "The Samrat Yantra in Jaipur is about 27 metres tall, one of the largest sundials in the world. Its shadow moves about 1 mm every second, roughly a hand's breadth each minute, so you can see it move. It is said to tell the time to within about two seconds. Sawai Jai Singh's observatory of 19 instruments was completed in 1734.",
+      "source": "https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur"
+    },
+    {
+      "title": "A 5th-century scholar who wrote that Earth turns",
+      "text": "Aryabhata, born in 476 CE, stated that the Earth is round and spins daily, which explains why the stars appear to move. His year length of 365.25858 days is only about three minutes and twenty seconds above the modern value. His work reached Arabic in about 820 CE.",
+      "source": "https://en.wikipedia.org/wiki/Aryabhata"
+    },
+    {
+      "title": "A Kerala astronomer put the planets around the Sun",
+      "text": "Nilakantha Somayaji, born in 1444 in Kerala, wrote about a sky in which Mercury, Venus, Mars, Jupiter and Saturn circle the Sun, while the Sun circles the Earth. It is similar to the system Tycho Brahe proposed in the late 16th century. Nilakantha also finished a major astronomy book, the Tantrasamgraha, around 1500.",
+      "source": "https://en.wikipedia.org/wiki/Nilakantha_Somayaji"
+    }
+  ]
+}

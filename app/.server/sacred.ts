@@ -9,6 +9,7 @@ import { z } from 'zod';
 import type { SacredCardData } from '~/components/sacred/types';
 import { TRADITION_LOOK } from '~/components/sacred/types';
 import { Figure, GROUP_TABLE, SACRED_GROUPS, TRADITIONS } from '~/lib/sacred-schema';
+import { FigureWonders, SacredArtFile, TopicWonders } from '~/lib/wonders-schema';
 
 export const RosterRow = z.object({
   slug: z.string(),
@@ -43,6 +44,7 @@ export function toCard(f: Figure): SacredCardData {
     symbol: f.symbol,
     palette: f.palette,
     ready: true,
+    art: thumbOf(f.slug),
     facts: topFacts(f).map(({ text }) => ({ text: clip(text, 130) })),
   };
 }
@@ -60,6 +62,16 @@ export function pendingCard(r: RosterRow): SacredCardData {
     ready: false,
     facts: [],
   };
+}
+
+const artFile = import.meta.glob('/content/sacred-art.json', { eager: true, import: 'default' });
+const art = Object.values(artFile).map((v) => SacredArtFile.parse(v))[0] ?? {};
+/** Artworks of a Hindu figure, portrait first. Other traditions never have one (S20). */
+export const artOf = (slug: string) => art[slug] ?? [];
+/** Small portrait for cards and tiles. */
+export function thumbOf(slug: string) {
+  const a = artOf(slug)[0];
+  return a ? { file: a.file, wide: a.w > a.h } : undefined;
 }
 
 export interface SacredStore {
@@ -190,3 +202,48 @@ export const cardsBy = store.cardsBy;
 export const searchFigures = store.search;
 export const figureOfTheDay = store.figureOfTheDay;
 export const groupsOf = (tradition: string) => GROUP_TABLE.filter((g) => g.tradition === tradition);
+
+// ── astonishing things (S21) ─────────────────────────────────────────────────────────
+const figureWonders = new Map(
+  load(
+    import.meta.glob('/content/sacred-wonders/figures/*.json', { eager: true, import: 'default' }),
+    (v) => FigureWonders.parse(v),
+    'wonders',
+  ).map((w) => [w.slug, w.wonders]),
+);
+export const wondersOf = (slug: string) => figureWonders.get(slug) ?? [];
+
+const TOPIC_ORDER = [
+  'temples',
+  'cosmos',
+  'sound',
+  'numbers',
+  'mind',
+  'festivals',
+  'world',
+  'nature',
+  'symbols',
+  'texts',
+];
+export const wonderTopics = load(
+  import.meta.glob('/content/sacred-wonders/topics/*.json', { eager: true, import: 'default' }),
+  (v) => TopicWonders.parse(v),
+  'wonder topic',
+).sort((a, b) => TOPIC_ORDER.indexOf(a.id) - TOPIC_ORDER.indexOf(b.id));
+
+/** Figures that have wonders, with a portrait when there is one, for the wonders page. */
+export const wonderFigures = () =>
+  store.allFigures.flatMap((f) => {
+    const first = wondersOf(f.slug)[0];
+    return first
+      ? [
+          {
+            slug: f.slug,
+            name: f.name,
+            art: thumbOf(f.slug),
+            title: first.title,
+            count: wondersOf(f.slug).length,
+          },
+        ]
+      : [];
+  });

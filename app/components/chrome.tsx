@@ -521,6 +521,7 @@ export function SacredWordmark({ className = '' }: { className?: string }) {
 
 const SACRED_LINKS = [
   ...TRADITION_TABLE.map((t) => ({ to: `/sacred/${t.id}`, label: t.label })),
+  { to: '/sacred/wonders', label: 'Wonders' },
   { to: '/sacred/learn', label: 'Learn' },
 ];
 
@@ -633,9 +634,9 @@ function SacredFooter() {
           <SacredWordmark />
           <p className="max-w-md text-sm">
             Sacred India shares what each tradition says, in our own words, with sources. Where
-            tellings differ we name them and never rank them. There are no pictures of deities,
-            Gurus or saints here: the cards use plain, original patterns. An unofficial,
-            non-commercial project.
+            tellings differ we name them and never rank them. Hindu figures appear in credited
+            traditional art from Wikimedia Commons; other cards use plain, original patterns. An
+            unofficial, non-commercial project.
           </p>
         </div>
         <nav aria-label="Footer" className="grid grid-cols-2 content-start gap-2 text-sm">

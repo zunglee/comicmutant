@@ -73,6 +73,9 @@ export default function SacredHub({ loaderData: d }: Route.ComponentProps) {
           style={{ '--d': '0.15s' } as React.CSSProperties}
         >
           <SearchBox q={d.q} />
+          <Link to="/sacred/wonders" className="btn btn-c3">
+            Astonishing things about Hinduism
+          </Link>
           <Link to="/sacred/learn" className="btn">
             Learn and play, gently
           </Link>

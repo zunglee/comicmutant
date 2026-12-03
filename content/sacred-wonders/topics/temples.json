@@ -1,0 +1,42 @@
+{
+  "id": "temples",
+  "title": "Temple engineering and architecture",
+  "intro": "Builders in India and Southeast Asia carved hills, floated bricks and raised fallen temples again. Here are some feats you can still see.",
+  "wonders": [
+    {
+      "title": "A temple cut from the top of a rock down",
+      "text": "The Kailasa temple at Ellora is credited to the Rashtrakuta king Krishna I in the 8th century. Carvers began at the top of a sloping rock face and cut downward, so the whole temple is one piece of rock. One scholar estimated that 250 workers could finish it in about five and a half years.",
+      "source": "https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora"
+    },
+    {
+      "title": "Bricks light enough to float on water",
+      "text": "The tower of the Ramappa temple in Telangana is made of clay bricks full of tiny holes. They weigh about 0.9 grams per cubic centimetre, while an ordinary brick weighs about 2.2, so they can float on water. The clay was mixed with resins that turned to vapour in the kiln. Light bricks made the tower lighter.",
+      "source": "https://en.wikipedia.org/wiki/Ramappa_Temple"
+    },
+    {
+      "title": "A sand cushion under a temple for earthquakes",
+      "text": "Ramappa's builders dug a foundation pit about three metres deep and filled it with sand. The floor slabs rest on this layer. The design is thought to soak up shaking from earthquakes. UNESCO added the temple to its World Heritage list on 25 July 2021.",
+      "source": "https://en.wikipedia.org/wiki/Ramappa_Temple"
+    },
+    {
+      "title": "A step well buried under river silt for centuries",
+      "text": "Rani ki Vav in Gujarat is a stepwell about 65 metres long and 28 metres deep, with over 500 main sculptures. Floods of the Saraswati river silted it over, and it lay hidden for more than six centuries. It now appears on the back of the Indian 100-rupee note.",
+      "source": "https://en.wikipedia.org/wiki/Rani_ki_vav"
+    },
+    {
+      "title": "A hall of 56 stone beams that sound like music",
+      "text": "A hall in the Vitthala temple at Hampi has 56 carved stone beams of different diameters, shapes, lengths and finishes, and they give musical sounds when struck. Local tradition says the hall was used for public music and dance. In the courtyard, a shrine to Garuda is built as a stone chariot.",
+      "source": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Hampi"
+    },
+    {
+      "title": "A Hindu temple in Java rebuilt stone by stone",
+      "text": "Prambanan in Indonesia was built in the 9th century and once had 240 structures. A 16th-century earthquake brought the temples down. Rebuilding began in 1918 and used the original stones where possible. The main Shiva temple was completed in 1953, and work on the smaller shrines goes on.",
+      "source": "https://en.wikipedia.org/wiki/Prambanan"
+    },
+    {
+      "title": "A giant temple with no steel, built in five years",
+      "text": "Swaminarayan Akshardham in Delhi was built without iron or steel supports, following traditional texts. About 7,000 carvers and 3,000 volunteers took part, and it opened two days short of five years after work began. Its base is a row of 148 life-sized stone elephants weighing 3,000 tons in all.",
+      "source": "https://en.wikipedia.org/wiki/Swaminarayan_Akshardham_(Delhi)"
+    }
+  ]
+}

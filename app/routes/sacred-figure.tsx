@@ -10,16 +10,18 @@ import {
   pollView,
   voterOf,
 } from '~/.server/polls';
-import { getFigure, getRosterRow, pendingCard, toCard } from '~/.server/sacred';
+import { artOf, getFigure, getRosterRow, pendingCard, toCard, wondersOf } from '~/.server/sacred';
 import { FactDeck } from '~/components/learn/fact-deck';
 import { MiniQuiz } from '~/components/learn/mini-quiz';
 import { PollCard } from '~/components/learn/poll-card';
 import { StoryWalk } from '~/components/learn/story-walk';
+import { ArtGallery, HeroArt } from '~/components/sacred/art';
 import { CardGrid } from '~/components/sacred/figure-card';
 import { SACRED_FONT_LINKS } from '~/components/sacred/fonts';
 import { ChipRow, Respect, Reveal, SectionTitle } from '~/components/sacred/sections';
 import { SymbolArt } from '~/components/sacred/symbol-art';
 import { groupLabel, traditionLabel } from '~/components/sacred/types';
+import { WonderList } from '~/components/sacred/wonders';
 import type { Route } from './+types/sacred-figure';
 
 export async function loader({ params, request }: Route.LoaderArgs) {
@@ -36,6 +38,8 @@ export async function loader({ params, request }: Route.LoaderArgs) {
       counts: {},
       mine: {},
       poll: null,
+      art: [],
+      wonders: [],
     };
   }
   const known = (slug: string) => !!getRosterRow(slug);
@@ -65,6 +69,8 @@ export async function loader({ params, request }: Route.LoaderArgs) {
       mine: await myFactReactions(target, voter, sql),
       poll: pick ? await pollView(pick.id, voter, sql) : null,
       related,
+      art: artOf(f.slug),
+      wonders: wondersOf(f.slug),
       family: Object.fromEntries(
         f.family.flatMap((r) => (r.slug ? [[r.slug, known(r.slug)]] : [])),
       ),
@@ -126,6 +132,7 @@ export default function SacredFigure({ loaderData: d }: Route.ComponentProps) {
     );
   }
   const { c1, c2 } = f.palette;
+  const portrait = d.art[0];
   const sources = Object.entries(f.sources);
   return (
     <article
@@ -151,14 +158,18 @@ export default function SacredFigure({ loaderData: d }: Route.ComponentProps) {
       </nav>
 
       <header className="sacred-hero mt-4">
-        <div className="size-44 flex-none sm:size-56">
-          <SymbolArt
-            symbol={f.symbol}
-            c1={c1}
-            c2={c2}
-            label={`Abstract ${f.symbol} pattern for ${f.name}`}
-          />
-        </div>
+        {portrait ? (
+          <HeroArt art={portrait} />
+        ) : (
+          <div className="size-44 flex-none sm:size-56">
+            <SymbolArt
+              symbol={f.symbol}
+              c1={c1}
+              c2={c2}
+              label={`Abstract ${f.symbol} pattern for ${f.name}`}
+            />
+          </div>
+        )}
         <div className="space-y-2">
           <h1 className="h-display sr-rise text-6xl sm:text-7xl">{f.name}</h1>
           {f.native && (
@@ -219,6 +230,31 @@ export default function SacredFigure({ loaderData: d }: Route.ComponentProps) {
           )}
         </Reveal>
       </section>
+
+      {d.wonders.length > 0 && (
+        <section id="wonders" aria-labelledby="won-h" className="mt-16">
+          <Reveal>
+            <SectionTitle id="won-h" kicker="Wait, really?" title="Astonishing things">
+              Tap a lamp to open it. Each one links to the page it came from.
+            </SectionTitle>
+          </Reveal>
+          <WonderList items={d.wonders} />
+          <p className="mt-5">
+            <Link to="/sacred/wonders" className="btn">
+              More wonders of Hinduism
+            </Link>
+          </p>
+        </section>
+      )}
+
+      {d.art.length > 1 && (
+        <section id="art" aria-labelledby="art-h" className="mt-16">
+          <Reveal>
+            <SectionTitle id="art-h" kicker="Through the centuries" title={`${f.name} in art`} />
+            <ArtGallery items={d.art} />
+          </Reveal>
+        </section>
+      )}
 
       <hr className="sacred-rule my-12" />
 
@@ -304,7 +340,7 @@ export default function SacredFigure({ loaderData: d }: Route.ComponentProps) {
             Each fact above also links to the page that supports it.
           </p>
           <div className="mt-6">
-            <Respect />
+            <Respect images={d.art.length > 0} />
           </div>
         </Reveal>
       </section>

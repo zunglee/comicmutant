@@ -1062,3 +1062,226 @@ nav[aria-label="Groups"] {
     scroll-snap-align: start;
   }
 }
+
+/* Deity art (S20): whole works in a slow halo; thumbs keep the top of the image, where the face is. */
+.art-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 12%;
+  border-radius: 50%;
+  border: 2px solid var(--sacred-gold);
+  transition: transform var(--dur-slow) var(--ease-out);
+}
+.art-thumb[data-wide] {
+  object-position: 50% 50%;
+}
+.sacred-card:hover .art-thumb,
+.won-deity:hover .art-thumb {
+  transform: scale(1.04);
+}
+.art-hero {
+  position: relative;
+  flex: none;
+  width: min(20rem, 72vw);
+  text-align: center;
+}
+.art-halo {
+  position: absolute;
+  inset: -12%;
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--sacred-gold) 45%, transparent),
+    transparent 66%
+  );
+  animation: sa-breathe 9s ease-in-out infinite;
+}
+.art-img {
+  position: relative;
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 30rem;
+  margin-inline: auto;
+  border-radius: var(--radius-m);
+  box-shadow: var(--sacred-soft);
+}
+.art-hero .art-img {
+  animation:
+    sr-rise var(--dur-slow) var(--ease-out) backwards,
+    art-drift 14s ease-in-out 2s infinite;
+}
+@keyframes art-drift {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+.art-hero figcaption,
+.art-grid figcaption {
+  position: relative;
+  margin-top: 0.6rem;
+}
+.art-credit {
+  font-size: 0.8rem;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.art-credit a {
+  text-decoration: underline;
+}
+.art-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(13rem, 100%), 1fr));
+  gap: 1.5rem;
+}
+.art-open {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 18rem;
+  cursor: zoom-in;
+}
+.art-open .art-img {
+  max-height: 18rem;
+  transition: transform var(--dur-slow) var(--ease-out);
+}
+.art-open:hover .art-img {
+  transform: scale(1.02);
+}
+.art-dialog {
+  margin: auto;
+  max-width: min(46rem, 94vw);
+  max-height: 94vh;
+  padding: 1rem;
+  border-radius: var(--radius-m);
+  background: var(--card);
+  color: var(--card-fg);
+  text-align: center;
+}
+.art-dialog img {
+  max-width: 100%;
+  max-height: 66vh;
+  width: auto;
+  height: auto;
+  margin: 0 auto 0.75rem;
+}
+.art-dialog form {
+  margin-top: 0.75rem;
+}
+.art-dialog::backdrop {
+  background: color-mix(in srgb, var(--fg) 55%, transparent);
+}
+
+/* Wonders: lamps that open. */
+.won-list {
+  display: grid;
+  gap: 0.75rem;
+}
+.won,
+.won-surprise {
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--card);
+  color: var(--card-fg);
+  transition: box-shadow var(--dur-slow) var(--ease-out);
+}
+.won[open] {
+  box-shadow: var(--sacred-soft);
+}
+.won summary {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 3.5rem;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  list-style: none;
+}
+.won summary::-webkit-details-marker {
+  display: none;
+}
+.won-lamp {
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  opacity: 0.6;
+  transition: opacity var(--dur-slow) var(--ease-out);
+}
+.won[open] .won-lamp {
+  opacity: 1;
+  filter: drop-shadow(0 0 8px var(--sacred-gold));
+}
+.won-title {
+  font-family: var(--font-display);
+  font-weight: var(--display-weight);
+  font-size: 1.35rem;
+  line-height: 1.2;
+}
+.won-body {
+  padding: 0 1rem 1rem 4.25rem;
+  max-width: 46rem;
+}
+.won[open] .won-body {
+  animation: sr-rise var(--dur-slow) var(--ease-out);
+}
+.won-src {
+  display: inline-block;
+  padding-block: 0.6rem;
+  font-size: 0.85rem;
+  text-decoration: underline;
+}
+.won-surprise {
+  display: grid;
+  gap: 0.35rem;
+  padding: 1.25rem;
+  text-align: left;
+}
+.won-deities {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr));
+  gap: 0.9rem;
+}
+.won-deity {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  height: 100%;
+  padding: 0.8rem;
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--card);
+  color: var(--card-fg);
+}
+.won-deity-art {
+  flex: none;
+  width: 4.5rem;
+  height: 4.5rem;
+}
+.won-deity .sc-name,
+.won-deity-line {
+  display: block;
+}
+.won-deity-line {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+@media (max-width: 639px) {
+  .won-body {
+    padding-left: 1rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .art-halo,
+  .art-hero .art-img {
+    animation: none;
+  }
+}
+html[data-fx="lite"] .art-halo,
+html[data-fx="lite"] .art-hero .art-img {
+  animation: none;
+}

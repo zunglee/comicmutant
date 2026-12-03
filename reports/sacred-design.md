@@ -73,3 +73,18 @@ Rulings below were decided by engineering under owner delegation (memory: delega
 - **S17 Caching.** Pages that carry a poll or fact deck are `private, no-store` whenever the request has
   no voter cookie or the mint ceiling was hit (a cached cookie-less copy would make every new visitor
   fail "reload"). A flagged voter sees their own vote in their own view only.
+
+## Owner update (2026-12-03): deity images and wonders
+
+- **S20 Hindu images.** The owner asked for Hindu deity images, so S4 is relaxed for the Hindu
+  tradition only. Sikh Gurus, Tirthankaras and Buddhist figures keep motifs. Images are traditional
+  art (paintings, sculpture, prints, manuscripts) or photographs of places, from Wikimedia Commons,
+  under a free licence, stored locally, credited on the page. Each one is looked at by eye: right
+  figure, dignified, no nudity or gore on a kids' page, never used twice, no AI-made art, no logos.
+  No good image → the motif stays. No cropping through a deity's head: hero shows the whole work.
+- **S21 Wonders.** Astonishing things per Hindu deity (4–6) and per theme, each from a page that was
+  opened. Surprise must be true: no "science proved it" claims, no miracle stated as fact.
+
+Result 2026-12-03: 295 images for 220 of 260 Hindu figures (all 67 deities but Gayatri), 363 wonders
+(67 deities + 10 themes). Four critics opened every source of the first 60 figure files and the themes;
+scores before fixes: accuracy 6-7, astonishment 5, respect 7-8, kids 6-8. Fixes applied; not re-scored.

@@ -30,6 +30,7 @@ export default [
 
   // Sacred India: calm realm for India's faiths (reports/sacred-design.md).
   route('sacred', 'routes/sacred.tsx'),
+  route('sacred/wonders', 'routes/sacred-wonders.tsx'),
   route('sacred/learn', 'routes/sacred-learn.tsx'),
   route('sacred/f/:slug', 'routes/sacred-figure.tsx'),
   route('sacred/:tradition', 'routes/sacred-tradition.tsx'),

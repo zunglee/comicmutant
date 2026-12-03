@@ -11,7 +11,13 @@ export default defineConfig({
   retries: 0,
   timeout: 60_000,
   reporter: [['list']],
-  use: { baseURL: BASE_URL, trace: 'retain-on-failure', screenshot: 'only-on-failure' },
+  use: {
+    // PW_CHANNEL=chrome runs on the installed browser when Playwright's own is missing.
+    channel: process.env.PW_CHANNEL || undefined,
+    baseURL: BASE_URL,
+    trace: 'retain-on-failure',
+    screenshot: 'only-on-failure',
+  },
   projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'] } }],
   webServer: {
     command: 'pnpm build && node scripts/e2e-server.mjs',
