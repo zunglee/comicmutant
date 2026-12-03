@@ -1,0 +1,694 @@
+[
+ {
+  "file": "kali-1",
+  "verdict": "DROP",
+  "reason": "RESPECT: severed, bleeding human head in lower right hand"
+ },
+ {
+  "file": "kali-2",
+  "verdict": "DROP",
+  "reason": "RESPECT: severed head in hand plus garland of severed heads"
+ },
+ {
+  "file": "navadurga-0",
+  "verdict": "DROP",
+  "reason": "RESPECT: beheaded buffalo, severed head in foreground (lead and cut-out); IDENTITY: one Durga, not the nine"
+ },
+ {
+  "file": "durga-2",
+  "verdict": "DROP",
+  "reason": "RESPECT: CMA text says buffalo is being beheaded; blood streams from neck"
+ },
+ {
+  "file": "jatayu-2",
+  "verdict": "DROP",
+  "reason": "RESPECT: heavy blood spatter, bleeding Ravana, dead driver and donkeys"
+ },
+ {
+  "file": "indrajit-0",
+  "verdict": "DROP",
+  "reason": "RESPECT: bare-breasted captive woman handed to Ravana (nudity + violence to women)"
+ },
+ {
+  "file": "kichaka-0",
+  "verdict": "DROP",
+  "reason": "RESPECT: man forcing advances on a frightened woman"
+ },
+ {
+  "file": "kumbhakarna-0",
+  "verdict": "DROP",
+  "reason": "LICENCE: Reddit photo of a modern Bengali book cover (cover lettering visible), not shown to be Upendrakishore's work; crops another book title"
+ },
+ {
+  "file": "rama-2",
+  "verdict": "DROP",
+  "reason": "LICENCE: Commons file is tagged CC BY-SA 4.0, no source given; S22 bans BY-SA; JSON says Public domain"
+ },
+ {
+  "file": "sita-0",
+  "verdict": "DROP",
+  "reason": "LICENCE: Commons file carries CC BY-SA 4.0, cropped from Wellcome CC BY 4.0 scan; print also undated. Replace with a Wellcome PDM/CC0 scan"
+ },
+ {
+  "file": "krishna-0",
+  "verdict": "DROP",
+  "reason": "LICENCE: 20th-century bronze ('before 1973'), sculptor unknown; photographer's CC0 cannot cover a modern sculpture"
+ },
+ {
+  "file": "meera-bai-0",
+  "verdict": "DROP",
+  "reason": "LICENCE: 'Date unknown', sourced from a Medium blog; looks like a 20th-century work"
+ },
+ {
+  "file": "uttara-0",
+  "verdict": "DROP",
+  "reason": "LICENCE: S. N. Das, 1919, death year unknown; PD-India only"
+ },
+ {
+  "file": "namdev-0",
+  "verdict": "DROP",
+  "reason": "LICENCE: eBay print c. 1920, artist death unknown"
+ },
+ {
+  "file": "anasuya-0",
+  "verdict": "DROP",
+  "reason": "LICENCE: 'before 1945', dealer website, undated Ravi Varma Press print by a later artist, PD-India only"
+ },
+ {
+  "file": "matsya-0",
+  "verdict": "DROP",
+  "reason": "LICENCE: 'before 1945', blog source, undated press print, PD-India only"
+ },
+ {
+  "file": "annapurna-0",
+  "verdict": "DROP",
+  "reason": "LICENCE: date unknown, shop/blog source, uncredited Ravi Varma Press print"
+ },
+ {
+  "file": "kalki-0",
+  "verdict": "DROP",
+  "reason": "LICENCE: date unknown, PD-India only (Google Arts gives just 'Circa'); also water-damaged print"
+ },
+ {
+  "file": "varaha-0",
+  "verdict": "DROP",
+  "reason": "LICENCE: c. 1930 print of Ravi Udaya Press, artist's link to Ravi Varma unproven"
+ },
+ {
+  "file": "saraswati-1",
+  "verdict": "DROP",
+  "reason": "LICENCE: c. 1930 print; also near-duplicate of saraswati-0"
+ },
+ {
+  "file": "saraswati-2",
+  "verdict": "DROP",
+  "reason": "LICENCE: Ms Sarah Welch photo, '1895' date is hers alone (British Museum page not reachable to verify; sibling album print 2003,1022,0.12 is dated early 20th c.)"
+ },
+ {
+  "file": "dattatreya-1",
+  "verdict": "DROP",
+  "reason": "LICENCE: anonymous temple wall painting, 'c. 1907' unproven; peeling, partly lost paint"
+ },
+ {
+  "file": "dhanvantari-0",
+  "verdict": "DROP",
+  "reason": "IDENTITY: source lists every figure and none is Dhanvantari; also covered in handwritten captions, figures tiny"
+ },
+ {
+  "file": "aniruddha-0",
+  "verdict": "DROP",
+  "reason": "IDENTITY: King Bana's demon court; Aniruddha is not in the picture"
+ },
+ {
+  "file": "rukmini-1",
+  "verdict": "DROP",
+  "reason": "IDENTITY: shows Krishna with a messenger; Rukmini is not visible"
+ },
+ {
+  "file": "ayyappan-0",
+  "verdict": "DROP",
+  "reason": "IDENTITY: Thai head, museum says only 'possibly Aiyanar', related to Shiva; broken-off head as lead"
+ },
+ {
+  "file": "gandharvas-0",
+  "verdict": "DROP",
+  "reason": "QUALITY: museum wall label visible at right edge (re-crop fixes; cut-out itself is fine)"
+ },
+ {
+  "file": "kamadhenu-0",
+  "verdict": "DROP",
+  "reason": "QUALITY: gallery snapshot, museum label and other sculptures visible, support post; legs lost"
+ },
+ {
+  "file": "vishnu-1",
+  "verdict": "DROP",
+  "reason": "QUALITY: museum accession number '128/1998.6' and pasted caption visible (re-crop fixes); date late 19th-early 20th c."
+ },
+ {
+  "file": "kaikeyi-1",
+  "verdict": "DROP",
+  "reason": "SHARP: strong magenta/green moire across the scan"
+ },
+ {
+  "file": "lakshmi-2",
+  "verdict": "DROP",
+  "reason": "SHARP: shot through glass, reflections over the goddess and the blue ground"
+ },
+ {
+  "file": "uddhava-0",
+  "verdict": "DROP",
+  "reason": "LICENCE/SHARP: no date or artist on source; oblique shot through glass with light spot"
+ },
+ {
+  "file": "babruvahana-0",
+  "verdict": "DROP",
+  "reason": "CROP: neighbouring figures cut headless at left and bottom; use the full CMA original"
+ },
+ {
+  "file": "annapurna-0",
+  "verdict": "NOCUT",
+  "reason": "whisk lost, raised hand holds a cream blob, trident and throne gone, carpet scraps"
+ },
+ {
+  "file": "agni-0",
+  "verdict": "NOCUT",
+  "reason": "left attendant gone, right attendant cut at edge, flag and arms' weapons lost"
+ },
+ {
+  "file": "balarama-0",
+  "verdict": "NOCUT",
+  "reason": "Krishna's flute lost; plumes end in flat cut"
+ },
+ {
+  "file": "brahma-0",
+  "verdict": "NOCUT",
+  "reason": "goose's right foot missing; Brahma's wand and tail scarf lost"
+ },
+ {
+  "file": "brihaspati-0",
+  "verdict": "NOCUT",
+  "reason": "prayer-bead ring filled white"
+ },
+ {
+  "file": "chandra-0",
+  "verdict": "NOCUT",
+  "reason": "reins lost, white paper left inside carriage"
+ },
+ {
+  "file": "dattatreya-0",
+  "verdict": "NOCUT",
+  "reason": "trident shaft broken into pieces, dogs and cow float"
+ },
+ {
+  "file": "hiranyaksha-0",
+  "verdict": "NOCUT",
+  "reason": "Varaha's mace lost, feet cut, grey water left as scraps"
+ },
+ {
+  "file": "jagannath-0",
+  "verdict": "NOCUT",
+  "reason": "panel cut to ragged strip hanging below, red stub"
+ },
+ {
+  "file": "jatayu-0",
+  "verdict": "NOCUT",
+  "reason": "chariot cut, horse left in paper, flag fragments"
+ },
+ {
+  "file": "kalki-0",
+  "verdict": "NOCUT",
+  "reason": "horse's fourth leg cut"
+ },
+ {
+  "file": "kamadeva-0",
+  "verdict": "NOCUT",
+  "reason": "bow broken in two, bowstring lost"
+ },
+ {
+  "file": "kamadhenu-0",
+  "verdict": "NOCUT",
+  "reason": "no legs, lump on broken stump"
+ },
+ {
+  "file": "kartikeya-0",
+  "verdict": "NOCUT",
+  "reason": "peacock tail cut to straight vertical edges"
+ },
+ {
+  "file": "kurma-0",
+  "verdict": "NOCUT",
+  "reason": "lotus in lower left hand missing (only a stub stem), tortoise cut flat"
+ },
+ {
+  "file": "lakshmi-0",
+  "verdict": "NOCUT",
+  "reason": "one of four arms, with its lotus, is missing"
+ },
+ {
+  "file": "lava-and-kusha-0",
+  "verdict": "NOCUT",
+  "reason": "bow cut, arrow tip lost, shawl cut square"
+ },
+ {
+  "file": "matsya-0",
+  "verdict": "NOCUT",
+  "reason": "fish body gone, detached tail and fin scraps"
+ },
+ {
+  "file": "nandi-0",
+  "verdict": "NOCUT",
+  "reason": "staff lost mid-shaft with floating tip by the foot"
+ },
+ {
+  "file": "navadurga-0",
+  "verdict": "NOCUT",
+  "reason": "trident and weapons lost"
+ },
+ {
+  "file": "rama-0",
+  "verdict": "NOCUT",
+  "reason": "throne gone, people float, torn footstool, brothers' feet missing"
+ },
+ {
+  "file": "ravana-0",
+  "verdict": "NOCUT",
+  "reason": "right-hand weapons smeared to white scraps, bolster fragment hangs loose"
+ },
+ {
+  "file": "saraswati-0",
+  "verdict": "NOCUT",
+  "reason": "fourth (open) hand missing; seat removed so she floats"
+ },
+ {
+  "file": "shiva-0",
+  "verdict": "NOCUT",
+  "reason": "grey backdrop left in hair fan gaps"
+ },
+ {
+  "file": "shakuntala-0",
+  "verdict": "NOCUT",
+  "reason": "deer reduced to headless dark blob"
+ },
+ {
+  "file": "surya-0",
+  "verdict": "NOCUT",
+  "reason": "museum plinth kept with ragged edge"
+ },
+ {
+  "file": "tulsi-0",
+  "verdict": "NOCUT",
+  "reason": "leaves sliced by photo edges, white/brown pot scraps"
+ },
+ {
+  "file": "varaha-0",
+  "verdict": "NOCUT",
+  "reason": "cut flat at thighs"
+ },
+ {
+  "file": "varuna-0",
+  "verdict": "NOCUT",
+  "reason": "left attendant gone, one attendant left, parasol pole only"
+ },
+ {
+  "file": "vasudeva-0",
+  "verdict": "NOCUT",
+  "reason": "serpent body cut off mid-air"
+ },
+ {
+  "file": "vayu-0",
+  "verdict": "NOCUT",
+  "reason": "murky, face and limbs unreadable"
+ },
+ {
+  "file": "vishvamitra-0",
+  "verdict": "NOCUT",
+  "reason": "rag/rock scrap hangs below, floating"
+ },
+ {
+  "file": "yama-0",
+  "verdict": "NOCUT",
+  "reason": "parasol pole floats unheld, attendants gone"
+ },
+ {
+  "file": "yamuna-0",
+  "verdict": "NOCUT",
+  "reason": "plinth cut square at right and bottom, strip of wall at left edge"
+ },
+ {
+  "file": "yashoda-0",
+  "verdict": "NOCUT",
+  "reason": "canopy floats, paper-coloured blob"
+ },
+ {
+  "file": "bhumi-0",
+  "verdict": "NOCUT",
+  "reason": "strip of wooden table left under the pedestal"
+ },
+ {
+  "file": "sita-0",
+  "verdict": "NOCUT",
+  "reason": "rock removed, seated in mid-air"
+ },
+ {
+  "file": "adi-shankaracharya-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Adi Shankaracharya teaching four disciples beside a lotus pond, Ravi Varma print"
+ },
+ {
+  "file": "airavata-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Indra and Shachi riding the many-trunked white elephant Airavata, Amber, about 1675"
+ },
+ {
+  "file": "akrura-1",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Akrura drives Krishna and Balarama to Mathura in a chariot, painting, about 1730"
+ },
+ {
+  "file": "angiras-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "The sage Angiras seated, holding a manuscript, 18th-century painting"
+ },
+ {
+  "file": "ashtavakra-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "The sage Ashtavakra leaning on a staff with prayer beads, early 19th-century watercolour"
+ },
+ {
+  "file": "aniruddha-1",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Aniruddha and Rochana before the wedding fire, about 1500"
+ },
+ {
+  "file": "brihaspati-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Brihaspati, teacher of the gods, seated on a pink lotus, 1842"
+ },
+ {
+  "file": "chaitanya-mahaprabhu-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Chaitanya Mahaprabhu dancing among his followers, about 1750"
+ },
+ {
+  "file": "chandra-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Chandra the moon god in a chariot drawn by an antelope, early 18th century"
+ },
+ {
+  "file": "damayanti-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Damayanti listening to the royal swan, painting by Raja Ravi Varma, 1899"
+ },
+ {
+  "file": "draupadi-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Draupadi watches Bhima wrestle Jayadratha, who had carried her off, about 1615"
+ },
+ {
+  "file": "durvasa-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "The sage Durvasa, angry, stands before Shakuntala, 1903"
+ },
+ {
+  "file": "garuda-2",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Vishnu and Lakshmi riding on Garuda, about 1750"
+ },
+ {
+  "file": "hiranyakashipu-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "King Hiranyakashipu with a raised sword before his son Prahlada, about 1725"
+ },
+ {
+  "file": "jarasandha-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Balarama fighting King Jarasandha and his army, about 1810"
+ },
+ {
+  "file": "kaliya-1",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Krishna dances on the serpent Kaliya while serpent queens pray, about 1640"
+ },
+ {
+  "file": "kapila-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "The sage Kapila seated cross-legged with his hand in a red prayer-bead bag, early 19th century"
+ },
+ {
+  "file": "lava-and-kusha-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Lava, one of Rama's twin sons, with bow and arrow, early 19th century"
+ },
+ {
+  "file": "madhu-and-kaitabha-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Vishnu overcoming Madhu and Kaitabha, manuscript page, about 1675-1700"
+ },
+ {
+  "file": "madri-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Ravi Varma print titled 'Madri', based on his painting of a woman carrying fruit"
+ },
+ {
+  "file": "mahabali-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "King Bali pours water to seal his gift to Vamana as Shukra warns him, about 1700"
+ },
+ {
+  "file": "mahishasura-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Durga on her tiger facing the buffalo Mahishasura, about 1800"
+ },
+ {
+  "file": "nala-ramayana-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Monkeys and bears build the bridge to Lanka, the bridge led by Nala, about 1850"
+ },
+ {
+  "file": "nanda-1",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Child Krishna on a swing with Yashoda, Rohini, Nanda and Balarama, about 1755"
+ },
+ {
+  "file": "narakasura-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Krishna on Garuda battles the army of Narakasura, about 1520"
+ },
+ {
+  "file": "pandu-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "King Pandu and Kunti, painting, about 1690"
+ },
+ {
+  "file": "rahu-and-ketu-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Rahu and other planet figures, Pahari painting, about 1725-50"
+ },
+ {
+  "file": "ravana-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Ravana with ten heads and twenty arms seated on a throne, 19th-century watercolour"
+ },
+ {
+  "file": "rukmini-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Rukmini, bronze figure, 12th-13th century"
+ },
+ {
+  "file": "sanat-kumaras-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Four young sages of the Sanaka suit on a painted playing card, about 1800"
+ },
+ {
+  "file": "sandipani-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Krishna and Balarama studying with their teacher Sandipani, about 1525-50"
+ },
+ {
+  "file": "sanjaya-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Sanjaya tells blind King Dhritarashtra about the battle, about 1820-40"
+ },
+ {
+  "file": "savitri-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Savitri pleads with Yama for her husband Satyavan, Calcutta print"
+ },
+ {
+  "file": "shakuntala-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Shakuntala writing a love letter with a friend beside her, Raja Ravi Varma"
+ },
+ {
+  "file": "shani-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Yama on a buffalo, Shani on a bird and Brahma on a hamsa, about 1740"
+ },
+ {
+  "file": "shatrughna-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Shatrughna, youngest brother of Rama, walking with bow and arrow, early 19th century"
+ },
+ {
+  "file": "shumbha-and-nishumbha-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Durga on her lion fights Shumbha and Nishumbha, mid-19th century"
+ },
+ {
+  "file": "urvashi-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Urvashi flies away from King Pururavas, Ravi Varma print, 1896"
+ },
+ {
+  "file": "vali-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "Vali, the monkey king, early 19th-century watercolour"
+ },
+ {
+  "file": "vishvamitra-0",
+  "verdict": "ALT",
+  "reason": "alt is a filename / unclear",
+  "newAlt": "The sage Vishvamitra meditating with prayer beads, Raja Ravi Varma, 1897"
+ },
+ {
+  "file": "uchchaihshravas-0",
+  "verdict": "ALT",
+  "reason": "alt should say where the horse is; title says white horse but it is a small figure at the left edge",
+  "newAlt": "The churning of the ocean, with the many-headed horse rising at left, about 1598"
+ },
+ {
+  "file": "vali-1",
+  "verdict": "ALT",
+  "reason": "alt is a catalogue citation",
+  "newAlt": "Sugriva calls his brother Vali out of a cave while Rama hides, about 1700-1720"
+ },
+ {
+  "file": "radha-0",
+  "verdict": "ARTIST",
+  "reason": "credits the uploader \"Eugene a\" for an 18th-century painting",
+  "newArtist": "Attributed to Nihal Chand"
+ },
+ {
+  "file": "radha-1",
+  "verdict": "ARTIST",
+  "reason": "garbled text \"UnknownUnknown edit\"",
+  "newArtist": "Unknown Kishangarh artist (attributed to Nihal Chand)"
+ },
+ {
+  "file": "ravana-0",
+  "verdict": "ARTIST",
+  "reason": "\"19thC\" is a date",
+  "newArtist": "Unknown artist"
+ },
+ {
+  "file": "brahma-0",
+  "verdict": "ARTIST",
+  "reason": "a place, not an artist",
+  "newArtist": "Unknown Pahari artist"
+ },
+ {
+  "file": "brahma-3",
+  "verdict": "ARTIST",
+  "reason": "credits photographer as painter; 2D c. 1825 V&A work, so PD itself; uploader photo",
+  "newArtist": "Unknown South Indian artist (photo: Ms Sarah Welch)"
+ },
+ {
+  "file": "shani-0",
+  "verdict": "ARTIST",
+  "reason": "same; 2D 1740 British Museum work; uploader photo",
+  "newArtist": "Unknown Chamba artist (photo: Ms Sarah Welch)"
+ },
+ {
+  "file": "sandipani-0",
+  "verdict": "ARTIST",
+  "reason": "credits the university as artist",
+  "newArtist": "Unknown artist (University of Michigan Museum of Art)"
+ },
+ {
+  "file": "narakasura-0",
+  "verdict": "ARTIST",
+  "reason": "\"India\" is a place",
+  "newArtist": "Unknown Indian artist"
+ },
+ {
+  "file": "kurma-0",
+  "verdict": "ARTIST",
+  "reason": "c. 1910 press print, after his death in 1906",
+  "newArtist": "Ravi Varma Press, after Raja Ravi Varma"
+ },
+ {
+  "file": "rama-0",
+  "verdict": "ARTIST",
+  "reason": "Google Arts dates the print c. 1910; JSON says before 1906",
+  "newArtist": "Ravi Varma Press, after Raja Ravi Varma"
+ },
+ {
+  "file": "madri-0",
+  "verdict": "ARTIST",
+  "reason": "1910s print after his death",
+  "newArtist": "Ravi Varma Press, after Raja Ravi Varma"
+ },
+ {
+  "file": "dattatreya-0",
+  "verdict": "ARTIST",
+  "reason": "date field holds wiki footnote \"1890[1]\"",
+  "newArtist": "Raja Ravi Varma (print: Ravi Varma Press)"
+ },
+ {
+  "file": "nanda-1",
+  "verdict": "ARTIST",
+  "reason": "German \"Indischer Maler\"",
+  "newArtist": "Unknown Guler artist"
+ },
+ {
+  "file": "kaliya-1",
+  "verdict": "ARTIST",
+  "reason": "German \"Indischer Maler um 1640\"",
+  "newArtist": "Unknown Bundi-school artist"
+ },
+ {
+  "file": "kamadeva-0",
+  "verdict": "ARTIST",
+  "reason": "source says \"minor modifications made\"; date field should be just c. 1820",
+  "newArtist": "Unknown artist (cropped and retouched by a Commons editor)"
+ }
+]

@@ -15,7 +15,8 @@ import { FactDeck } from '~/components/learn/fact-deck';
 import { MiniQuiz } from '~/components/learn/mini-quiz';
 import { PollCard } from '~/components/learn/poll-card';
 import { StoryWalk } from '~/components/learn/story-walk';
-import { ArtGallery, HeroArt } from '~/components/sacred/art';
+import { ArtGallery } from '~/components/sacred/art';
+import { Deity3D } from '~/components/sacred/deity-3d';
 import { CardGrid } from '~/components/sacred/figure-card';
 import { SACRED_FONT_LINKS } from '~/components/sacred/fonts';
 import { ChipRow, Respect, Reveal, SectionTitle } from '~/components/sacred/sections';
@@ -159,7 +160,10 @@ export default function SacredFigure({ loaderData: d }: Route.ComponentProps) {
 
       <header className="sacred-hero mt-4">
         {portrait ? (
-          <HeroArt art={portrait} />
+          <Deity3D
+            art={portrait}
+            loop={portrait.loop ? `/assets/photos/sacred/${portrait.file}.gif` : undefined}
+          />
         ) : (
           <div className="size-44 flex-none sm:size-56">
             <SymbolArt

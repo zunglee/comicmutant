@@ -2,7 +2,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router';
 import { wonderFigures, wonderTopics } from '~/.server/sacred';
-import { ArtThumb } from '~/components/sacred/art';
+import { ArtThumb, MovingDeities } from '~/components/sacred/art';
 import { SACRED_FONT_LINKS } from '~/components/sacred/fonts';
 import { LotusBloom, Respect, Reveal, SectionTitle } from '~/components/sacred/sections';
 import { SymbolArt } from '~/components/sacred/symbol-art';
@@ -76,6 +76,19 @@ export default function SacredWonders({ loaderData: d }: Route.ComponentProps) {
           </a>
         </nav>
       </header>
+      <section id="moving" aria-labelledby="h-moving" className="mt-16">
+        <Reveal>
+          <SectionTitle id="h-moving" kicker="Real art, in motion" title="Moving deities">
+            Sculptures and paintings from museums, turned slowly in 3D. Open one to turn it
+            yourself.
+          </SectionTitle>
+        </Reveal>
+        <MovingDeities
+          items={d.figures.flatMap((f) =>
+            f.art?.loop ? [{ slug: f.slug, name: f.name, file: f.art.file, cut: f.art.cut }] : [],
+          )}
+        />
+      </section>
       {d.topics.map((t) => (
         <section key={t.id} id={`t-${t.id}`} aria-labelledby={`h-${t.id}`} className="mt-16">
           <Reveal>

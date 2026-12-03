@@ -275,7 +275,7 @@ export function Respect({ images = false }: { images?: boolean }) {
       This page tells what the tradition says, in our own words, and links its sources. Where
       tellings differ we name them and never rank them.{' '}
       {images
-        ? 'The images are traditional art and photographs shared under free licences on Wikimedia Commons; each artist or source is credited.'
+        ? 'The images are copyright-free art (public domain or CC0) from museums and Wikimedia Commons; each artist or source is credited.'
         : 'We show no picture here: the pattern above is an original, generic design.'}{' '}
       If something here is wrong, the sources are linked so it can be checked and corrected.
     </p>

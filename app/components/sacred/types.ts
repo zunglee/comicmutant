@@ -33,7 +33,7 @@ export interface SacredCardData {
   palette: { c1: string; c2: string };
   ready: boolean;
   /** Portrait (Hindu figures only); without one the motif shows. */
-  art?: { file: string; wide: boolean };
+  art?: { file: string; wide: boolean; cut?: boolean; loop?: boolean };
   /** Top three facts by interest (back of the card). Empty when not ready. */
   facts: CardFact[];
 }

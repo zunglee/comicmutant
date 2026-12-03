@@ -16,9 +16,14 @@ describe('sacred art (S20)', () => {
   it('has both sizes on disk, a free licence and a Commons page for every image', () => {
     for (const a of Object.values(art).flat()) {
       expect(existsSync(`public/assets/photos/sacred/${a.file}.webp`), a.file).toBe(true);
-      expect(existsSync(`public/assets/photos/sacred/${a.file}-360.webp`), a.file).toBe(true);
-      expect(a.license).toMatch(/^(Public domain|CC|FAL|GODL|No restrictions)/);
-      expect(a.sourcePage).toMatch(/^https:\/\/commons\.wikimedia\.org\//);
+      expect(existsSync(`public/assets/photos/sacred/${a.file}-520.webp`), a.file).toBe(true);
+      if (a.cut) expect(existsSync(`public/assets/photos/sacred/${a.file}-cut.webp`)).toBe(true);
+      // Sharp: never smaller than a 2x phone hero.
+      expect(Math.max(a.w, a.h), a.file).toBeGreaterThanOrEqual(900);
+      expect(a.license).toMatch(/^(Public domain|CC0)$/);
+      expect(a.sourcePage).toMatch(
+        /^https:\/\/(commons\.wikimedia|(www\.)?clevelandart|www\.metmuseum)\.org\//,
+      );
     }
   });
   it('never uses one work twice', () => {

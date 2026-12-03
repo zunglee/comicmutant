@@ -1285,3 +1285,232 @@ html[data-fx="lite"] .art-halo,
 html[data-fx="lite"] .art-hero .art-img {
   animation: none;
 }
+
+/* Deity in 3D (S22). Whole layers move; nothing inside the art is warped. */
+.d3 {
+  flex: none;
+  width: min(22rem, 78vw);
+  text-align: center;
+}
+.d3-stage {
+  --yaw: 0deg;
+  position: relative;
+  display: block;
+  height: min(27rem, 96vw);
+  perspective: 900px;
+  overflow: hidden;
+  border-radius: var(--radius-m);
+  background: radial-gradient(
+    circle at 50% 42%,
+    color-mix(in srgb, var(--sacred-gold) 34%, var(--card)),
+    var(--card) 72%
+  );
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+}
+.d3-stage:active {
+  cursor: grabbing;
+}
+.d3-rays,
+.d3-disc,
+.d3-floor,
+.d3-sway,
+.d3-layer,
+.d3-sheen {
+  position: absolute;
+  display: block;
+}
+.d3-rays {
+  inset: -30%;
+  background: repeating-conic-gradient(
+    color-mix(in srgb, var(--sacred-gold) 24%, transparent) 0 6deg,
+    transparent 6deg 18deg
+  );
+  mask-image: radial-gradient(circle, black 18%, transparent 62%);
+  animation: sa-turn 90s linear infinite;
+}
+.d3-disc {
+  left: 50%;
+  top: 44%;
+  width: 78%;
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  border-radius: 50%;
+  border: 2px solid color-mix(in srgb, var(--sacred-gold) 70%, transparent);
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--sacred-gold) 55%, transparent),
+    transparent 68%
+  );
+  animation: sa-breathe 9s ease-in-out infinite;
+}
+.d3-floor {
+  left: 18%;
+  right: 18%;
+  bottom: 4%;
+  height: 7%;
+  border-radius: 50%;
+  background: radial-gradient(
+    closest-side,
+    color-mix(in srgb, var(--fg) 45%, transparent),
+    transparent
+  );
+}
+.d3-sway {
+  inset: 5% 7% 7%;
+  transform-style: preserve-3d;
+  transform: rotateY(var(--yaw));
+  animation: d3-sway 11s ease-in-out infinite;
+}
+.d3-layer {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform: translateZ(calc(var(--z) * 4px - 20px));
+  filter: brightness(0.45) saturate(0.8);
+}
+.d3-layer[data-front] {
+  filter: none;
+}
+.d3-sheen {
+  inset: 0;
+  transform: translateZ(2px);
+  mask-size: contain;
+  -webkit-mask-size: contain;
+  mask-position: center;
+  -webkit-mask-position: center;
+  mask-repeat: no-repeat;
+  -webkit-mask-repeat: no-repeat;
+  background: linear-gradient(
+    105deg,
+    transparent 40%,
+    color-mix(in srgb, var(--card) 55%, transparent) 50%,
+    transparent 60%
+  );
+  background-size: 260% 100%;
+  animation: d3-sheen 9s ease-in-out infinite;
+}
+@keyframes d3-sway {
+  0%,
+  100% {
+    transform: rotateY(calc(var(--yaw) - 17deg)) translateY(0);
+  }
+  50% {
+    transform: rotateY(calc(var(--yaw) + 17deg)) translateY(-5px);
+  }
+}
+@keyframes d3-sheen {
+  0%,
+  25% {
+    background-position: 130% 0;
+  }
+  75%,
+  100% {
+    background-position: -40% 0;
+  }
+}
+.d3-petal {
+  position: absolute;
+  left: calc(6% + var(--i) * 12%);
+  top: -6%;
+  width: 0.7rem;
+  height: 1rem;
+  border-radius: 90% 10% 90% 30%;
+  background: color-mix(in srgb, var(--c2) 45%, var(--card));
+  animation: d3-petal 13s linear calc(var(--i) * -2.9s) infinite;
+}
+@keyframes d3-petal {
+  from {
+    transform: translate(0, 0) rotate(0);
+  }
+  to {
+    transform: translate(1.8rem, 31rem) rotate(300deg);
+  }
+}
+.d3-stage[data-still="true"] *,
+.d3-stage[data-away="true"] * {
+  animation-play-state: paused;
+}
+.d3-tools {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 0.75rem 0 0.4rem;
+}
+.d3-btn {
+  min-height: 2.75rem;
+  padding: 0.4rem 0.9rem;
+  border: var(--border-w) solid var(--line-strong);
+  border-radius: var(--radius-m);
+  background: var(--card);
+  color: var(--card-fg);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+}
+.d3-whole {
+  animation: sr-rise var(--dur-slow) var(--ease-out);
+}
+.mov-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(9rem, 45%), 1fr));
+  gap: 1rem;
+}
+.mov {
+  display: block;
+  text-align: center;
+}
+.mov img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: contain;
+  border-radius: var(--radius-m);
+  background: radial-gradient(
+    circle at 50% 42%,
+    color-mix(in srgb, var(--sacred-gold) 34%, var(--card)),
+    var(--card) 72%
+  );
+}
+@media (prefers-reduced-motion: reduce) {
+  .d3-stage * {
+    animation: none;
+  }
+  .d3-petal {
+    display: none;
+  }
+}
+html[data-fx="lite"] .d3-stage * {
+  animation: none;
+}
+
+/* A painting that does not cut out cleanly stands whole, as a panel with a gilt edge. */
+.d3-panel {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  max-width: 100%;
+  max-height: 100%;
+  transform-style: preserve-3d;
+}
+.d3-slab,
+.d3-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.d3-slab {
+  background: color-mix(in srgb, var(--sacred-gold) 70%, var(--fg));
+  transform: translateZ(calc(var(--z) * 3px - 15px));
+}
+.d3-canvas {
+  object-fit: contain;
+  background: color-mix(in srgb, var(--sacred-gold) 70%, var(--fg));
+  border: 3px solid var(--sacred-gold);
+}

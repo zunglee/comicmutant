@@ -1,16 +1,17 @@
 /** Credited traditional art of Hindu figures (S20): card thumb, whole-work hero, zoomable gallery. */
 import { useRef, useState } from 'react';
+import { useReducedMotion } from '~/lib/fx';
 import type { SacredArt } from '~/lib/wonders-schema';
 
 const src = (file: string) => `/assets/photos/sacred/${file}.webp`;
-const small = (file: string) => `/assets/photos/sacred/${file}-360.webp`;
+const small = (file: string) => `/assets/photos/sacred/${file}-520.webp`;
 
 /** Decorative: the card's name sits right under it. */
 export function ArtThumb({
   art,
   priority = false,
 }: {
-  art: { file: string; wide: boolean };
+  art: { file: string; wide: boolean; cut?: boolean; loop?: boolean };
   priority?: boolean;
 }) {
   return (
@@ -33,32 +34,11 @@ export function ArtCredit({ art }: { art: SacredArt }) {
       {art.artist}
       {art.date ? `, ${art.date}` : ''}.{' '}
       <a href={art.sourcePage} target="_blank" rel="noreferrer noopener">
-        Wikimedia Commons<span className="sr-only"> page for {art.alt}</span>
+        {/commons\.wikimedia/.test(art.sourcePage) ? 'Wikimedia Commons' : 'Open access'}
+        <span className="sr-only"> page for {art.alt}</span>
       </a>
       , {art.license}
     </span>
-  );
-}
-
-/** The whole work, never cropped, inside a slow halo of light. */
-export function HeroArt({ art }: { art: SacredArt }) {
-  return (
-    <figure className="art-hero" data-testid="hero-art">
-      <span className="art-halo" aria-hidden />
-      <img
-        src={src(art.file)}
-        srcSet={`${small(art.file)} 360w, ${src(art.file)} 720w`}
-        sizes="(min-width: 640px) 320px, 72vw"
-        width={art.w}
-        height={art.h}
-        alt={art.alt}
-        fetchPriority="high"
-        className="art-img"
-      />
-      <figcaption>
-        <ArtCredit art={art} />
-      </figcaption>
-    </figure>
   );
 }
 
@@ -113,5 +93,44 @@ export function ArtGallery({ items }: { items: SacredArt[] }) {
         </form>
       </dialog>
     </>
+  );
+}
+
+/** Moving portraits: nothing plays until the visitor presses Play, and one button stops them all. */
+export function MovingDeities({
+  items,
+}: {
+  items: { slug: string; name: string; file: string; cut?: boolean }[];
+}) {
+  const reduced = useReducedMotion();
+  const [play, setPlay] = useState(false);
+  return (
+    <div>
+      <button
+        type="button"
+        className="btn btn-c3 mb-5"
+        aria-pressed={play}
+        onClick={() => setPlay((v) => !v)}
+      >
+        {play ? 'Pause all' : reduced ? 'Play anyway' : 'Play all'}
+      </button>
+      <ul className="mov-grid">
+        {items.map((d) => (
+          <li key={d.slug}>
+            <a href={`/sacred/f/${d.slug}`} className="mov">
+              <img
+                src={`/assets/photos/sacred/${d.file}${play ? '-loop' : d.cut ? '-cut' : '-520'}.webp`}
+                alt=""
+                width={240}
+                height={300}
+                loading="lazy"
+                decoding="async"
+              />
+              <span className="sc-name">{d.name}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
   );
 }

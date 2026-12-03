@@ -92,3 +92,14 @@ scores before fixes: accuracy 6-7, astonishment 5, respect 7-8, kids 6-8. Fixes 
 Re-score 2026-12-03 (two fresh rounds, all sources opened). Before the last fixes: accuracy 8, respect 8-9,
 kids 7-8, astonishment 6.2-7.2 (mean about 6.8; target 8 not met). After that round 34 were cut and 34 reworded
 or retitled; 291 remain (minimum 3 per figure), not scored again.
+
+- **S22 Image rules (owner, 2026-12-04).** Copyright-free only: public domain (artist dead 70+ years or
+  work before 1900/old anonymous, plus a public-domain/CC0 photograph) or museum CC0. No CC BY/BY-SA.
+  Sharp: source at least 700 px on the short side, Laplacian variance ≥ 120 at 1200 px, no sharpening filter.
+  Moving: a lead with a clean cut-out stands in 3D (`Deity3D`): whole layers turn, the face is never
+  warped; pause button, arrow keys, still under reduced motion; "Whole artwork" shows the original.
+  Every lead with a cut-out also has a GIF. Modern works, devotional prints after 1930, and AI art are out.
+
+Result 2026-12-04: 295 → 162 images (103 figures), all public domain or CC0, every one re-audited (195 checked;
+33 dropped, 42 alts and 15 credits fixed, 37 of 70 cut-outs rejected → stand as whole 3D panels). 53 deity GIFs.
+14 deities have no image that meets S22 and keep the motif.

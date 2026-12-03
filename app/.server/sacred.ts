@@ -71,7 +71,7 @@ export const artOf = (slug: string) => art[slug] ?? [];
 /** Small portrait for cards and tiles. */
 export function thumbOf(slug: string) {
   const a = artOf(slug)[0];
-  return a ? { file: a.file, wide: a.w > a.h } : undefined;
+  return a ? { file: a.file, wide: a.w > a.h, cut: a.cut, loop: a.loop } : undefined;
 }
 
 export interface SacredStore {

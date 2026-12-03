@@ -35,13 +35,17 @@ export type TopicWonders = z.infer<typeof TopicWonders>;
 
 /** One artwork (content/sacred-art.json), from Wikimedia Commons under a free licence (S20). */
 export const SacredArt = z.object({
-  /** WebP base name under /assets/photos/sacred (a -360 variant sits beside it). */
+  /** WebP base name under /assets/photos/sacred (a -520 variant sits beside it). */
   file: z.string().regex(/^[a-z0-9-]+$/),
   alt: z.string().min(8).max(220),
   artist: z.string().min(1).max(120),
   date: z.string().max(60).optional(),
-  license: z.string().min(2),
-  licenseUrl: z.string().optional(),
+  /** Copyright-free only (S22). */
+  license: z.enum(['Public domain', 'CC0']),
+  /** A `-cut` cut-out of the subject exists, so it can stand in 3D. */
+  cut: z.boolean().optional(),
+  /** A `-loop.webp` and a `.gif` exist (deity leads). */
+  loop: z.boolean().optional(),
   sourcePage: https,
   w: z.number().int(),
   h: z.number().int(),
