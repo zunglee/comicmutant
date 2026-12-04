@@ -103,3 +103,8 @@ or retitled; 291 remain (minimum 3 per figure), not scored again.
 Result 2026-12-04: 295 → 162 images (103 figures), all public domain or CC0, every one re-audited (195 checked;
 33 dropped, 42 alts and 15 credits fixed, 37 of 70 cut-outs rejected → stand as whole 3D panels). 53 deity GIFs.
 14 deities have no image that meets S22 and keep the motif.
+Follow-up 2026-12-04: 8 of those 14 now have images (18 new: Met, Cleveland, Mia, V&A, British Museum album c. 1820
+via Commons): sati, venkateswara, vasuki, gandharvas, ashta-dikpalas, vahanas, ayyappan (Aiyanar/Sastha bronze, captioned
+as such), vithoba. Fresh critic: licence 8, identity 8, sharpness 7, respect 8, cut-outs 6 → 2 cut-outs dropped, 8 alts and
+1 credit fixed. Still on the motif: aditi, ushas, gayatri, navadurga, ashvins, dhanvantari (only candidates were too small,
+CC BY-SA, gory (Kalaratri) or showed unclothed newborns (LACMA Ashvins)).

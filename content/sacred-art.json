@@ -117,6 +117,37 @@
       "loop": true
     }
   ],
+  "ashta-dikpalas": [
+    {
+      "file": "ashta-dikpalas-0",
+      "alt": "Indra, guardian of the east, with his elephant, bronze, Sri Lanka, 800s",
+      "artist": "The Metropolitan Museum of Art",
+      "license": "CC0",
+      "sourcePage": "https://www.metmuseum.org/art/collection/search/72309",
+      "w": 1060,
+      "h": 1500,
+      "cut": true,
+      "loop": true
+    },
+    {
+      "file": "ashta-dikpalas-1",
+      "alt": "Yama, guardian of the south, with his buffalo, bronze, Sri Lanka, 800s",
+      "artist": "The Metropolitan Museum of Art",
+      "license": "CC0",
+      "sourcePage": "https://www.metmuseum.org/art/collection/search/72302",
+      "w": 1060,
+      "h": 1500
+    },
+    {
+      "file": "ashta-dikpalas-2",
+      "alt": "Varuna, guardian of the west, with his mount, bronze, Sri Lanka, 800s",
+      "artist": "The Metropolitan Museum of Art",
+      "license": "CC0",
+      "sourcePage": "https://www.metmuseum.org/art/collection/search/72310",
+      "w": 1060,
+      "h": 1500
+    }
+  ],
   "ashtavakra": [
     {
       "file": "ashtavakra-0",
@@ -128,6 +159,20 @@
       "h": 1500,
       "date": "early 19th century",
       "cut": true
+    }
+  ],
+  "ayyappan": [
+    {
+      "file": "ayyappan-0",
+      "alt": "Aiyanar (Sastha), seated bronze, South India, c. 1300s, Matsuoka Museum of Art, Tokyo. Ayyappan is worshipped as a form of Sastha; this bronze is Aiyanar, not Ayyappan himself",
+      "artist": "Unknown artist (photo: Daderot, CC0)",
+      "license": "CC0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Aiyanar,_South_India,_c._14th_century_AD,_bronze_-_Matsuoka_Museum_of_Art_-_Tokyo,_Japan_-_DSC07172.JPG",
+      "w": 1086,
+      "h": 1500,
+      "date": "c. 1300s",
+      "cut": true,
+      "loop": true
     }
   ],
   "balarama": [
@@ -396,6 +441,30 @@
       "w": 1102,
       "h": 1500,
       "date": "1903"
+    }
+  ],
+  "gandharvas": [
+    {
+      "file": "gandharvas-0",
+      "alt": "A flying gandharva, celestial musician, slate, Karnataka (possibly Dharwar), 1000s",
+      "artist": "The Metropolitan Museum of Art",
+      "license": "CC0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sculpture_of_a_gandharva.jpg",
+      "w": 929,
+      "h": 1500,
+      "cut": true,
+      "loop": true
+    },
+    {
+      "file": "gandharvas-1",
+      "alt": "Tumburu, the horse-headed gandharva musician, with his vina, South Indian painting, c. 1820",
+      "artist": "Unknown artist",
+      "license": "Public domain",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Tumbara.jpg",
+      "w": 1113,
+      "h": 1500,
+      "date": "c. 1820",
+      "cut": true
     }
   ],
   "ganesha": [
@@ -1357,6 +1426,28 @@
       "loop": true
     }
   ],
+  "sati": [
+    {
+      "file": "sati-0",
+      "alt": "Shiva carries the body of Sati, Kalighat painting, c. 1865–75",
+      "artist": "The Metropolitan Museum of Art",
+      "license": "CC0",
+      "sourcePage": "https://www.metmuseum.org/art/collection/search/55034",
+      "w": 1013,
+      "h": 1500,
+      "loop": true
+    },
+    {
+      "file": "sati-1",
+      "alt": "Shiva carries Sati's body on his trident, Kangra (Pahari) painting, c. 1800",
+      "artist": "Unknown artist",
+      "license": "Public domain",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Dakshayani.jpg",
+      "w": 1500,
+      "h": 1055,
+      "date": "c. 1800"
+    }
+  ],
   "savitri": [
     {
       "file": "savitri-0",
@@ -1602,6 +1693,37 @@
       "date": "1896"
     }
   ],
+  "vahanas": [
+    {
+      "file": "vahanas-0",
+      "alt": "Shiva and Parvati ride the bull Nandi, Kalighat painting, Kolkata, 1800s",
+      "artist": "Minneapolis Institute of Art",
+      "license": "CC0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Shiva_and_Parvati_Seated_on_Nandi.jpg",
+      "w": 1008,
+      "h": 1500,
+      "loop": true
+    },
+    {
+      "file": "vahanas-1",
+      "alt": "Shitala rides her donkey, Kalighat painting, c. 1890",
+      "artist": "The Cleveland Museum of Art",
+      "license": "CC0",
+      "sourcePage": "https://clevelandart.org/art/2003.157",
+      "w": 949,
+      "h": 1500
+    },
+    {
+      "file": "vahanas-2",
+      "alt": "Vishnu with Sridevi and Bhudevi rides the eagle Garuda, Ravi Varma studio print, c. 1910",
+      "artist": "Ravi Varma studio",
+      "license": "Public domain",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:%22Garuda_Vahan_Vishnu,%22_from_the_Ravi_Varma_studio,_c.1910%27s_Source-_ebay,_Oct._2009.jpg",
+      "w": 759,
+      "h": 1075,
+      "date": "c. 1910"
+    }
+  ],
   "vali": [
     {
       "file": "vali-0",
@@ -1683,6 +1805,38 @@
       "h": 1500
     }
   ],
+  "vasuki": [
+    {
+      "file": "vasuki-0",
+      "alt": "The churning of the ocean of milk, Vasuki wound round Mount Mandara, Mandi, c. 1780–90",
+      "artist": "The Metropolitan Museum of Art",
+      "license": "CC0",
+      "sourcePage": "https://www.metmuseum.org/art/collection/search/37989",
+      "w": 1500,
+      "h": 1350,
+      "loop": true
+    },
+    {
+      "file": "vasuki-1",
+      "alt": "Gods and asuras churn the ocean with the serpent Vasuki as the rope, South Indian painting, c. 1820",
+      "artist": "Unknown artist",
+      "license": "Public domain",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sagar_manthan_(painting)_circa_1820.jpg",
+      "w": 1500,
+      "h": 930,
+      "date": "c. 1820"
+    },
+    {
+      "file": "vasuki-2",
+      "alt": "Samudra manthan, Vasuki coiled round the churning mountain, Company painting, early 1800s",
+      "artist": "Unknown artist",
+      "license": "Public domain",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Samudramanthana,_the_Churning_of_the_Ocean..jpg",
+      "w": 750,
+      "h": 943,
+      "date": "early 1800s"
+    }
+  ],
   "vayu": [
     {
       "file": "vayu-0",
@@ -1694,6 +1848,28 @@
       "h": 1500,
       "date": "Muromachi period",
       "loop": true
+    }
+  ],
+  "venkateswara": [
+    {
+      "file": "venkateswara-0",
+      "alt": "Vishnu as Venkateshvara, Lord of Tirupati, late 1700s",
+      "artist": "The Metropolitan Museum of Art",
+      "license": "CC0",
+      "sourcePage": "https://www.metmuseum.org/art/collection/search/858236",
+      "w": 1065,
+      "h": 1500,
+      "loop": true
+    },
+    {
+      "file": "venkateswara-1",
+      "alt": "Tirumala Tirupati, the hill shrine of Venkateswara, Ravi Varma Press print, c. 1910",
+      "artist": "Ravi Varma Press",
+      "license": "Public domain",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:%22Tirumala_Tirupati_Mahakshetram,%22_a_religious_print_about_the_site_from_the_Ravi_Varma_Press,_c.1910%27s.jpg",
+      "w": 702,
+      "h": 1000,
+      "date": "c. 1910"
     }
   ],
   "vishnu": [
@@ -1752,6 +1928,20 @@
       "w": 1187,
       "h": 1500,
       "date": "1897"
+    }
+  ],
+  "vithoba": [
+    {
+      "file": "vithoba-0",
+      "alt": "Vishnu as Vithoba of Pandharpur, four-armed, hands on hips, Tiruchirappalli painting, c. 1825",
+      "artist": "Unknown artist",
+      "license": "Public domain",
+      "sourcePage": "https://collections.vam.ac.uk/item/O45883/",
+      "w": 1125,
+      "h": 1500,
+      "date": "c. 1825",
+      "cut": true,
+      "loop": true
     }
   ],
   "yama": [

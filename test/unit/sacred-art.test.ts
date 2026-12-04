@@ -22,7 +22,7 @@ describe('sacred art (S20)', () => {
       expect(Math.max(a.w, a.h), a.file).toBeGreaterThanOrEqual(900);
       expect(a.license).toMatch(/^(Public domain|CC0)$/);
       expect(a.sourcePage).toMatch(
-        /^https:\/\/(commons\.wikimedia|(www\.)?clevelandart|www\.metmuseum)\.org\//,
+        /^https:\/\/(commons\.wikimedia\.org|(www\.)?clevelandart\.org|www\.metmuseum\.org|collections\.vam\.ac\.uk)\//,
       );
     }
   });
