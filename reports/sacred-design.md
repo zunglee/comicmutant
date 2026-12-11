@@ -112,7 +112,7 @@ CC BY-SA, gory (Kalaratri) or showed unclothed newborns (LACMA Ashvins)).
 - **S23 AI illustrations (owner, 2026-12-11).** Owner commissioned original AI images (Gemini image models, own API key
   in gitignored `.env`). Prompts: `content/image-prompts.json`, built by `scripts/image-prompts.py`. Runner:
   `scripts/gen-images.mjs` (resumable; `gen-images-forever.sh` waits out billing stops); MCP tool `generate_image`
-  (`.mcp.json`). Output `public/assets/ai/<group>/<slug>.webp`, PNG masters in gitignored `data/ai-masters/`.
+  (`.mcp.json`). Size 1K by owner choice (cost). Output `public/assets/ai/<group>/<slug>.webp`, PNG masters in gitignored `data/ai-masters/`.
   Who: Hindu figures (260) and our original fighters (30) get portraits. Marvel/DC/anime/other/Indian-comic characters
   (148) are owned by others, so they get an original theme scene with no character, costume or logo. Sikh, Jain and
   Buddhist figures stay image-free (S20). AI images are labelled "AI illustration" wherever shown and never replace or

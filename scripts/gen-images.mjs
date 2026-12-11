@@ -1,5 +1,5 @@
 // Batch-generate every prompt in content/image-prompts.json, non-stop and resumable (ruling S23).
-// Usage: node scripts/gen-images.mjs [--only sacred|fighters|theme] [--limit N] [--size 1K|2K|4K] [--model id]
+// Usage: node scripts/gen-images.mjs [--only sacred|fighters|theme] [--limit N] [--size 1K|2K|4K (default 1K)] [--model id]
 //        [--redo id,id] [--jobs 2]
 // Skips images that already exist. Retries 429/5xx with back-off. Stops cleanly when credits run out (HTTP 402).
 // Progress: reports/ai-images/log.jsonl (one line per attempt, no secrets).
@@ -13,7 +13,7 @@ const arg = (k, d) => {
 };
 const only = arg('only');
 const limit = Number(arg('limit', 1e9));
-const size = arg('size', '2K');
+const size = arg('size', '1K');
 const model = arg('model', DEFAULT_MODEL);
 const jobs = Number(arg('jobs', 2));
 const redo = new Set((arg('redo', '') || '').split(',').filter(Boolean));
