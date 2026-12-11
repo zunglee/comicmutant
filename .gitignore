@@ -15,3 +15,6 @@ reports/clip-shots
 reports/game-shots
 reports/lighthouse
 reports/quiz-shots
+
+# Full-size AI image masters (PNG); the site uses the WebP copies
+data/ai-masters

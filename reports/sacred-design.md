@@ -108,3 +108,12 @@ via Commons): sati, venkateswara, vasuki, gandharvas, ashta-dikpalas, vahanas, a
 as such), vithoba. Fresh critic: licence 8, identity 8, sharpness 7, respect 8, cut-outs 6 → 2 cut-outs dropped, 8 alts and
 1 credit fixed. Still on the motif: aditi, ushas, gayatri, navadurga, ashvins, dhanvantari (only candidates were too small,
 CC BY-SA, gory (Kalaratri) or showed unclothed newborns (LACMA Ashvins)).
+
+- **S23 AI illustrations (owner, 2026-12-11).** Owner commissioned original AI images (Gemini image models, own API key
+  in gitignored `.env`). Prompts: `content/image-prompts.json`, built by `scripts/image-prompts.py`. Runner:
+  `scripts/gen-images.mjs` (resumable; `gen-images-forever.sh` waits out billing stops); MCP tool `generate_image`
+  (`.mcp.json`). Output `public/assets/ai/<group>/<slug>.webp`, PNG masters in gitignored `data/ai-masters/`.
+  Who: Hindu figures (260) and our original fighters (30) get portraits. Marvel/DC/anime/other/Indian-comic characters
+  (148) are owned by others, so they get an original theme scene with no character, costume or logo. Sikh, Jain and
+  Buddhist figures stay image-free (S20). AI images are labelled "AI illustration" wherever shown and never replace or
+  pose as the museum art from S22. Each image is checked by eye before it ships.
