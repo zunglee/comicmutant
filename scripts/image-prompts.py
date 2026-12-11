@@ -10,7 +10,7 @@ import glob, json, re
 
 STYLE = ('Cinematic 3D-render realism blended with hand-painted texture, volumetric light, rich depth, '
          'razor-sharp focus, ultra-detailed, high dynamic range, clean composition with one clear subject.')
-AVOID = ('Avoid: text, letters, captions, watermark, signature, logo, frame border, extra limbs, '
+AVOID = ('Avoid: text, letters, captions, watermark, signature, logo, flags, frame border, extra limbs, '
          'distorted hands or face, blur, noise, low resolution.')
 RESPECT = ('Reverent and family-friendly: fully and traditionally clothed, dignified pose, no blood, no gore, '
            'no severed heads or bodies, no nudity.')

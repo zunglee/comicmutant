@@ -85,3 +85,49 @@ export function save(out, png) {
   ]);
   return `${abs}.webp`;
 }
+
+// Free local engine: FLUX.2-klein-4B (Apache 2.0) via mflux on Apple Silicon. Install: uv tool install mflux.
+export const LOCAL_MODEL = 'Runpod/FLUX.2-klein-4B-mflux-4bit';
+const LOCAL_SIZES = {
+  '3:4': [864, 1152],
+  '16:9': [1344, 768],
+  '1:1': [1024, 1024],
+  '4:3': [1152, 864],
+};
+
+/** One image on this Mac, no API key, no cost. Returns { png }. About 45 s on an M1 Pro. */
+export async function generateLocal(prompt, { aspect = '3:4', seed = 7, steps = 4 } = {}) {
+  const { mkdtempSync, rmSync } = await import('node:fs');
+  const os = await import('node:os');
+  const dir = mkdtempSync(path.join(os.tmpdir(), 'flux-'));
+  const [w, h] = LOCAL_SIZES[aspect] || LOCAL_SIZES['3:4'];
+  try {
+    writeFileSync(path.join(dir, 'p.txt'), prompt);
+    const bin = path.join(os.homedir(), '.local/bin/mflux-generate-flux2');
+    execFileSync(
+      bin,
+      [
+        '--model',
+        LOCAL_MODEL,
+        '--base-model',
+        'flux2-klein-4b',
+        '--prompt-file',
+        path.join(dir, 'p.txt'),
+        '--width',
+        String(w),
+        '--height',
+        String(h),
+        '--steps',
+        String(steps),
+        '--seed',
+        String(seed),
+        '--output',
+        path.join(dir, 'out.png'),
+      ],
+      { stdio: 'ignore', timeout: 900_000 },
+    );
+    return { png: readFileSync(path.join(dir, 'out.png')) };
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+}
