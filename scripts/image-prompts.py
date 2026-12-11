@@ -55,9 +55,25 @@ def colour(h):
     c = tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
     return min(NAMES, key=lambda k: sum((a - b) ** 2 for a, b in zip(NAMES[k], c)))
 
+# Researched visual briefs (content/image-iconography/*.json): subject, look, must, avoid, setting, sources.
+ICON = {x['slug']: x for f in sorted(glob.glob('content/image-iconography/*.json')) for x in json.load(open(f))}
+
+def from_icon(i, kind, style_tail):
+    """Prompt led by the researched look: subject first, exact features next, style last."""
+    avoid = ', '.join(i.get('avoid') or [])
+    return clean(f"{kind}: {i['subject']}. {i['look']} Setting: {i.get('setting', '')}. "
+                 f"Must clearly show: {'; '.join(i.get('must') or [])}. {style_tail} "
+                 + (f"Do not show: {avoid}. " if avoid else '') + AVOID)
+
 out = []
 for p in sorted(glob.glob('content/sacred/hindu/*.json')):
     d = json.load(open(p))
+    if d['slug'] in ICON:
+        kindw = 'Original portrait' if d['group'] == 'asura' else 'Original devotional portrait in Hindu iconography'
+        out.append(dict(id=f"sacred-{d['slug']}", group='sacred', slug=d['slug'], name=d['name'], kind='portrait',
+                        aspect='3:4', out=f"public/assets/ai/sacred/{d['slug']}",
+                        prompt=from_icon(ICON[d['slug']], kindw, f"{STYLE} {RESPECT} {OVERRIDES.get(d['slug'], '')}")))
+        continue
     em = ', '.join(d.get('emblems') or [])
     kindw = 'portrait' if d['group'] == 'asura' else 'devotional portrait'
     text = (f"Original {kindw} of {d['name']} from Hindu tradition: {d['role']}. "
@@ -69,6 +85,12 @@ for p in sorted(glob.glob('content/sacred/hindu/*.json')):
 
 for p in sorted(glob.glob('content/fighters/*.json')):
     d = json.load(open(p)); r = d['rig']; pal = d['theme']['palette']
+    if d['slug'] in ICON:
+        out.append(dict(id=f"fighter-{d['slug']}", group='fighters', slug=d['slug'], name=d['name'].title(),
+                        kind='portrait', aspect='3:4', out=f"public/assets/ai/fighters/{d['slug']}",
+                        prompt=from_icon(ICON[d['slug']], 'Original comic-book fighter, full-body character design',
+                                         f"{STYLE} Family-friendly action, no blood. {OVERRIDES.get(d['slug'], '')}")))
+        continue
     text = (f"Original comic-book fighter character design, full-body hero shot: {d['name'].title()}, known as "
             f"{d['alias'].title()}, a {d['kind']} ({d['archetype'].replace('-', ' ')}). {sentences(d['bio'], 400)} "
             f"Build {r['build']}, headgear {r['head']}, {'with a cape' if r.get('cape') else 'no cape'}, "
@@ -81,6 +103,14 @@ for p in sorted(glob.glob('content/fighters/*.json')):
 
 for p in sorted(glob.glob('content/characters/*/*.json')):
     d = json.load(open(p)); t = d.get('theme') or {}; pal = t.get('palette') or {}
+    if d['slug'] in ICON:
+        out.append(dict(id=f"theme-{d['slug']}", group=f"theme-{d['universe']}", slug=d['slug'], name=d['name'],
+                        kind='theme', aspect='16:9', out=f"public/assets/ai/themes/{d['slug']}",
+                        prompt=from_icon(ICON[d['slug']], 'Original cinematic concept-art environment, empty scene',
+                                         "No people, no figures, no silhouettes, no faces, no costumes, no masks, "
+                                         "no emblems, no logos, no symbols, no text from any existing comic, film or "
+                                         f"anime. {STYLE}")))
+        continue
     text = (f"Original atmospheric concept-art scene that evokes the theme of '{t.get('motif', 'heroism')}' with a "
             f"{t.get('mood', 'dramatic')} mood, in colours {', '.join(dict.fromkeys(colour(v) for v in pal.values())) or 'deep blues and golds'}. "
             "No people, no characters, no faces, no costumes, no masks, no emblems, no logos, no symbols from any "
@@ -92,4 +122,4 @@ for p in sorted(glob.glob('content/characters/*/*.json')):
 json.dump(out, open('content/image-prompts.json', 'w'), indent=2, ensure_ascii=False)
 open('content/image-prompts.json', 'a').write('\n')
 from collections import Counter
-print(len(out), 'prompts', dict(Counter(o['group'].split('-')[0] for o in out)))
+print(len(out), 'prompts', dict(Counter(o['group'].split('-')[0] for o in out)), len(ICON), 'researched')
