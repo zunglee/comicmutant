@@ -1,52 +1,1118 @@
 [
-{"slug":"goku","subject":"Rocky martial-arts wilderness with a tiny island and a stone tournament ring","look":"A wide, bright landscape of steep sandstone pillars and green mountain forest beside a calm turquoise sea, with a small sandy island holding a lone pink-roofed beach hut. In the middle distance a square stone fighting arena sits on open ground, its surface cracked and cratered. Hard blue sky with big cumulus clouds, warm midday sun, crisp cel-shaded colours in orange, deep blue and yellow accents. Four small round orange-toned stones rest in grass in the foreground. Camera low and wide, hero-shot framing, no figures.","must":["steep rocky pillars and mountain forest","small tropical island with a lone hut","square stone tournament arena with cracked floor","clear blue sky with large clouds","orange, blue and yellow palette"],"avoid":["any person, spiky hair silhouette or fighter","orange gi or martial-arts uniform","star-marked orange spheres with readable stars","tails, energy auras, Kamehameha beam","logos or Japanese text"],"setting":"Mountain wilderness, island and tournament arena of Earth in Dragon Ball","sources":["https://en.wikipedia.org/wiki/Goku"]},
-{"slug":"grand-master-robo","subject":"Cold steel crime fortress above a night metropolis, red warning lights","look":"A vast underground command hall of dark gunmetal plates, riveted bulkheads and banks of dim monitors showing blank city grids, lit by harsh red indicator lights and a single cold white beam. Through a tall window an Indian metropolis glows at night far below, with dense concrete towers and flyovers. Cables, hydraulic pistons and a empty heavy chair on a raised platform. Palette grey steel, near black and strong red. Haze and sparks in air. Camera low from the doorway, symmetrical.","must":["gunmetal steel hall with rivets and pistons","wall of dark monitors with red light","night Indian city seen through a tall window","empty command chair on a platform","grey, black and red palette"],"avoid":["any figure, half-metal face or robot man","glowing single laser eye","readable logos or text","a particular robot head shape"],"setting":"Robo's syndicate base overlooking Rajnagar, Raj Comics","sources":["https://en.wikipedia.org/wiki/Super_Commando_Dhruva"]},
-{"slug":"green-arrow","subject":"Forest growing through a ruined city, dawn light on rooftops","look":"A northern American port city skyline at dawn, gritty brick warehouses and glass towers, with a dense green forest reclaiming a bombed street so that trees rise through broken asphalt and cracked storefronts. Drizzle-damp air, low golden light behind grey clouds, wet fire escapes and water towers on rooftops. A lone wooden target board with a few shafts stuck in it leans on a brick wall. Deep forest green, brick brown and slate. Camera at street level looking up the road, no figures.","must":["trees and undergrowth growing through a ruined city street","brick warehouses and towers behind","damp dawn with low golden light","wooden archery target with stuck arrows","forest green, brick brown, slate palette"],"avoid":["any person in a hood or archer silhouette","a drawn bow aimed at camera","a green hooded costume","logos, emblems, text"],"setting":"Star City / Seattle urban forest","sources":["https://en.wikipedia.org/wiki/Green_Arrow"]},
-{"slug":"green-goblin","subject":"Autumn New York rooftops at dusk with orange jack-o-lantern glow","look":"Old Manhattan brick and steel rooftops at dusk in late October, fire escapes and water tanks beneath a violet-orange sky, a suspension bridge glimmering in the distance and a glass corporate tower with a darkened laboratory floor. Dead leaves blow across a roof. Carved glowing pumpkins sit on a ledge, and a thin green mist hangs over the street canyon. Palette sickly green, deep purple and burnt orange against black. Camera low across the rooftop, no figures.","must":["Manhattan rooftops with water tanks and fire escapes","late-October dusk sky in violet and orange","carved glowing pumpkins on a ledge","distant suspension bridge and corporate tower","green mist with purple shadows"],"avoid":["any person, goblin face or mask","gliders, bat-shaped blades","a spider logo or web","text or logos on the tower"],"setting":"Autumn Manhattan and corporate tower rooftops","sources":["https://en.wikipedia.org/wiki/Green_Goblin"]},
-{"slug":"green-lantern-hal-jordan","subject":"Desert test airfield and cosmic green energy sky","look":"A sun-scorched southwestern airfield at dusk: long concrete runway, an open hangar with a half-built jet airframe inside, and a coastal city skyline in the heat haze. Overhead the sky splits into deep space with a vivid green aurora-like energy ribbon and distant stars. A plain old-fashioned hand lantern glows with soft green light on a workbench. Palette emerald green, desert orange and navy. Wide camera from runway end, strong perspective lines, no figures.","must":["long runway with a hangar and aircraft frame","coastal city skyline in haze","sky of stars with green energy ribbon","simple lantern glowing green on a bench","green, orange and navy palette"],"avoid":["any pilot or hero figure","ring on a finger or fist","circular emblem or lantern logo","a battery-shaped monument with readable text"],"setting":"Coast City airfield and space sector","sources":["https://en.wikipedia.org/wiki/Green_Lantern"]},
-{"slug":"green-lantern-john-stewart","subject":"Architect's drafting studio opening onto a patchwork alien city","look":"A large drafting studio with blueprints pinned to walls, scale models of towers and a tilted drawing table, tall windows open onto a patchwork city that fuses buildings of different cultures and shapes, as if districts from several planets were joined together. Sky is deep indigo with stars and bursts of emerald light across the rooftops. An industrial Detroit-like skyline of brick and steel appears faintly on a wall photograph. Palette green, steel grey, warm lamp amber. Wide slightly low camera, no figures.","must":["drafting table with blueprints and model buildings","patchwork city mixing different architectural styles","starry indigo sky with emerald glow","brick industrial skyline photo or backdrop","green, grey and amber palette"],"avoid":["any person or silhouette","a ring, lantern emblem or corps badge","text on blueprints","a visible hero costume"],"setting":"Architect's studio and the Mosaic world near Oa","sources":["https://en.wikipedia.org/wiki/John_Stewart_(character)"]},
-{"slug":"grigori-rasputin","subject":"Misty gothic manor and snowbound Russian ruins with arcane roots","look":"A decaying gothic manor in a cold fog, high pointed windows, collapsed stone arches, and a graveyard of leaning crosses under black pines. Huge pale tree roots of an immense ancient world-tree break through the stone floor, twisting around candle stubs and old books. Wintry Russian dusk, heavy snow, a faint ember-red glow from a crack in the ground. Palette ink black, sooty red, ash grey, in a heavy-shadow woodcut look. Camera low under an arch, no figures.","must":["decaying gothic manor with pointed windows","giant twisted roots through the stone floor","snowy graveyard with leaning crosses and black pines","candles and old books on the ground","black, ash grey and red palette with deep shadows"],"avoid":["any person, bearded face or monk silhouette","a horned red demon","Nazi symbols or flags","readable text or occult symbols"],"setting":"Gothic manor and ruins, Hellboy's occult Europe","sources":["https://en.wikipedia.org/wiki/Hellboy"]},
-{"slug":"hanu-man","subject":"Coastal island village under a giant hill-shaped statue","look":"A lush fictional village on a hilly island off the Indian east coast, thatched and tiled houses with lanes of red earth, a slow river, palm and banyan trees, and the ocean glittering behind. Rising over the village is a huge stone monkey-deity statue carved into a cliff on a rocky hill. Warm golden morning mist, saffron and teal tones, small temple bells, marigold strings. Camera aerial, looking over roofs toward the hill, no figures.","must":["island village near the sea with red earth lanes","green hills and a river","huge carved stone statue on the hill","tile and thatch roofs, palms","saffron, teal and green palette"],"avoid":["any person, monkey-faced hero or tail","a mace or a glowing gem with text","modern signage","readable inscriptions"],"setting":"Anjanadri, fictional island village","sources":["https://en.wikipedia.org/wiki/Hanu-Man"]},
-{"slug":"harley-quinn","subject":"Seaside carnival boardwalk and gothic asylum under a stormy sky","look":"A run-down seaside boardwalk amusement park at dusk: a rusted Ferris wheel, carousel horses, striped tents, and a rickety wooden roller coaster, with bulbs half burned out. Across the harbour a gothic asylum with spires and iron gates sits on a hill in rain-dark clouds. Painted diamond patterns cover a booth wall. Palette red, black, white and bruise-blue with pink highlights. Camera low on the boardwalk, no figures.","must":["rusted Ferris wheel and carousel","striped tents and a wooden roller coaster","gothic asylum with spires across the water","diamond-pattern painted booth wall","red, black, white and blue palette"],"avoid":["any person, clown face, jester hat or pigtails","a giant mallet","playing card or joker emblem","text on signs"],"setting":"Coney Island-style carnival and Gotham asylum","sources":["https://en.wikipedia.org/wiki/Harley_Quinn"]},
-{"slug":"hawkeye","subject":"Traveling carnival grounds at dusk beside a New York mansion","look":"A travelling circus lot at dusk in the American Midwest: big striped canvas tents, a wooden target range with stacked hay bales and painted targets, caravans and string lights coming on. In the distance, over a treeline, the skyline of New York and a large old stately mansion on a hill. Warm late-summer light, long shadows, dust in the air. Palette purple, orange and faded red with straw yellow. Camera at eye height across the lot, no figures.","must":["striped canvas circus tents and caravans","hay-bale archery target range","string lights at dusk","big old mansion and distant city skyline","purple, orange and straw palette"],"avoid":["any person, archer or masked figure","a drawn bow, quiver or arrow in flight at camera","a purple costume","text on tents"],"setting":"Carnival grounds, Iowa and New York","sources":["https://en.wikipedia.org/wiki/Hawkeye_(Clint_Barton)"]},
-{"slug":"hellboy","subject":"Ruined English church in fog with a stony graveyard","look":"A bombed-out country church on a hill in dense, cold fog, roofless nave, broken pointed arches and moss-covered tombstones leaning at angles. Dead black trees, a rusted iron gate, and the faint outline of a gothic castle on a far ridge. Heavy blocks of pure black shadow with flat colours in muted red, teal and mustard, in a bold graphic comic-ink style. Low moon behind cloud. Camera ground level among tombstones, no figures.","must":["roofless ruined church with pointed arches","moss-covered leaning tombstones","thick fog and bare black trees","distant gothic castle on a ridge","heavy black shadows with muted red and teal"],"avoid":["any person, red demon, horn stumps or large stone hand","guns or a trench coat","readable text or occult marks","bright cheerful colours"],"setting":"Ruined English church and folklore Europe","sources":["https://en.wikipedia.org/wiki/Hellboy"]},
-{"slug":"hulk","subject":"Desert test site with a crater and storm over wrecked rock","look":"A New Mexico desert at the edge of a military test range: a wide impact crater with scorched, glassy sand, shattered rock slabs and a toppled concrete observation bunker. A sickly green radiation glow rises from the crater floor under a thunderous purple sky. Distant mesas and a lone dirt road. Boulders thrown around as if by something huge, broken telephone poles. Palette gamma green, dusty tan and storm purple. Camera low and wide, dramatic perspective, no figures.","must":["large crater in desert sand","toppled concrete bunker and broken poles","green glow from the crater","purple storm sky and mesas","scattered huge boulders"],"avoid":["any person, giant muscular figure or shadow","torn purple trousers","handprints or fists","text on equipment"],"setting":"Gamma test site in the New Mexico desert","sources":["https://en.wikipedia.org/wiki/Hulk"]},
-{"slug":"human-torch","subject":"Manhattan skyline at night streaked with fire trails","look":"Night view across the rooftops of Manhattan with a tall old skyscraper laboratory and a communications tower in the middle distance, sky lit by long ribbons of orange and white flame hanging in the air as streaks of heat and smoke. On a nearby suburban Long Island street, a parked classic hot-rod car with flames on its bonnet reflecting on wet pavement. Palette fire orange, electric blue night and white-gold. Camera elevated from a roof edge, no figures.","must":["Manhattan skyline at night","tall laboratory skyscraper with antenna","ribbons of fire streaking across the sky","classic hot rod car reflecting flames","orange against deep blue palette"],"avoid":["any person engulfed in flame or flying figure","a number 4 emblem or blue suit","flare-signal in shape of numerals","text on building"],"setting":"Manhattan skyscraper district and Long Island suburb","sources":["https://en.wikipedia.org/wiki/Human_Torch"]},
-{"slug":"inspector-steel","subject":"Gritty Indian metropolis police precinct under steel-blue night","look":"A dense fictional Indian city at night seen from a police station roof: concrete tenements, flyovers, neon signboards (blank, unreadable), steam rising from rooftops water tanks. A bare police compound below with a parked jeep-style patrol vehicle and barricades, and a hospital-like laboratory window glowing blue at one side. Cool steel-blue and sodium-orange palette, rain-polished roads. Camera slightly high looking along a street, no figures.","must":["dense Indian city rooftops at night","police compound with a plain patrol jeep and barricades","lit laboratory window glowing blue","wet roads reflecting sodium light","steel-blue and orange palette"],"avoid":["any person, robot or cyborg figure","a helmet, badge or readable star emblem","text on signs","a specific car design"],"setting":"Raj Nagar police district, Raj Comics","sources":["https://en.wikipedia.org/wiki/Raj_Comics","https://en.wikipedia.org/wiki/Super_Commando_Dhruva"]},
-{"slug":"invincible","subject":"American suburban street beside a cosmic invasion sky","look":"A quiet American suburban cul-de-sac in bright afternoon, tidy lawns, two-storey houses, a basketball hoop on a driveway and a school bus stop, with torn clouds above showing a huge alien planet and glowing streaks of orbital debris. In the distance a crater from a crash landing and bent power lines. Bright saturated comic colours of sky blue, grass green, with warm yellow light and a hint of red in the sky. Camera low on the street, no figures.","must":["suburban street with lawns and two-storey houses","basketball hoop and mailbox","sky showing a large alien planet","crash crater and bent power lines in distance","bright saturated blue, green and yellow palette"],"avoid":["any person or flying figure","a blue and yellow costume or a mask","a stylised letter emblem","gore or blood"],"setting":"Suburban Earth town and Viltrumite space","sources":["https://en.wikipedia.org/wiki/Invincible_(comics)","https://en.wikipedia.org/wiki/Omni-Man"]},
-{"slug":"invisible-woman","subject":"Gleaming skyscraper laboratory with floating transparent energy shells","look":"A top-floor science lab in a Manhattan tower with white curved consoles, glass walls and a view of the city at sunset. In the air hang clear, faintly shimmering bubble-like force-field shells of milky glass, refracting the orange light and distorting the objects behind them. A circular portal frame glows quietly in one corner. Palette white, sky blue, soft violet with warm sunset orange. Camera mid-height, clean and bright, no figures.","must":["bright futuristic lab with white consoles","clear shimmering force-field bubbles refracting light","glass wall with sunset Manhattan skyline","portal-like ring frame in corner","white, blue and violet palette"],"avoid":["any person or ghost-like outline","a blue uniform or numeral 4","text on screens","a dark moody atmosphere"],"setting":"Skyscraper research lab in Manhattan","sources":["https://en.wikipedia.org/wiki/Invisible_Woman"]},
-{"slug":"iron-man","subject":"Cliffside tech workshop above the sea with armour-forging benches","look":"A sleek modern engineering workshop cantilevered over a Pacific cliff at sunset: glass walls, polished concrete floor, holographic blue schematics hanging in the air, robot arms over a workbench and racks of blank metallic plates and tools. Out of the window, ocean and a coastal highway; on the horizon a tall city tower. A scorched, riveted steel chest plate lies unfinished on the bench. Palette hot-rod red, gold and cool blue glow. Camera wide, slightly low, no figures.","must":["glass-walled cliffside workshop over the ocean","holographic blue schematics","robotic arms and workbench with tools","unfinished metal plates on the bench","red, gold and blue palette"],"avoid":["any person or suited figure","a glowing circular chest reactor","a faceplate or helmet shape","text or brand logos"],"setting":"Seaside cliff workshop and tech corporation lab","sources":["https://en.wikipedia.org/wiki/Iron_Man"]},
-{"slug":"jean-grey","subject":"Quiet New York private school grounds under a sky of cosmic fire","look":"A stately stone mansion school on wooded New England-style grounds with tall oaks, a lawn, a tennis court and a long gravel drive at early evening. The sky above ignites into a huge swirling bird-like mass of golden-orange cosmic flame spreading across stars (as clouds of fire, not a creature). Red autumn leaves float lifted by invisible force. Palette crimson, gold, deep teal with emerald-green accents on windows. Camera low across lawn, no figures.","must":["stone mansion school with tall oaks","gravel drive and lawn at evening","sky filled with swirling golden fire clouds","leaves and small objects floating","crimson, gold and teal palette"],"avoid":["any person, red-haired silhouette or costume","a distinct phoenix-bird logo or outlined bird","an X-shaped emblem","text on gates"],"setting":"Mutant school mansion in Westchester and cosmic sky","sources":["https://en.wikipedia.org/wiki/Jean_Grey"]},
-{"slug":"joker","subject":"Abandoned funfair with chemical plant beside it, purple night","look":"A derelict carnival at night: a crooked house of mirrors, a toppled clown-themed shooting gallery, rotting carousel and a rusted rollercoaster, with a decaying chemical plant of tanks, pipes and smokestacks next door, a green vat overflowing glowing slime into a drain. Purple fog, flickering bulbs and scattered playing cards on wet ground. Gothic city skyline behind. Palette toxic green, royal purple and acid yellow. Camera low and tilted slightly, no figures.","must":["derelict funfair with house of mirrors and carousel","chemical plant with tanks and smokestacks","glowing green vat of slime","scattered playing cards on the ground","purple fog and green palette"],"avoid":["any person, clown face or grin","a purple suit or green hair","a bat emblem or Gotham signage text","readable text"],"setting":"Gotham chemical plant and abandoned amusement park","sources":["https://en.wikipedia.org/wiki/Joker_(character)"]},
-{"slug":"judge-dredd","subject":"Monolithic megacity block towers over a radioactive desert edge","look":"A towering future megalopolis of colossal slab-sided residential blocks, stacked balconies, elevated highways and smog-yellow skies, with sodium streetlight and tiny flying traffic lanes. Beyond a huge wall at the city edge lies a cracked radioactive desert, rusty wrecked vehicles and twisted metal under a red-orange sun. Grimy concrete in greys with acid yellow and rust orange. Camera low on a canyon-like street between towers, no figures.","must":["enormous slab residential block towers with balconies","elevated highways and hover traffic lights","huge city wall at the edge","wrecked vehicles in a cracked desert","grey concrete, smog yellow, rust orange palette"],"avoid":["any person, helmet, visor or uniform","an eagle badge or winged emblem","guns","readable text or street signs"],"setting":"Mega-City One and the Cursed Earth","sources":["https://en.wikipedia.org/wiki/Judge_Dredd"]},
-{"slug":"kaal","subject":"Isolated genetics lab with cages and a sunlit mirror array","look":"A secret research compound at the edge of a barren hill: a cold white laboratory of steel tables, glass tanks full of green fluid and cages in dim corridors, wires and monitors. A wheelchair-sized empty space sits at the centre beside a console. Outside on an arid slope giant mirrors tilted toward the sun sparkle. Palette sterile white, toxic green and orange sunset. Camera wide centred, slightly low, no figures.","must":["sterile lab with glass tanks of green fluid","empty cages along a corridor","large reflective mirror array outside","control console and monitors","white, green and orange palette"],"avoid":["any person, wheelchair rider or creature figure","hybrid animal-people","a virus emblem or text","gore"],"setting":"Hidden mutation laboratory in the hills","sources":["https://en.wikipedia.org/wiki/Krrish_(franchise)"]},
-{"slug":"kanthaswamy","subject":"Village hilltop temple of Muruga with wish letters tied to a tree","look":"A hillside Tamil Nadu temple with a tall gopuram of coloured stucco figures, a spear-shaped (generic) brass lamp and a banyan tree laden with countless folded wish letters tied to its branches. Dry red earth, worn stone steps, marigold garlands, morning haze, and a dusty village road below leading toward a coastal city in the distance. Palette vermilion, temple gold and teal sky. Camera from the steps looking up, no figures.","must":["temple gopuram with colourful stucco figures","banyan tree with many letters tied to branches","stone steps and marigold garlands","dusty village road toward a city","vermilion, gold and teal palette"],"avoid":["any person, rooster costume or mask","bags of money","a cartoon rooster face","readable inscriptions"],"setting":"South Indian hill temple, Tamil Nadu","sources":["https://en.wikipedia.org/wiki/Kanthaswamy"]},
-{"slug":"karima-shapandar","subject":"Dense old Kolkata street meeting a high-tech Sentinel factory","look":"A crowded old Kolkata street at dusk: colonial-era yellow buildings with peeling plaster, tangled power lines, tram tracks, hand-painted shop fronts (blank), and monsoon puddles. At the back of the street a hidden industrial hangar opens, with huge dormant robotic frames, steel scaffolds and blue-white work lights, with sparks. Palette sulphur yellow, wet teal and cold steel with warm window light. Camera low along tram tracks, no figures.","must":["old Kolkata street with colonial buildings and tram lines","tangled overhead wires, monsoon puddles","hidden hangar with dormant giant robot frames","blue-white work lights and sparks","yellow, teal and steel palette"],"avoid":["any person, police officer or cyborg woman","an X-shaped emblem or Sentinel logo","a police badge","text on shops"],"setting":"Kolkata and an anti-mutant robotics facility","sources":["https://en.wikipedia.org/wiki/Karima_Shapandar"]},
-{"slug":"kilvish","subject":"Dark ancient fortress shrine in black cloud with sulphur light","look":"A huge cave-temple fortress of black stone carved with demonic forms, reached by a crooked stair above a bog of thick mist. A pit of burning oil lights the hall in sickly orange and green. Tall iron tridents, chains hanging from the ceiling, skulls piled around a stone throne left empty. Black storm clouds with lightning outside the arch. Palette soot black, sulphur green and ember orange. Camera low from the stairs, no figures.","must":["cave-temple fortress of black stone","pit of burning oil and mist","empty carved stone throne","chains and iron tridents hanging or standing","black, green and ember orange palette"],"avoid":["any person, demon face or black-robed figure","a spiral emblem on chest","readable script","a bright sunlit mood"],"setting":"Dark lair of an ancient evil","sources":["https://en.wikipedia.org/wiki/Shaktimaan"]},
-{"slug":"kingpin","subject":"Rain-slicked Hell's Kitchen alley beneath a penthouse tower","look":"A noir Manhattan scene: a narrow brick alley in Hell's Kitchen, fire escapes, steam from manholes, puddles under a single streetlight, hard side light and deep blacks. Above, a modern glass skyscraper penthouse glows with warm gold light, its top floor decorated with fine art. An empty polished desk stands in the lit penthouse behind glass. Palette black, ink blue, warm gold, white highlights. Camera low, no figures.","must":["rain-slicked brick alley with fire escapes","steam and puddles under a streetlight","glass penthouse lit gold above","empty polished desk visible through glass","black, blue and gold noir palette"],"avoid":["any person or large silhouette","a white suit, cane or diamond pin","a name sign on the tower","text on signs"],"setting":"Hell's Kitchen alley and a penthouse tower, New York","sources":["https://en.wikipedia.org/wiki/Kingpin_(character)"]},
-{"slug":"krrish","subject":"Himalayan village rooftops and a circus tent beneath city lights","look":"A split-feeling landscape in one frame: foreground a mountain village of stone and wooden houses with prayer flags on a snow-dusted Himalayan slope, mist in pine valleys; mid-ground a bright striped circus tent and a high wire between two poles; far background the lit skyline of a modern Asian city and a harbour. Soft morning light, warm golds with cold blues. Camera wide and heroic, no figures.","must":["Himalayan village with stone and wooden houses","snow-dusted pine slopes in mist","striped circus tent with a high wire","distant modern city skyline","gold and cool blue palette"],"avoid":["any person, masked figure or cape","a mask or mask silhouette","a trademark hero symbol","text"],"setting":"Himalayan village, circus and modern Indian city","sources":["https://en.wikipedia.org/wiki/Krrish_(franchise)"]},
-{"slug":"lex-luthor","subject":"Luxurious glass corporate tower penthouse over Metropolis at dusk","look":"A gleaming art-deco-meets-modern metropolis at dusk, with tall, gold-lit towers and a giant glass corporate headquarters. Inside its top office, a huge polished desk, a wall of monitors, a scale city model and a glass case holding a glowing green crystal rock on velvet. Below, a lab with an unfinished armoured exosuit frame on a gantry. Palette cold steel blue, gold and radioactive green. Camera slightly low through the wide window, no figures.","must":["art-deco and glass skyline at dusk","executive office with huge desk and monitors","glowing green crystal rock in a display case","lab with an unfinished armour frame","blue, gold and green palette"],"avoid":["any person, bald head or green-purple warsuit worn","S-shield or any L emblem","a flag or logo on the tower","text on monitors"],"setting":"Metropolis corporate tower","sources":["https://en.wikipedia.org/wiki/Lex_Luthor"]},
-{"slug":"little-superman","subject":"Kerala village lane with a manhole, kid's comic books and open sky","look":"A tropical Kerala neighbourhood after rain: red-tiled houses, coconut palms, a narrow concrete lane with an open manhole in the road and scattered colourful comic books and paper planes on a wall. Paddy fields and backwater canal behind, soft golden afternoon sun, white clouds. A child-sized bicycle rests on its stand. Palette emerald green, terracotta red and bright sky blue. Camera low on the lane, no figures.","must":["Kerala houses with red tile roofs and coconut palms","open manhole in a village lane","comic books and paper planes on a wall","paddy fields and backwater canal","green, terracotta and sky blue palette"],"avoid":["any child, flying figure or cape","an S-shield or red cape","text on comic covers","urban high-rises"],"setting":"Kerala village lane","sources":["https://en.wikipedia.org/wiki/Little_Superman"]},
-{"slug":"loki","subject":"Golden realm of halls above a rainbow bridge and a frozen giant land","look":"A golden mythic fortress city on a cliff in the clouds, spired halls with gold domes, grand stairs, and a shimmering rainbow-hued bridge stretching into starry space toward a distant icy realm of blue crags and frost. An enormous ancient ash tree grows through the courtyard with roots reaching into mist. Green emerald dusk light, a swirling aurora. Palette gold, emerald green, glacier blue and black. Camera wide epic, no figures.","must":["golden spired halls on a cloud cliff","rainbow-coloured bridge into space","giant tree with roots in mist","frozen distant realm of icy crags","gold and emerald palette with aurora"],"avoid":["any person, horned helmet or silhouette","a scepter","a Marvel-style logo or text","a horned crown shape"],"setting":"Asgard, Bifrost and Jotunheim","sources":["https://en.wikipedia.org/wiki/Loki_(Marvel_Comics)"]},
-{"slug":"maaveeran","subject":"Chennai apartment block, slum edge and a cartoonist's desk","look":"A Chennai skyline at dawn: a shoddy high-rise apartment block with cracked concrete and unfinished balconies beside a dense tin-roofed slum, laundry lines and water tanks. In the foreground a newspaper office desk by an open window with hand-drawn comic strip panels and inked pages scattered, brushes and a lit table lamp. Warm hazy sunrise, dusty air. Palette sunrise orange, concrete grey, ink black and teal. Camera from the desk looking out, no figures.","must":["cracked high-rise apartments next to a slum","tin roofs, laundry lines and water tanks","desk with scattered ink comic panels and brushes","hazy Chennai sunrise","orange, grey and teal palette"],"avoid":["any person or cartoonist figure","a warrior character drawn in the panels","readable text or speech bubbles","political posters with faces"],"setting":"Chennai housing blocks and newspaper desk","sources":["https://en.wikipedia.org/wiki/Maaveeran_(2023_film)"]},
-{"slug":"madara-uchiha","subject":"Waterfall valley with giant ruined statues and a dead battlefield","look":"A vast valley carved by war: a roaring waterfall between two colossal weathered stone statues facing each other across a river, with cracked earth, craters and shattered boulders on the shores. Dead trees, drifting grey ash and a blood-red sunset. Far ridge shows traditional wooden compound rooftops of a clan in old Japanese style. A folded paper fan lies on a rock. Palette crimson, charcoal and dusty grey. Camera wide low from the shore, no figures.","must":["two huge stone statues facing across a waterfall river","craters and cracked earth","dead trees and grey ash","traditional Japanese wooden rooftops on a ridge","crimson and charcoal palette"],"avoid":["any person, long-haired silhouette or armour","swirling red eye patterns or sharingan","a giant fan emblem","a full moon with ringed pattern"],"setting":"Valley of the End and Warring States ninja land","sources":["https://en.wikipedia.org/wiki/Madara_Uchiha","https://en.wikipedia.org/wiki/Naruto_Uzumaki"]},
-{"slug":"magneto","subject":"Metal asteroid fortress and iron-filled magnetised landscape","look":"A hollowed asteroid base in orbit, a rugged dark rock shell with polished steel plates, huge interior caverns lit by cool white light, and scrap metal beams, girders, anchors and cars drifting upward on invisible lines of force around a central void. Through a gap a blue Earth glows. Iron filings arc in visible curving field lines across the air. Palette steel grey, deep space black, cool red and violet accents. Camera low inside the cavern, no figures.","must":["rugged asteroid interior with steel plates","girders and debris drifting in curved field lines","iron filings tracing arcs in air","blue Earth through a gap","grey, black and red palette"],"avoid":["any person, caped silhouette or helmet","a horseshoe magnet emblem","Holocaust or swastika imagery","text or flags"],"setting":"Orbital asteroid base and magnetised ruins","sources":["https://en.wikipedia.org/wiki/Magneto_(Marvel_Comics)"]},
-{"slug":"martian-manhunter","subject":"Dead Martian desert city under twin moons and a small Midwest town","look":"A vast red-orange desert with ancient eroded towers and half-buried organic-looking domed buildings, dust devils and two small moons low in a butterscotch sky. Beside the desert in the same panorama a small 1950s Midwest town with diner, water tower and cinemas under a calm sunset; a lone TV set in a shop window. Palette red-orange, olive green and cream. Camera wide, eye height, no figures.","must":["red-orange desert with eroded towers and domes","two small moons in a butterscotch sky","1950s Midwest town with diner and water tower","dust devils and long shadows","orange, olive green and cream palette"],"avoid":["any person, green-skinned humanoid or silhouette","a cape or chest emblem","flying saucers","text on diner signs"],"setting":"Mars ruins and a small American town","sources":["https://en.wikipedia.org/wiki/Martian_Manhunter"]},
-{"slug":"michael-mega-man","subject":"Luxury villa workshop of gadgets, trophies and a failed power experiment","look":"A rich estate's hi-tech garage workshop: polished floors, a rack of homemade metallic armour parts, wires, a glowing glass lab chamber with cracked equipment, and a wall of comic-hero posters (blank, abstract art, no text). Through the window an Indian coastal mansion garden with a swimming pool and a fountain at dusk. Palette cobalt blue, chrome silver, red warning lights and warm yellow. Camera wide, straight-on, no figures.","must":["hi-tech garage workshop with armour parts","glowing lab chamber with cracked glass","wall of blank hero posters","luxurious garden and pool at dusk","blue, chrome and red palette"],"avoid":["any person, masked boy or suit worn","a robot-head helmet shape","a hero emblem or text","a monkey statue"],"setting":"Rich villa workshop in India","sources":["https://en.wikipedia.org/wiki/Hanu-Man"]},
-{"slug":"minnal-murali","subject":"Kerala village church and fields lit by a lightning storm on Christmas Eve","look":"A tropical Kerala village at night during a thunderstorm in the 1990s: a whitewashed church with a bell tower and a tall star-shaped Christmas lantern, red-tiled houses, banana plants, coconut palms and a wet mud road. A massive white bolt of lightning splits the purple sky over a reservoir. Fairy lights glow in the windows. Palette electric white-blue, deep purple, warm lamp orange and rain green. Camera low on the road, no figures.","must":["whitewashed church with a bell tower","Christmas star lantern and fairy lights","coconut palms and red-tiled houses","big lightning bolt over a reservoir","blue-purple night palette with orange lights"],"avoid":["any person, tailor or cape","a lightning-bolt chest emblem","text on shops","a mask or sewing kit design"],"setting":"Kurukkanmoola, fictional Kerala village","sources":["https://en.wikipedia.org/wiki/Minnal_Murali"]},
-{"slug":"mister-fantastic","subject":"Skyscraper research laboratory with a portal to a negative-colour dimension","look":"A top-floor science complex in an old Manhattan skyscraper: cluttered benches with beakers, coils, a huge rocket-shaped test capsule, blackboards of equations (illegible scribbles), chrome tubes bending around the room in long unnatural loops. A tall ring-shaped portal in the wall shows an inverted dark world of green-black skies. Palette electric blue, white, orange and portal green-purple. Camera wide, symmetrical, no figures.","must":["cluttered high-tech laboratory with chrome tubing","rocket capsule on a test stand","blackboards with illegible equations","ring portal showing a dark inverted world","blue, white and orange palette"],"avoid":["any person or stretched limb","a numeral 4 emblem or blue suit","readable equations or text","a ground-level street"],"setting":"Skyscraper laboratory and portal to another dimension","sources":["https://en.wikipedia.org/wiki/Mister_Fantastic","https://en.wikipedia.org/wiki/Invisible_Woman"]},
-{"slug":"mogambo","subject":"Hidden island fortress with missiles and acid tanks, 1980s sets","look":"A rocky tropical island fortress with stone-and-concrete walls, searchlight towers and a missile launch pad with four tall rockets fuelled in rising steam. Inside, a vast hall with throne-like chair of chrome and brass, a command map table, cells with iron bars and a den of bubbling acid tanks. Tall grey-silver walls, hard studio lighting, smoke. Palette steel silver, hot red and gold, deep blue sea. Camera low and wide, no figures.","must":["rocky island fortress with searchlight towers","launch pad with four rockets","hall with a lavish throne-like chair","barred cells and acid tanks","silver, red and gold palette"],"avoid":["any person, villain in wig or cape","a blond wig and silver boots","army troops saluting","readable text or slogans"],"setting":"Mogambo's secret island base","sources":["https://en.wikipedia.org/wiki/Mr._India_(1987_film)"]},
-{"slug":"monkey-d-luffy","subject":"Open ocean of a perilous sea with a small wooden ship and islands","look":"A vast stormy-and-sunny sea split by a dramatic horizon: a small wooden sailing ship (generic caravel with a plain flag and a lion-head bow) on tall waves, a sky island floating among clouds, a giant tropical island with jagged peaks and a whale-sized sea creature's shadow below. Warm saturated manga-adventure colours of sea blue, coral red and golden sun with a straw hat floating on the water. Camera low over waves, no figures.","must":["wooden sailing ship on big waves","floating island among clouds","jagged tropical island and sea creature shadow","straw hat floating on the water","blue, red and gold palette"],"avoid":["any person, rubber-limbed fighter or silhouette","a skull-and-crossbones flag with a hat","exact ship design from the series","text or kanji"],"setting":"The Grand Line sea and its islands","sources":["https://en.wikipedia.org/wiki/Monkey_D._Luffy"]},
-{"slug":"mr-india","subject":"Old Bombay orphans' house with a red-lit room and street at dusk","look":"A big, ageing 1980s Bombay house with a tiled roof, wooden balcony and wide veranda where a long dining table is laid for many children, mismatched chairs and kites on the wall. A reel of red-tinted light falls through a window into one room. Outside, narrow lane with a tea stall, scooter, banners and overhead wires at warm dusk. Palette sepia orange, faded teal, and a strip of ruby red. Camera at street level, no figures.","must":["old Bombay house with veranda and balcony","long dining table with mismatched chairs","red glass or red light in a room","narrow lane with overhead wires and tea stall","orange, teal and ruby palette"],"avoid":["any person, invisible outline or wristband","a gold watch or bracelet","a mocking villain's cape","text on banners"],"setting":"Old house in 1980s Bombay","sources":["https://en.wikipedia.org/wiki/Mr._India_(1987_film)"]},
-{"slug":"mugamoodi","subject":"Night rooftops of a Chennai neighbourhood with a martial arts school","look":"The rooftops and narrow lanes of Triplicane in Chennai at night, water tanks, terraces with clotheslines and tiled temple roofs, humid air and orange sodium lamps. A kung fu school hall with wooden floor, rows of wooden practice dummies and weapon racks lit from the side by a single bulb. In the distance a port with cranes. Palette teal night, sodium orange and shadow black. Camera at rooftop level, no figures.","must":["terraces with water tanks and clotheslines","tiled temple rooftops under sodium lamps","kung fu hall with wooden dummies and weapon racks","harbour cranes in the distance","teal and orange night palette"],"avoid":["any person, masked fighter or silhouette","a cloth or sack mask","text on the school sign","a cape"],"setting":"Triplicane, Chennai","sources":["https://en.wikipedia.org/wiki/Mugamoodi"]},
-{"slug":"nagraj","subject":"Hidden jungle island of snakes with ancient stone ruins and a modern city beyond","look":"A mist-filled tropical island in the Indian Ocean: ruined ancient stone temples wrapped in thick vines, twisting cobras (generic snakes) in the grass, a huge carved stone serpent-hood archway and a pool of jade water. Beyond the jungle at the horizon, a modern Indian metropolis skyline in haze. Shafts of green light through leaves. Palette jade green, bruised blue, gold stonework. Camera low in the ruins, no figures.","must":["vine-wrapped ancient stone temple ruins","many ordinary snakes in grass","carved stone serpent archway","jade pool in the jungle","modern city on the horizon, green palette"],"avoid":["any person, snake-skin costume or silhouette","a hooded cobra emblem on a chest","text or script","a humanoid snake"],"setting":"Nagdweep, a hidden snake island","sources":["https://en.wikipedia.org/wiki/Nagraj"]},
-{"slug":"naruto-uzumaki","subject":"Hidden leaf village below a cliff of carved stone faces","look":"A village in a wide valley of tall green trees: wooden-roofed houses with curved eaves, red lanterns, narrow market streets and a small ramen stand with a noren curtain (blank). Behind the village a cliff with five huge faces carved into the rock face in stone, glowing in warm afternoon sun. Training field with wooden posts in the foreground, scattered kunai-free leaves. Palette leaf green, orange sunset and sky blue. Camera low from the field, no figures.","must":["wooden village houses with curved eaves","carved giant stone faces on a cliff","small ramen stand with a blank curtain","training field with wooden posts","green, orange and blue palette"],"avoid":["any person, orange jumpsuit or whiskers","a leaf-spiral headband symbol","a fox","kanji or text"],"setting":"Hidden village below a carved cliff","sources":["https://en.wikipedia.org/wiki/Naruto_Uzumaki"]},
-{"slug":"nightwing","subject":"Decayed industrial port city rooftops and a circus tent beside them","look":"A rusted industrial city at night, with brick factories, smokestacks venting steam, cranes, cracked billboards, overpasses and dim neon. On one rooftop a set of trapeze rigging and a swinging bar rope hangs between two water towers. Far off, a faded striped circus tent glows with string lights. Rain-washed streets reflect a deep blue light. Palette midnight blue, sodium orange and soot grey. Camera high looking across the rooftops, no figures.","must":["rusty industrial rooftops with smokestacks and cranes","trapeze rigging between water towers","circus tent with string lights in the distance","rain-washed streets with blue reflections","midnight blue and orange palette"],"avoid":["any person, acrobat or silhouette","a bird-shaped emblem","a blue stripe suit","text on billboards"],"setting":"Blüdhaven industrial rooftops and circus","sources":["https://en.wikipedia.org/wiki/Nightwing"]},
-{"slug":"omni-man","subject":"Quiet American suburb with a crashed alien landing site and a dying homeworld in the sky","look":"A neat suburban street in warm afternoon light, with a two-storey family home, a writer's study window full of books, and a clean lawn. Over the roofs, the sky shows a huge cracked, war-scarred orange planet and a drifting fleet of dark metallic ships. At the end of the road a large blackened crater in a field. Palette warm suburban pastels against an ominous red-orange sky. Camera low in the middle of the road, no figures.","must":["neat suburban home with a study window of books","huge war-scarred planet in the sky","fleet of dark ships drifting","blackened crater in a field","pastel suburb under red-orange sky"],"avoid":["any person, mustache, uniform or flying figure","a red-and-white costume","an emblem on the sky","blood"],"setting":"Suburban Earth and Viltrum in space","sources":["https://en.wikipedia.org/wiki/Omni-Man","https://en.wikipedia.org/wiki/Invincible_(comics)"]},
-{"slug":"parmanu","subject":"Delhi skyline with atomic glow and a hidden lab beneath it","look":"A Delhi cityscape at golden hour: India Gate-style arch (generic stone memorial arch), wide tree-lined avenues, rooftops with satellite dishes, and a surveillance camera mast. Under the street a hidden laboratory of steel and glass with glowing amber particles orbiting in a ring and a cutaway of a stylised atom model in lights. Palette bright yellow, black, and steel blue. Camera wide, slightly high, no figures.","must":["Delhi avenues with a stone memorial arch","rooftops with satellite dishes and camera mast","underground lab with a glowing atom-model sculpture","amber particles orbiting in a ring","yellow, black and blue palette"],"avoid":["any person, yellow suit or helmet","a robot figure","text or numerals","a full atom emblem on a chest"],"setting":"Delhi cityscape and a hidden laboratory","sources":["https://en.wikipedia.org/wiki/Parmanu_(comics)"]},
-{"slug":"pavitr-prabhakar","subject":"Monsoon Mumbai rooftops with rickshaws and festival lights","look":"Mumbai in heavy monsoon rain at dusk: crowded rooftops of old chawls, rain-slick laneways with yellow-black auto-rickshaws, strings of marigolds and diwali lamps glowing along balconies, temple spires and a distant sea link bridge. Delicate spider-like silvery threads (plain silk strands) lacing between two buildings in the rain. Palette saffron, magenta, deep blue and wet gold. Camera high on a rooftop, no figures.","must":["old chawl rooftops in monsoon rain","yellow-and-black auto-rickshaws in lanes","marigolds and festival oil lamps on balconies","sea-link bridge in the distance","saffron, magenta and blue palette"],"avoid":["any person, boy in dhoti or masked figure","a spider emblem or spider shape","a red and blue costume","text on signs"],"setting":"Monsoon Mumbai","sources":["https://en.wikipedia.org/wiki/Pavitr_Prabhakar"]},
-{"slug":"professor-x","subject":"Grand New York mansion school with a hidden circular chamber of lights","look":"A large stone mansion with turrets on spacious grounds in Westchester, with a sweeping lawn, old trees, an open library window glowing warm. Inside a vast domed circular chamber with a long metal bridge across a central void, covered with soft blue-white lights and curved consoles, a single empty hovering chair floating at the bridge's end. Palette navy, silver, warm library amber. Camera wide centred, no figures.","must":["stone mansion with turrets and lawn","domed circular chamber with a central bridge","blue-white lights and curved consoles","library window glowing amber","navy, silver and amber palette"],"avoid":["any person, bald head or wheelchair occupant","a headset or helmet","an X-shaped emblem","text on plaques"],"setting":"Mansion school and its hidden mind-amplifier chamber, Westchester","sources":["https://en.wikipedia.org/wiki/Professor_X"]},
-{"slug":"ra-one","subject":"Glowing video game arena merging into a real Mumbai railway terminus","look":"A heritage Victorian-Gothic railway terminus in Mumbai at night, with domed turrets and arches, a hijacked train hurtling into it as blurry motion trails (no people). Half the frame is distorted by a digital game world: floating glowing cubes, red and steel-blue light beams, pixel grids and bullet-time trails. A game controller sits on a bench. Palette steel blue, red and neon white against dark. Camera wide, slightly low, no figures.","must":["Victorian-Gothic railway terminus with domes","train arriving with motion streaks","floating glowing cubes and light beams","game controller on a platform bench","steel blue and red neon palette"],"avoid":["any person, faceless villain or armoured suit","a G-shaped hero emblem","a red-eyed helmet","readable text on screens"],"setting":"Mumbai terminus and a video game realm","sources":["https://en.wikipedia.org/wiki/Ra.One"]},
-{"slug":"ras-al-ghul","subject":"Desert fortress of stone with a glowing green restorative pool","look":"A monumental stone monastery fortress carved into a Himalayan cliff in snow-streaked winds, prayer-flag lines in tatters, with a lower vaulted cavern in which a pool of luminous acid-green water bubbles in a basin of dark stone, vapour rising. Dawn desert sky orange behind a distant mountain pass. Worn stairways and wooden practice swords on racks. Palette jade green, sandstone, deep teal shadows. Camera low from the stairs, no figures.","must":["stone monastery fortress cut into a cliff","pool of glowing green water in a stone basin","snow-streaked Himalayan peaks and desert dawn","racks of wooden practice swords","green, sandstone and teal palette"],"avoid":["any person, robed figure or ninja silhouette","a bat or a demon head emblem","a skull mask","text or inscriptions"],"setting":"Lazarus Pit fortress in the Himalayas and Arabian desert","sources":["https://en.wikipedia.org/wiki/Ra%27s_al_Ghul"]},
-{"slug":"raven","subject":"Quiet other-dimensional monastery under a blood-red sky with a black raven-shaped mist","look":"A mystical monastery on a floating cliff in a purple-black dimension, pale stone halls with arched cloisters, still reflecting pools and shelves of ancient books, all gloomy and silent. Beyond the arches a crimson sky split by a red rift with embers drifting upward, and dark billowing cloud shaped like wings (just a cloud, no bird form). Palette violet, deep indigo, black and crimson accent. Camera low through the cloister, no figures.","must":["pale stone monastery with arched cloisters","still reflecting pool","crimson rift in a purple-black sky","drifting embers and shelves of ancient books","violet and indigo palette"],"avoid":["any person, hooded figure or cloak","a bird-shaped emblem on chest","a red-skinned demon","a jewel on a forehead"],"setting":"Azarath and the dark dimension","sources":["https://en.wikipedia.org/wiki/Raven_(DC_Comics)"]}
+  {
+    "slug": "goku",
+    "subject": "Rocky martial-arts wilderness with a tiny island and a stone tournament ring",
+    "look": "A wide, bright landscape of steep sandstone pillars and green mountain forest beside a calm turquoise sea, with a small sandy island holding a lone pink-roofed beach hut. In the middle distance a square stone fighting arena sits on open ground, its surface cracked and cratered. Hard blue sky with big cumulus clouds, warm midday sun, crisp cel-shaded colours in orange, deep blue and yellow accents. Four small round orange-toned stones rest in grass in the foreground. Camera low and wide, hero-shot framing, no figures.",
+    "must": [
+      "steep rocky pillars and mountain forest",
+      "small tropical island with a lone hut",
+      "square stone tournament arena with cracked floor",
+      "clear blue sky with large clouds",
+      "orange, blue and yellow palette"
+    ],
+    "avoid": [
+      "any person, spiky hair silhouette or fighter",
+      "orange gi or martial-arts uniform",
+      "star-marked orange spheres with readable stars",
+      "tails, energy auras, Kamehameha beam",
+      "logos or Japanese text"
+    ],
+    "setting": "Mountain wilderness, island and tournament arena of Earth in Dragon Ball",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goku"
+    ]
+  },
+  {
+    "slug": "grand-master-robo",
+    "subject": "Cold steel crime fortress above a night metropolis, red warning lights",
+    "look": "A vast underground command hall of dark gunmetal plates, riveted bulkheads and banks of dim monitors showing blank city grids, lit by harsh red indicator lights and a single cold white beam. Through a tall window an Indian metropolis glows at night far below, with dense concrete towers and flyovers. Cables, hydraulic pistons and a empty heavy chair on a raised platform. Palette grey steel, near black and strong red. Haze and sparks in air. Camera low from the doorway, symmetrical.",
+    "must": [
+      "gunmetal steel hall with rivets and pistons",
+      "wall of dark monitors with red light",
+      "night Indian city seen through a tall window",
+      "empty command chair on a platform",
+      "grey, black and red palette"
+    ],
+    "avoid": [
+      "any figure, half-metal face or robot man",
+      "glowing single laser eye",
+      "readable logos or text",
+      "a particular robot head shape"
+    ],
+    "setting": "Robo's syndicate base overlooking Rajnagar, Raj Comics",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Super_Commando_Dhruva"
+    ]
+  },
+  {
+    "slug": "green-arrow",
+    "subject": "Forest growing through a ruined city, dawn light on rooftops",
+    "look": "A northern American port city skyline at dawn, gritty brick warehouses and glass towers, with a dense green forest reclaiming a bombed street so that trees rise through broken asphalt and cracked storefronts. Drizzle-damp air, low golden light behind grey clouds, wet fire escapes and water towers on rooftops. A lone wooden target board with a few shafts stuck in it leans on a brick wall. Deep forest green, brick brown and slate. Camera at street level looking up the road, no figures.",
+    "must": [
+      "trees and undergrowth growing through a ruined city street",
+      "brick warehouses and towers behind",
+      "damp dawn with low golden light",
+      "wooden archery target with stuck arrows",
+      "forest green, brick brown, slate palette"
+    ],
+    "avoid": [
+      "any person in a hood or archer silhouette",
+      "a drawn bow aimed at camera",
+      "a green hooded costume",
+      "logos, emblems, text"
+    ],
+    "setting": "Star City / Seattle urban forest",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Green_Arrow"
+    ]
+  },
+  {
+    "slug": "green-goblin",
+    "subject": "Autumn New York rooftops at dusk with orange jack-o-lantern glow",
+    "look": "Old Manhattan brick and steel rooftops at dusk in late October, fire escapes and water tanks beneath a violet-orange sky, a suspension bridge glimmering in the distance and a glass corporate tower with a darkened laboratory floor. Dead leaves blow across a roof. Carved glowing pumpkins sit on a ledge, and a thin green mist hangs over the street canyon. Palette sickly green, deep purple and burnt orange against black. Camera low across the rooftop, no figures.",
+    "must": [
+      "Manhattan rooftops with water tanks and fire escapes",
+      "late-October dusk sky in violet and orange",
+      "carved glowing pumpkins on a ledge",
+      "distant suspension bridge and corporate tower",
+      "green mist with purple shadows"
+    ],
+    "avoid": [
+      "any person, goblin face or mask",
+      "gliders, bat-shaped blades",
+      "a spider logo or web",
+      "text or logos on the tower"
+    ],
+    "setting": "Autumn Manhattan and corporate tower rooftops",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Green_Goblin"
+    ]
+  },
+  {
+    "slug": "green-lantern-hal-jordan",
+    "subject": "Desert test airfield and cosmic green energy sky",
+    "look": "A sun-scorched southwestern airfield at dusk: long concrete runway, an open hangar with a half-built jet airframe inside, and a coastal city skyline in the heat haze. Overhead the sky splits into deep space with a vivid green aurora-like energy ribbon and distant stars. A pilot's helmet and flight jacket rest on a workbench. Palette emerald green, desert orange and navy. Wide camera from runway end, strong perspective lines, no figures.",
+    "must": [
+      "long runway with a hangar and aircraft frame",
+      "coastal city skyline in haze",
+      "sky of stars with green energy ribbon",
+      "pilot helmet on a workbench",
+      "green, orange and navy palette"
+    ],
+    "avoid": [
+      "any pilot or hero figure",
+      "ring on a finger or fist",
+      "circular emblem or lantern logo",
+      "a battery-shaped monument with readable text",
+      "lantern",
+      "ring"
+    ],
+    "setting": "Coast City airfield and space sector",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Green_Lantern"
+    ]
+  },
+  {
+    "slug": "green-lantern-john-stewart",
+    "subject": "Architect's drafting studio opening onto a patchwork alien city",
+    "look": "A large drafting studio with blueprints pinned to walls, scale models of towers and a tilted drawing table, tall windows open onto a patchwork city that fuses buildings of different cultures and shapes, as if districts from several planets were joined together. Sky is deep indigo with stars and bursts of emerald light across the rooftops. An industrial Detroit-like skyline of brick and steel appears faintly on a wall photograph. Palette green, steel grey, warm lamp amber. Wide slightly low camera, no figures.",
+    "must": [
+      "drafting table with blueprints and model buildings",
+      "patchwork city mixing different architectural styles",
+      "starry indigo sky with emerald glow",
+      "brick industrial skyline photo or backdrop",
+      "green, grey and amber palette"
+    ],
+    "avoid": [
+      "any person or silhouette",
+      "a ring, lantern emblem or corps badge",
+      "text on blueprints",
+      "a visible hero costume"
+    ],
+    "setting": "Architect's studio and the Mosaic world near Oa",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Stewart_(character)"
+    ]
+  },
+  {
+    "slug": "grigori-rasputin",
+    "subject": "Misty gothic manor and snowbound Russian ruins with arcane roots",
+    "look": "A decaying gothic manor in a cold fog, high pointed windows, collapsed stone arches, and a graveyard of leaning crosses under black pines. Huge pale tree roots of an immense ancient world-tree break through the stone floor, twisting around candle stubs and old books. Wintry Russian dusk, heavy snow, a faint ember-red glow from a crack in the ground. Palette ink black, sooty red, ash grey, in a heavy-shadow woodcut look. Camera low under an arch, no figures.",
+    "must": [
+      "decaying gothic manor with pointed windows",
+      "giant twisted roots through the stone floor",
+      "snowy graveyard with leaning crosses and black pines",
+      "candles and old books on the ground",
+      "black, ash grey and red palette with deep shadows"
+    ],
+    "avoid": [
+      "any person, bearded face or monk silhouette",
+      "a horned red demon",
+      "Nazi symbols or flags",
+      "readable text or occult symbols"
+    ],
+    "setting": "Gothic manor and ruins, Hellboy's occult Europe",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hellboy"
+    ]
+  },
+  {
+    "slug": "hanu-man",
+    "subject": "Coastal island village under a giant hill-shaped statue",
+    "look": "A lush fictional village on a hilly island off the Indian east coast, thatched and tiled houses with lanes of red earth, a slow river, palm and banyan trees, and the ocean glittering behind. Rising over the village is a huge stone monkey-deity statue carved into a cliff on a rocky hill. Warm golden morning mist, saffron and teal tones, small temple bells, marigold strings. Camera aerial, looking over roofs toward the hill, no figures.",
+    "must": [
+      "island village near the sea with red earth lanes",
+      "green hills and a river",
+      "huge carved stone statue on the hill",
+      "tile and thatch roofs, palms",
+      "saffron, teal and green palette"
+    ],
+    "avoid": [
+      "any person, monkey-faced hero or tail",
+      "a mace or a glowing gem with text",
+      "modern signage",
+      "readable inscriptions"
+    ],
+    "setting": "Anjanadri, fictional island village",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hanu-Man"
+    ]
+  },
+  {
+    "slug": "harley-quinn",
+    "subject": "Seaside carnival boardwalk and gothic asylum under a stormy sky",
+    "look": "A run-down seaside boardwalk amusement park at dusk: a rusted Ferris wheel, carousel horses, striped tents, and a rickety wooden roller coaster, with bulbs half burned out. Across the harbour a gothic asylum with spires and iron gates sits on a hill in rain-dark clouds. Painted diamond patterns cover a booth wall. Palette red, black, white and bruise-blue with pink highlights. Camera low on the boardwalk, no figures.",
+    "must": [
+      "rusted Ferris wheel and carousel",
+      "striped tents and a wooden roller coaster",
+      "gothic asylum with spires across the water",
+      "diamond-pattern painted booth wall",
+      "red, black, white and blue palette"
+    ],
+    "avoid": [
+      "any person, clown face, jester hat or pigtails",
+      "a giant mallet",
+      "playing card or joker emblem",
+      "text on signs"
+    ],
+    "setting": "Coney Island-style carnival and Gotham asylum",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harley_Quinn"
+    ]
+  },
+  {
+    "slug": "hawkeye",
+    "subject": "Traveling carnival grounds at dusk beside a New York mansion",
+    "look": "A travelling circus lot at dusk in the American Midwest: big striped canvas tents, a wooden target range with stacked hay bales and painted targets, caravans and string lights coming on. In the distance, over a treeline, the skyline of New York and a large old stately mansion on a hill. Warm late-summer light, long shadows, dust in the air. Palette purple, orange and faded red with straw yellow. Camera at eye height across the lot, no figures.",
+    "must": [
+      "striped canvas circus tents and caravans",
+      "hay-bale archery target range",
+      "string lights at dusk",
+      "big old mansion and distant city skyline",
+      "purple, orange and straw palette"
+    ],
+    "avoid": [
+      "any person, archer or masked figure",
+      "a drawn bow, quiver or arrow in flight at camera",
+      "a purple costume",
+      "text on tents"
+    ],
+    "setting": "Carnival grounds, Iowa and New York",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hawkeye_(Clint_Barton)"
+    ]
+  },
+  {
+    "slug": "hellboy",
+    "subject": "Ruined English church in fog with a stony graveyard",
+    "look": "A bombed-out country church on a hill in dense, cold fog, roofless nave, broken pointed arches and moss-covered tombstones leaning at angles. Dead black trees, a rusted iron gate, and the faint outline of a gothic castle on a far ridge. Heavy blocks of pure black shadow with flat colours in muted red, teal and mustard, in a bold graphic comic-ink style. Low moon behind cloud. Camera ground level among tombstones, no figures.",
+    "must": [
+      "roofless ruined church with pointed arches",
+      "moss-covered leaning tombstones",
+      "thick fog and bare black trees",
+      "distant gothic castle on a ridge",
+      "heavy black shadows with muted red and teal"
+    ],
+    "avoid": [
+      "any person, red demon, horn stumps or large stone hand",
+      "guns or a trench coat",
+      "readable text or occult marks",
+      "bright cheerful colours"
+    ],
+    "setting": "Ruined English church and folklore Europe",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hellboy"
+    ]
+  },
+  {
+    "slug": "hulk",
+    "subject": "Desert test site with a crater and storm over wrecked rock",
+    "look": "A New Mexico desert at the edge of a military test range: a wide impact crater with scorched, glassy sand, shattered rock slabs and a toppled concrete observation bunker. A sickly green radiation glow rises from the crater floor under a thunderous purple sky. Distant mesas and a lone dirt road. Boulders thrown around as if by something huge, broken telephone poles. Palette gamma green, dusty tan and storm purple. Camera low and wide, dramatic perspective, no figures.",
+    "must": [
+      "large crater in desert sand",
+      "toppled concrete bunker and broken poles",
+      "green glow from the crater",
+      "purple storm sky and mesas",
+      "scattered huge boulders"
+    ],
+    "avoid": [
+      "any person, giant muscular figure or shadow",
+      "torn purple trousers",
+      "handprints or fists",
+      "text on equipment"
+    ],
+    "setting": "Gamma test site in the New Mexico desert",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hulk"
+    ]
+  },
+  {
+    "slug": "human-torch",
+    "subject": "Manhattan skyline at night streaked with fire trails",
+    "look": "Night view across the rooftops of Manhattan with a tall old skyscraper laboratory and a communications tower in the middle distance, sky lit by long ribbons of orange and white flame hanging in the air as streaks of heat and smoke. On a nearby suburban Long Island street, a parked classic hot-rod car with flames on its bonnet reflecting on wet pavement. Palette fire orange, electric blue night and white-gold. Camera elevated from a roof edge, no figures.",
+    "must": [
+      "Manhattan skyline at night",
+      "tall laboratory skyscraper with antenna",
+      "ribbons of fire streaking across the sky",
+      "classic hot rod car reflecting flames",
+      "orange against deep blue palette"
+    ],
+    "avoid": [
+      "any person engulfed in flame or flying figure",
+      "a number 4 emblem or blue suit",
+      "flare-signal in shape of numerals",
+      "text on building"
+    ],
+    "setting": "Manhattan skyscraper district and Long Island suburb",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Human_Torch"
+    ]
+  },
+  {
+    "slug": "inspector-steel",
+    "subject": "Gritty Indian metropolis police precinct under steel-blue night",
+    "look": "A dense fictional Indian city at night seen from a police station roof: concrete tenements, flyovers, neon signboards (blank, unreadable), steam rising from rooftops water tanks. A bare police compound below with a parked jeep-style patrol vehicle and barricades, and a hospital-like laboratory window glowing blue at one side. Cool steel-blue and sodium-orange palette, rain-polished roads. Camera slightly high looking along a street, no figures.",
+    "must": [
+      "dense Indian city rooftops at night",
+      "police compound with a plain patrol jeep and barricades",
+      "lit laboratory window glowing blue",
+      "wet roads reflecting sodium light",
+      "steel-blue and orange palette"
+    ],
+    "avoid": [
+      "any person, robot or cyborg figure",
+      "a helmet, badge or readable star emblem",
+      "text on signs",
+      "a specific car design"
+    ],
+    "setting": "Raj Nagar police district, Raj Comics",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raj_Comics",
+      "https://en.wikipedia.org/wiki/Super_Commando_Dhruva"
+    ]
+  },
+  {
+    "slug": "invincible",
+    "subject": "American suburban street beside a cosmic invasion sky",
+    "look": "A quiet American suburban cul-de-sac in bright afternoon, tidy lawns, two-storey houses, a basketball hoop on a driveway and a school bus stop, with torn clouds above showing a huge alien planet and glowing streaks of orbital debris. In the distance a crater from a crash landing and bent power lines. Bright saturated comic colours of sky blue, grass green, with warm yellow light and a hint of red in the sky. Camera low on the street, no figures.",
+    "must": [
+      "suburban street with lawns and two-storey houses",
+      "basketball hoop and mailbox",
+      "sky showing a large alien planet",
+      "crash crater and bent power lines in distance",
+      "bright saturated blue, green and yellow palette"
+    ],
+    "avoid": [
+      "any person or flying figure",
+      "a blue and yellow costume or a mask",
+      "a stylised letter emblem",
+      "gore or blood"
+    ],
+    "setting": "Suburban Earth town and Viltrumite space",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Invincible_(comics)",
+      "https://en.wikipedia.org/wiki/Omni-Man"
+    ]
+  },
+  {
+    "slug": "invisible-woman",
+    "subject": "Gleaming skyscraper laboratory with floating transparent energy shells",
+    "look": "A top-floor science lab in a Manhattan tower with white curved consoles, glass walls and a view of the city at sunset. In the air hang clear, faintly shimmering bubble-like force-field shells of milky glass, refracting the orange light and distorting the objects behind them. A circular portal frame glows quietly in one corner. Palette white, sky blue, soft violet with warm sunset orange. Camera mid-height, clean and bright, no figures.",
+    "must": [
+      "bright futuristic lab with white consoles",
+      "clear shimmering force-field bubbles refracting light",
+      "glass wall with sunset Manhattan skyline",
+      "portal-like ring frame in corner",
+      "white, blue and violet palette"
+    ],
+    "avoid": [
+      "any person or ghost-like outline",
+      "a blue uniform or numeral 4",
+      "text on screens",
+      "a dark moody atmosphere"
+    ],
+    "setting": "Skyscraper research lab in Manhattan",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Invisible_Woman"
+    ]
+  },
+  {
+    "slug": "iron-man",
+    "subject": "Cliffside tech workshop above the sea with armour-forging benches",
+    "look": "A sleek modern engineering workshop cantilevered over a Pacific cliff at sunset: glass walls, polished concrete floor, holographic blue schematics hanging in the air, robot arms over a workbench and racks of blank metallic plates and tools. Out of the window, ocean and a coastal highway; on the horizon a tall city tower. A scorched, riveted steel chest plate lies unfinished on the bench. Palette hot-rod red, gold and cool blue glow. Camera wide, slightly low, no figures.",
+    "must": [
+      "glass-walled cliffside workshop over the ocean",
+      "holographic blue schematics",
+      "robotic arms and workbench with tools",
+      "unfinished metal plates on the bench",
+      "red, gold and blue palette"
+    ],
+    "avoid": [
+      "any person or suited figure",
+      "a glowing circular chest reactor",
+      "a faceplate or helmet shape",
+      "text or brand logos"
+    ],
+    "setting": "Seaside cliff workshop and tech corporation lab",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Iron_Man"
+    ]
+  },
+  {
+    "slug": "jean-grey",
+    "subject": "Quiet New York private school grounds under a sky of cosmic fire",
+    "look": "A stately stone mansion school on wooded New England-style grounds with tall oaks, a lawn, a tennis court and a long gravel drive at early evening. The sky above ignites into a huge swirling bird-like mass of golden-orange cosmic flame spreading across stars (as clouds of fire, not a creature). Red autumn leaves float lifted by invisible force. Palette crimson, gold, deep teal with emerald-green accents on windows. Camera low across lawn, no figures.",
+    "must": [
+      "stone mansion school with tall oaks",
+      "gravel drive and lawn at evening",
+      "sky filled with swirling golden fire clouds",
+      "leaves and small objects floating",
+      "crimson, gold and teal palette"
+    ],
+    "avoid": [
+      "any person, red-haired silhouette or costume",
+      "a distinct phoenix-bird logo or outlined bird",
+      "an X-shaped emblem",
+      "text on gates"
+    ],
+    "setting": "Mutant school mansion in Westchester and cosmic sky",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jean_Grey"
+    ]
+  },
+  {
+    "slug": "joker",
+    "subject": "Abandoned funfair with chemical plant beside it, purple night",
+    "look": "A derelict carnival at night: a crooked house of mirrors, a toppled clown-themed shooting gallery, rotting carousel and a rusted rollercoaster, with a decaying chemical plant of tanks, pipes and smokestacks next door, a green vat overflowing glowing slime into a drain. Purple fog, flickering bulbs and scattered playing cards on wet ground. Gothic city skyline behind. Palette toxic green, royal purple and acid yellow. Camera low and tilted slightly, no figures.",
+    "must": [
+      "derelict funfair with house of mirrors and carousel",
+      "chemical plant with tanks and smokestacks",
+      "glowing green vat of slime",
+      "scattered playing cards on the ground",
+      "purple fog and green palette"
+    ],
+    "avoid": [
+      "any person, clown face or grin",
+      "a purple suit or green hair",
+      "a bat emblem or Gotham signage text",
+      "readable text"
+    ],
+    "setting": "Gotham chemical plant and abandoned amusement park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joker_(character)"
+    ]
+  },
+  {
+    "slug": "judge-dredd",
+    "subject": "Monolithic megacity block towers over a radioactive desert edge",
+    "look": "A towering future megalopolis of colossal slab-sided residential blocks, stacked balconies, elevated highways and smog-yellow skies, with sodium streetlight and tiny flying traffic lanes. Beyond a huge wall at the city edge lies a cracked radioactive desert, rusty wrecked vehicles and twisted metal under a red-orange sun. Grimy concrete in greys with acid yellow and rust orange. Camera low on a canyon-like street between towers, no figures.",
+    "must": [
+      "enormous slab residential block towers with balconies",
+      "elevated highways and hover traffic lights",
+      "huge city wall at the edge",
+      "wrecked vehicles in a cracked desert",
+      "grey concrete, smog yellow, rust orange palette"
+    ],
+    "avoid": [
+      "any person, helmet, visor or uniform",
+      "an eagle badge or winged emblem",
+      "guns",
+      "readable text or street signs"
+    ],
+    "setting": "Mega-City One and the Cursed Earth",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Judge_Dredd"
+    ]
+  },
+  {
+    "slug": "kaal",
+    "subject": "Isolated genetics lab with cages and a sunlit mirror array",
+    "look": "A secret research compound at the edge of a barren hill: a cold white laboratory of steel tables, glass tanks full of green fluid and cages in dim corridors, wires and monitors. A wheelchair-sized empty space sits at the centre beside a console. Outside on an arid slope giant mirrors tilted toward the sun sparkle. Palette sterile white, toxic green and orange sunset. Camera wide centred, slightly low, no figures.",
+    "must": [
+      "sterile lab with glass tanks of green fluid",
+      "empty cages along a corridor",
+      "large reflective mirror array outside",
+      "control console and monitors",
+      "white, green and orange palette"
+    ],
+    "avoid": [
+      "any person, wheelchair rider or creature figure",
+      "hybrid animal-people",
+      "a virus emblem or text",
+      "gore"
+    ],
+    "setting": "Hidden mutation laboratory in the hills",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Krrish_(franchise)"
+    ]
+  },
+  {
+    "slug": "kanthaswamy",
+    "subject": "Village hilltop temple of Muruga with wish letters tied to a tree",
+    "look": "A hillside Tamil Nadu temple with a tall gopuram of coloured stucco figures, a spear-shaped (generic) brass lamp and a banyan tree laden with countless folded wish letters tied to its branches. Dry red earth, worn stone steps, marigold garlands, morning haze, and a dusty village road below leading toward a coastal city in the distance. Palette vermilion, temple gold and teal sky. Camera from the steps looking up, no figures.",
+    "must": [
+      "temple gopuram with colourful stucco figures",
+      "banyan tree with many letters tied to branches",
+      "stone steps and marigold garlands",
+      "dusty village road toward a city",
+      "vermilion, gold and teal palette"
+    ],
+    "avoid": [
+      "any person, rooster costume or mask",
+      "bags of money",
+      "a cartoon rooster face",
+      "readable inscriptions"
+    ],
+    "setting": "South Indian hill temple, Tamil Nadu",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kanthaswamy"
+    ]
+  },
+  {
+    "slug": "karima-shapandar",
+    "subject": "Dense old Kolkata street meeting a high-tech Sentinel factory",
+    "look": "A quiet, deserted old Kolkata street at dusk after the rain: colonial-era yellow buildings with peeling plaster, tangled power lines, tram tracks, shuttered shop fronts (blank), and monsoon puddles. At the back of the street a hidden industrial hangar opens, with dismantled machine parts in crates, steel scaffolds and blue-white work lights, with sparks. Palette sulphur yellow, wet teal and cold steel with warm window light. Camera low along tram tracks, no figures.",
+    "must": [
+      "old Kolkata street with colonial buildings and tram lines",
+      "tangled overhead wires, monsoon puddles",
+      "hidden hangar with machine parts in crates",
+      "blue-white work lights and sparks",
+      "yellow, teal and steel palette"
+    ],
+    "avoid": [
+      "any person, police officer or cyborg woman",
+      "an X-shaped emblem or Sentinel logo",
+      "a police badge",
+      "text on shops",
+      "robot",
+      "humanoid figure",
+      "people"
+    ],
+    "setting": "Kolkata and an anti-mutant robotics facility",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Karima_Shapandar"
+    ]
+  },
+  {
+    "slug": "kilvish",
+    "subject": "Dark ancient fortress shrine in black cloud with sulphur light",
+    "look": "A huge cave-temple fortress of black stone carved with demonic forms, reached by a crooked stair above a bog of thick mist. A pit of burning oil lights the hall in sickly orange and green. Tall iron tridents, chains hanging from the ceiling, skulls piled around a stone throne left empty. Black storm clouds with lightning outside the arch. Palette soot black, sulphur green and ember orange. Camera low from the stairs, no figures.",
+    "must": [
+      "cave-temple fortress of black stone",
+      "pit of burning oil and mist",
+      "empty carved stone throne",
+      "chains and iron tridents hanging or standing",
+      "black, green and ember orange palette"
+    ],
+    "avoid": [
+      "any person, demon face or black-robed figure",
+      "a spiral emblem on chest",
+      "readable script",
+      "a bright sunlit mood"
+    ],
+    "setting": "Dark lair of an ancient evil",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shaktimaan"
+    ]
+  },
+  {
+    "slug": "kingpin",
+    "subject": "Rain-slicked Hell's Kitchen alley beneath a penthouse tower",
+    "look": "A noir Manhattan scene: a narrow brick alley in Hell's Kitchen, fire escapes, steam from manholes, puddles under a single streetlight, hard side light and deep blacks. Above, a modern glass skyscraper penthouse glows with warm gold light, its top floor decorated with fine art. An empty polished desk stands in the lit penthouse behind glass. Palette black, ink blue, warm gold, white highlights. Camera low, no figures.",
+    "must": [
+      "rain-slicked brick alley with fire escapes",
+      "steam and puddles under a streetlight",
+      "glass penthouse lit gold above",
+      "empty polished desk visible through glass",
+      "black, blue and gold noir palette"
+    ],
+    "avoid": [
+      "any person or large silhouette",
+      "a white suit, cane or diamond pin",
+      "a name sign on the tower",
+      "text on signs"
+    ],
+    "setting": "Hell's Kitchen alley and a penthouse tower, New York",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kingpin_(character)"
+    ]
+  },
+  {
+    "slug": "krrish",
+    "subject": "Himalayan village rooftops and a circus tent beneath city lights",
+    "look": "A split-feeling landscape in one frame: foreground a mountain village of stone and wooden houses with prayer flags on a snow-dusted Himalayan slope, mist in pine valleys; mid-ground a bright striped circus tent and a high wire between two poles; far background the lit skyline of a modern Asian city and a harbour. Soft morning light, warm golds with cold blues. Camera wide and heroic, no figures.",
+    "must": [
+      "Himalayan village with stone and wooden houses",
+      "snow-dusted pine slopes in mist",
+      "striped circus tent with a high wire",
+      "distant modern city skyline",
+      "gold and cool blue palette"
+    ],
+    "avoid": [
+      "any person, masked figure or cape",
+      "a mask or mask silhouette",
+      "a trademark hero symbol",
+      "text"
+    ],
+    "setting": "Himalayan village, circus and modern Indian city",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Krrish_(franchise)"
+    ]
+  },
+  {
+    "slug": "lex-luthor",
+    "subject": "Luxurious glass corporate tower penthouse over Metropolis at dusk",
+    "look": "A gleaming art-deco-meets-modern metropolis at dusk, with tall, gold-lit towers and a giant glass corporate headquarters. Inside its top office, a huge polished desk, a wall of monitors, a scale city model and a glass case holding a glowing green crystal rock on velvet. Below, a lab with an unfinished armoured exosuit frame on a gantry. Palette cold steel blue, gold and radioactive green. Camera slightly low through the wide window, no figures.",
+    "must": [
+      "art-deco and glass skyline at dusk",
+      "executive office with huge desk and monitors",
+      "glowing green crystal rock in a display case",
+      "lab with an unfinished armour frame",
+      "blue, gold and green palette"
+    ],
+    "avoid": [
+      "any person, bald head or green-purple warsuit worn",
+      "S-shield or any L emblem",
+      "a flag or logo on the tower",
+      "text on monitors"
+    ],
+    "setting": "Metropolis corporate tower",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lex_Luthor"
+    ]
+  },
+  {
+    "slug": "little-superman",
+    "subject": "Kerala village lane with a manhole, kid's comic books and open sky",
+    "look": "A tropical Kerala neighbourhood after rain: red-tiled houses, coconut palms, a narrow concrete lane with an open manhole in the road and scattered colourful comic books and paper planes on a wall. Paddy fields and backwater canal behind, soft golden afternoon sun, white clouds. A child-sized bicycle rests on its stand. Palette emerald green, terracotta red and bright sky blue. Camera low on the lane, no figures.",
+    "must": [
+      "Kerala houses with red tile roofs and coconut palms",
+      "open manhole in a village lane",
+      "comic books and paper planes on a wall",
+      "paddy fields and backwater canal",
+      "green, terracotta and sky blue palette"
+    ],
+    "avoid": [
+      "any child, flying figure or cape",
+      "an S-shield or red cape",
+      "text on comic covers",
+      "urban high-rises"
+    ],
+    "setting": "Kerala village lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Little_Superman"
+    ]
+  },
+  {
+    "slug": "loki",
+    "subject": "Golden realm of halls above a rainbow bridge and a frozen giant land",
+    "look": "A golden mythic fortress city on a cliff in the clouds, spired halls with gold domes, grand stairs, and a shimmering rainbow-hued bridge stretching into starry space toward a distant icy realm of blue crags and frost. An enormous ancient ash tree grows through the courtyard with roots reaching into mist. Green emerald dusk light, a swirling aurora. Palette gold, emerald green, glacier blue and black. Camera wide epic, no figures.",
+    "must": [
+      "golden spired halls on a cloud cliff",
+      "rainbow-coloured bridge into space",
+      "giant tree with roots in mist",
+      "frozen distant realm of icy crags",
+      "gold and emerald palette with aurora"
+    ],
+    "avoid": [
+      "any person, horned helmet or silhouette",
+      "a scepter",
+      "a Marvel-style logo or text",
+      "a horned crown shape"
+    ],
+    "setting": "Asgard, Bifrost and Jotunheim",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loki_(Marvel_Comics)"
+    ]
+  },
+  {
+    "slug": "maaveeran",
+    "subject": "Chennai apartment block, slum edge and a cartoonist's desk",
+    "look": "A Chennai skyline at dawn: a shoddy high-rise apartment block with cracked concrete and unfinished balconies beside a dense tin-roofed slum, laundry lines and water tanks. In the foreground a newspaper office desk by an open window with hand-drawn comic strip panels and inked pages scattered, brushes and a lit table lamp. Warm hazy sunrise, dusty air. Palette sunrise orange, concrete grey, ink black and teal. Camera from the desk looking out, no figures.",
+    "must": [
+      "cracked high-rise apartments next to a slum",
+      "tin roofs, laundry lines and water tanks",
+      "desk with scattered ink comic panels and brushes",
+      "hazy Chennai sunrise",
+      "orange, grey and teal palette"
+    ],
+    "avoid": [
+      "any person or cartoonist figure",
+      "a warrior character drawn in the panels",
+      "readable text or speech bubbles",
+      "political posters with faces"
+    ],
+    "setting": "Chennai housing blocks and newspaper desk",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maaveeran_(2023_film)"
+    ]
+  },
+  {
+    "slug": "madara-uchiha",
+    "subject": "Waterfall valley with giant ruined statues and a dead battlefield",
+    "look": "A vast valley carved by war: a roaring waterfall between two colossal weathered stone statues facing each other across a river, with cracked earth, craters and shattered boulders on the shores. Dead trees, drifting grey ash and a blood-red sunset. Far ridge shows traditional wooden compound rooftops of a clan in old Japanese style. A folded paper fan lies on a rock. Palette crimson, charcoal and dusty grey. Camera wide low from the shore, no figures.",
+    "must": [
+      "two huge stone statues facing across a waterfall river",
+      "craters and cracked earth",
+      "dead trees and grey ash",
+      "traditional Japanese wooden rooftops on a ridge",
+      "crimson and charcoal palette"
+    ],
+    "avoid": [
+      "any person, long-haired silhouette or armour",
+      "swirling red eye patterns or sharingan",
+      "a giant fan emblem",
+      "a full moon with ringed pattern"
+    ],
+    "setting": "Valley of the End and Warring States ninja land",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Madara_Uchiha",
+      "https://en.wikipedia.org/wiki/Naruto_Uzumaki"
+    ]
+  },
+  {
+    "slug": "magneto",
+    "subject": "Metal asteroid fortress and iron-filled magnetised landscape",
+    "look": "A hollowed asteroid base in orbit, a rugged dark rock shell with polished steel plates, huge interior caverns lit by cool white light, and scrap metal beams, girders, anchors and cars drifting upward on invisible lines of force around a central void. Through a gap a blue Earth glows. Iron filings arc in visible curving field lines across the air. Palette steel grey, deep space black, cool red and violet accents. Camera low inside the cavern, no figures.",
+    "must": [
+      "rugged asteroid interior with steel plates",
+      "girders and debris drifting in curved field lines",
+      "iron filings tracing arcs in air",
+      "blue Earth through a gap",
+      "grey, black and red palette"
+    ],
+    "avoid": [
+      "any person, caped silhouette or helmet",
+      "a horseshoe magnet emblem",
+      "Holocaust or swastika imagery",
+      "text or flags"
+    ],
+    "setting": "Orbital asteroid base and magnetised ruins",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Magneto_(Marvel_Comics)"
+    ]
+  },
+  {
+    "slug": "martian-manhunter",
+    "subject": "Dead Martian desert city under twin moons and a small Midwest town",
+    "look": "A vast red-orange desert with ancient eroded towers and half-buried organic-looking domed buildings, dust devils and two small moons low in a butterscotch sky. Beside the desert in the same panorama a small 1950s Midwest town with diner, water tower and cinemas under a calm sunset; a lone TV set in a shop window. Palette red-orange, olive green and cream. Camera wide, eye height, no figures.",
+    "must": [
+      "red-orange desert with eroded towers and domes",
+      "two small moons in a butterscotch sky",
+      "1950s Midwest town with diner and water tower",
+      "dust devils and long shadows",
+      "orange, olive green and cream palette"
+    ],
+    "avoid": [
+      "any person, green-skinned humanoid or silhouette",
+      "a cape or chest emblem",
+      "flying saucers",
+      "text on diner signs"
+    ],
+    "setting": "Mars ruins and a small American town",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Martian_Manhunter"
+    ]
+  },
+  {
+    "slug": "michael-mega-man",
+    "subject": "Luxury villa workshop of gadgets, trophies and a failed power experiment",
+    "look": "A rich estate's hi-tech garage workshop: polished floors, a rack of homemade metallic armour parts, wires, a glowing glass lab chamber with cracked equipment, and a wall of plain blueprint sheets. Through the window an Indian coastal mansion garden with a swimming pool and a fountain at dusk. Palette cobalt blue, chrome silver, red warning lights and warm yellow. Camera wide, straight-on, no figures.",
+    "must": [
+      "hi-tech garage workshop with armour parts",
+      "glowing lab chamber with cracked glass",
+      "wall of plain blueprint sheets",
+      "luxurious garden and pool at dusk",
+      "blue, chrome and red palette"
+    ],
+    "avoid": [
+      "any person, masked boy or suit worn",
+      "a robot-head helmet shape",
+      "a hero emblem or text",
+      "a monkey statue",
+      "posters",
+      "people",
+      "figures"
+    ],
+    "setting": "Rich villa workshop in India",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hanu-Man"
+    ]
+  },
+  {
+    "slug": "minnal-murali",
+    "subject": "Kerala village church and fields lit by a lightning storm on Christmas Eve",
+    "look": "A tropical Kerala village at night during a thunderstorm in the 1990s: a whitewashed church with a bell tower and a tall star-shaped Christmas lantern, red-tiled houses, banana plants, coconut palms and a wet mud road. A massive white bolt of lightning splits the purple sky over a reservoir. Fairy lights glow in the windows. Palette electric white-blue, deep purple, warm lamp orange and rain green. Camera low on the road, no figures.",
+    "must": [
+      "whitewashed church with a bell tower",
+      "Christmas star lantern and fairy lights",
+      "coconut palms and red-tiled houses",
+      "big lightning bolt over a reservoir",
+      "blue-purple night palette with orange lights"
+    ],
+    "avoid": [
+      "any person, tailor or cape",
+      "a lightning-bolt chest emblem",
+      "text on shops",
+      "a mask or sewing kit design"
+    ],
+    "setting": "Kurukkanmoola, fictional Kerala village",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Minnal_Murali"
+    ]
+  },
+  {
+    "slug": "mister-fantastic",
+    "subject": "Skyscraper research laboratory with a portal to a negative-colour dimension",
+    "look": "A top-floor science complex in an old Manhattan skyscraper: cluttered benches with beakers, coils, a huge rocket-shaped test capsule, blackboards of equations (illegible scribbles), chrome tubes bending around the room in long unnatural loops. A tall ring-shaped portal in the wall shows an inverted dark world of green-black skies. Palette electric blue, white, orange and portal green-purple. Camera wide, symmetrical, no figures.",
+    "must": [
+      "cluttered high-tech laboratory with chrome tubing",
+      "rocket capsule on a test stand",
+      "blackboards with illegible equations",
+      "ring portal showing a dark inverted world",
+      "blue, white and orange palette"
+    ],
+    "avoid": [
+      "any person or stretched limb",
+      "a numeral 4 emblem or blue suit",
+      "readable equations or text",
+      "a ground-level street"
+    ],
+    "setting": "Skyscraper laboratory and portal to another dimension",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mister_Fantastic",
+      "https://en.wikipedia.org/wiki/Invisible_Woman"
+    ]
+  },
+  {
+    "slug": "mogambo",
+    "subject": "Hidden island fortress with missiles and acid tanks, 1980s sets",
+    "look": "A rocky tropical island fortress with stone-and-concrete walls, searchlight towers and a missile launch pad with four tall rockets fuelled in rising steam. Inside, a vast hall with throne-like chair of chrome and brass, a command map table, cells with iron bars and a den of bubbling acid tanks. Tall grey-silver walls, hard studio lighting, smoke. Palette steel silver, hot red and gold, deep blue sea. Camera low and wide, no figures.",
+    "must": [
+      "rocky island fortress with searchlight towers",
+      "launch pad with four rockets",
+      "hall with a lavish throne-like chair",
+      "barred cells and acid tanks",
+      "silver, red and gold palette"
+    ],
+    "avoid": [
+      "any person, villain in wig or cape",
+      "a blond wig and silver boots",
+      "army troops saluting",
+      "readable text or slogans"
+    ],
+    "setting": "Mogambo's secret island base",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mr._India_(1987_film)"
+    ]
+  },
+  {
+    "slug": "monkey-d-luffy",
+    "subject": "Open ocean of a perilous sea with a small wooden ship and islands",
+    "look": "A vast stormy-and-sunny sea split by a dramatic horizon: a small wooden sailing ship (generic caravel with a plain flag and a lion-head bow) on tall waves, a sky island floating among clouds, a giant tropical island with jagged peaks and a whale-sized sea creature's shadow below. Warm saturated manga-adventure colours of sea blue, coral red and golden sun with a straw hat floating on the water. Camera low over waves, no figures.",
+    "must": [
+      "wooden sailing ship on big waves",
+      "floating island among clouds",
+      "jagged tropical island and sea creature shadow",
+      "straw hat floating on the water",
+      "blue, red and gold palette"
+    ],
+    "avoid": [
+      "any person, rubber-limbed fighter or silhouette",
+      "a skull-and-crossbones flag with a hat",
+      "exact ship design from the series",
+      "text or kanji"
+    ],
+    "setting": "The Grand Line sea and its islands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Monkey_D._Luffy"
+    ]
+  },
+  {
+    "slug": "mr-india",
+    "subject": "Old Bombay orphans' house with a red-lit room and street at dusk",
+    "look": "A big, ageing 1980s Bombay house with a tiled roof, wooden balcony and wide veranda where a long dining table is laid for many children, mismatched chairs and kites on the wall. A reel of red-tinted light falls through a window into one room. Outside, narrow lane with a tea stall, scooter, banners and overhead wires at warm dusk. Palette sepia orange, faded teal, and a strip of ruby red. Camera at street level, no figures.",
+    "must": [
+      "old Bombay house with veranda and balcony",
+      "long dining table with mismatched chairs",
+      "red glass or red light in a room",
+      "narrow lane with overhead wires and tea stall",
+      "orange, teal and ruby palette"
+    ],
+    "avoid": [
+      "any person, invisible outline or wristband",
+      "a gold watch or bracelet",
+      "a mocking villain's cape",
+      "text on banners"
+    ],
+    "setting": "Old house in 1980s Bombay",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mr._India_(1987_film)"
+    ]
+  },
+  {
+    "slug": "mugamoodi",
+    "subject": "Night rooftops of a Chennai neighbourhood with a martial arts school",
+    "look": "The rooftops and narrow lanes of Triplicane in Chennai at night, water tanks, terraces with clotheslines and tiled temple roofs, humid air and orange sodium lamps. A kung fu school hall with wooden floor, rows of wooden practice dummies and weapon racks lit from the side by a single bulb. In the distance a port with cranes. Palette teal night, sodium orange and shadow black. Camera at rooftop level, no figures.",
+    "must": [
+      "terraces with water tanks and clotheslines",
+      "tiled temple rooftops under sodium lamps",
+      "kung fu hall with wooden dummies and weapon racks",
+      "harbour cranes in the distance",
+      "teal and orange night palette"
+    ],
+    "avoid": [
+      "any person, masked fighter or silhouette",
+      "a cloth or sack mask",
+      "text on the school sign",
+      "a cape"
+    ],
+    "setting": "Triplicane, Chennai",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mugamoodi"
+    ]
+  },
+  {
+    "slug": "nagraj",
+    "subject": "Hidden jungle island of snakes with ancient stone ruins and a modern city beyond",
+    "look": "A mist-filled tropical island in the Indian Ocean: ruined ancient stone temples wrapped in thick vines, twisting cobras (generic snakes) in the grass, a huge carved stone serpent-hood archway and a pool of jade water. Beyond the jungle at the horizon, a modern Indian metropolis skyline in haze. Shafts of green light through leaves. Palette jade green, bruised blue, gold stonework. Camera low in the ruins, no figures.",
+    "must": [
+      "vine-wrapped ancient stone temple ruins",
+      "many ordinary snakes in grass",
+      "carved stone serpent archway",
+      "jade pool in the jungle",
+      "modern city on the horizon, green palette"
+    ],
+    "avoid": [
+      "any person, snake-skin costume or silhouette",
+      "a hooded cobra emblem on a chest",
+      "text or script",
+      "a humanoid snake"
+    ],
+    "setting": "Nagdweep, a hidden snake island",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nagraj"
+    ]
+  },
+  {
+    "slug": "naruto-uzumaki",
+    "subject": "Forest village of wooden houses below a tall cliff",
+    "look": "A village in a wide valley of tall green trees: wooden-roofed houses with curved eaves, red lanterns, narrow market streets and a small ramen stand with a noren curtain (blank). Behind the village a tall plain rocky cliff glowing in warm afternoon sun, with a red-roofed round tower at its foot. Training field with wooden posts in the foreground, scattered leaves. Palette leaf green, orange sunset and sky blue. Camera low from the field, no figures.",
+    "must": [
+      "wooden village houses with curved eaves",
+      "tall plain rocky cliff behind the village",
+      "small ramen stand with a blank curtain",
+      "training field with wooden posts",
+      "green, orange and blue palette"
+    ],
+    "avoid": [
+      "any person, orange jumpsuit or whiskers",
+      "a leaf-spiral headband symbol",
+      "a fox",
+      "kanji or text",
+      "carved faces",
+      "statues"
+    ],
+    "setting": "Forest valley village",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Naruto_Uzumaki"
+    ]
+  },
+  {
+    "slug": "nightwing",
+    "subject": "Decayed industrial port city rooftops and a circus tent beside them",
+    "look": "A rusted industrial city at night, with brick factories, smokestacks venting steam, cranes, cracked billboards, overpasses and dim neon. On one rooftop a set of trapeze rigging and a swinging bar rope hangs between two water towers. Far off, a faded striped circus tent glows with string lights. Rain-washed streets reflect a deep blue light. Palette midnight blue, sodium orange and soot grey. Camera high looking across the rooftops, no figures.",
+    "must": [
+      "rusty industrial rooftops with smokestacks and cranes",
+      "trapeze rigging between water towers",
+      "circus tent with string lights in the distance",
+      "rain-washed streets with blue reflections",
+      "midnight blue and orange palette"
+    ],
+    "avoid": [
+      "any person, acrobat or silhouette",
+      "a bird-shaped emblem",
+      "a blue stripe suit",
+      "text on billboards"
+    ],
+    "setting": "Blüdhaven industrial rooftops and circus",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nightwing"
+    ]
+  },
+  {
+    "slug": "omni-man",
+    "subject": "Quiet American suburb with a crashed alien landing site and a dying homeworld in the sky",
+    "look": "A neat suburban street in warm afternoon light, with a two-storey family home, a writer's study window full of books, and a clean lawn. Over the roofs, the sky shows a huge cracked, war-scarred orange planet and a drifting fleet of dark metallic ships. At the end of the road a large blackened crater in a field. Palette warm suburban pastels against an ominous red-orange sky. Camera low in the middle of the road, no figures.",
+    "must": [
+      "neat suburban home with a study window of books",
+      "huge war-scarred planet in the sky",
+      "fleet of dark ships drifting",
+      "blackened crater in a field",
+      "pastel suburb under red-orange sky"
+    ],
+    "avoid": [
+      "any person, mustache, uniform or flying figure",
+      "a red-and-white costume",
+      "an emblem on the sky",
+      "blood"
+    ],
+    "setting": "Suburban Earth and Viltrum in space",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Omni-Man",
+      "https://en.wikipedia.org/wiki/Invincible_(comics)"
+    ]
+  },
+  {
+    "slug": "parmanu",
+    "subject": "Delhi skyline with atomic glow and a hidden lab beneath it",
+    "look": "A Delhi cityscape at golden hour: India Gate-style arch (generic stone memorial arch), wide tree-lined avenues, rooftops with satellite dishes, and a surveillance camera mast. Under the street a hidden laboratory of steel and glass with glowing amber particles orbiting in a ring and a cutaway of a stylised atom model in lights. Palette bright yellow, black, and steel blue. Camera wide, slightly high, no figures.",
+    "must": [
+      "Delhi avenues with a stone memorial arch",
+      "rooftops with satellite dishes and camera mast",
+      "underground lab with a glowing atom-model sculpture",
+      "amber particles orbiting in a ring",
+      "yellow, black and blue palette"
+    ],
+    "avoid": [
+      "any person, yellow suit or helmet",
+      "a robot figure",
+      "text or numerals",
+      "a full atom emblem on a chest"
+    ],
+    "setting": "Delhi cityscape and a hidden laboratory",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Parmanu_(comics)"
+    ]
+  },
+  {
+    "slug": "pavitr-prabhakar",
+    "subject": "Monsoon Mumbai rooftops with rickshaws and festival lights",
+    "look": "Mumbai in heavy monsoon rain at dusk: crowded rooftops of old chawls, rain-slick laneways with yellow-black auto-rickshaws, strings of marigolds and diwali lamps glowing along balconies, temple spires and a distant sea link bridge. Delicate spider-like silvery threads (plain silk strands) lacing between two buildings in the rain. Palette saffron, magenta, deep blue and wet gold. Camera high on a rooftop, no figures.",
+    "must": [
+      "old chawl rooftops in monsoon rain",
+      "yellow-and-black auto-rickshaws in lanes",
+      "marigolds and festival oil lamps on balconies",
+      "sea-link bridge in the distance",
+      "saffron, magenta and blue palette"
+    ],
+    "avoid": [
+      "any person, boy in dhoti or masked figure",
+      "a spider emblem or spider shape",
+      "a red and blue costume",
+      "text on signs"
+    ],
+    "setting": "Monsoon Mumbai",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pavitr_Prabhakar"
+    ]
+  },
+  {
+    "slug": "professor-x",
+    "subject": "Grand New York mansion school with a hidden circular chamber of lights",
+    "look": "A large stone mansion with turrets on spacious grounds in Westchester, with a sweeping lawn, old trees, an open library window glowing warm. Inside a vast domed circular chamber with a long metal bridge across a central void, covered with soft blue-white lights and curved consoles, a single empty hovering chair floating at the bridge's end. Palette navy, silver, warm library amber. Camera wide centred, no figures.",
+    "must": [
+      "stone mansion with turrets and lawn",
+      "domed circular chamber with a central bridge",
+      "blue-white lights and curved consoles",
+      "library window glowing amber",
+      "navy, silver and amber palette"
+    ],
+    "avoid": [
+      "any person, bald head or wheelchair occupant",
+      "a headset or helmet",
+      "an X-shaped emblem",
+      "text on plaques"
+    ],
+    "setting": "Mansion school and its hidden mind-amplifier chamber, Westchester",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Professor_X"
+    ]
+  },
+  {
+    "slug": "ra-one",
+    "subject": "Glowing video game arena merging into a real Mumbai railway terminus",
+    "look": "A heritage Victorian-Gothic railway terminus in Mumbai at night, with domed turrets and arches, a hijacked train hurtling into it as blurry motion trails (no people). Half the frame is distorted by a digital game world: floating glowing cubes, red and steel-blue light beams, pixel grids and bullet-time trails. A game controller sits on a bench. Palette steel blue, red and neon white against dark. Camera wide, slightly low, no figures.",
+    "must": [
+      "Victorian-Gothic railway terminus with domes",
+      "train arriving with motion streaks",
+      "floating glowing cubes and light beams",
+      "game controller on a platform bench",
+      "steel blue and red neon palette"
+    ],
+    "avoid": [
+      "any person, faceless villain or armoured suit",
+      "a G-shaped hero emblem",
+      "a red-eyed helmet",
+      "readable text on screens"
+    ],
+    "setting": "Mumbai terminus and a video game realm",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ra.One"
+    ]
+  },
+  {
+    "slug": "ras-al-ghul",
+    "subject": "Desert fortress of stone with a glowing green restorative pool",
+    "look": "A monumental stone monastery fortress carved into a Himalayan cliff in snow-streaked winds, prayer-flag lines in tatters, with a lower vaulted cavern in which a pool of luminous acid-green water bubbles in a basin of dark stone, vapour rising. Dawn desert sky orange behind a distant mountain pass. Worn stairways and wooden practice swords on racks. Palette jade green, sandstone, deep teal shadows. Camera low from the stairs, no figures.",
+    "must": [
+      "stone monastery fortress cut into a cliff",
+      "pool of glowing green water in a stone basin",
+      "snow-streaked Himalayan peaks and desert dawn",
+      "racks of wooden practice swords",
+      "green, sandstone and teal palette"
+    ],
+    "avoid": [
+      "any person, robed figure or ninja silhouette",
+      "a bat or a demon head emblem",
+      "a skull mask",
+      "text or inscriptions"
+    ],
+    "setting": "Lazarus Pit fortress in the Himalayas and Arabian desert",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ra%27s_al_Ghul"
+    ]
+  },
+  {
+    "slug": "raven",
+    "subject": "Quiet other-dimensional monastery under a blood-red sky with a black raven-shaped mist",
+    "look": "A mystical monastery on a floating cliff in a purple-black dimension, pale stone halls with arched cloisters, still reflecting pools and shelves of ancient books, all gloomy and silent. Beyond the arches a crimson sky split by a red rift with embers drifting upward, and dark billowing cloud shaped like wings (just a cloud, no bird form). Palette violet, deep indigo, black and crimson accent. Camera low through the cloister, no figures.",
+    "must": [
+      "pale stone monastery with arched cloisters",
+      "still reflecting pool",
+      "crimson rift in a purple-black sky",
+      "drifting embers and shelves of ancient books",
+      "violet and indigo palette"
+    ],
+    "avoid": [
+      "any person, hooded figure or cloak",
+      "a bird-shaped emblem on chest",
+      "a red-skinned demon",
+      "a jewel on a forehead"
+    ],
+    "setting": "Azarath and the dark dimension",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raven_(DC_Comics)"
+    ]
+  }
 ]

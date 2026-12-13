@@ -476,45 +476,48 @@
   },
   {
     "slug": "super-singh",
-    "subject": "Punjab wheat fields and a Canadian winter street",
-    "look": "Two halves of one world. Punjab: golden mustard and wheat fields, a village with a brick gurdwara-style dome, a tractor, a tube well, bright blue sky. Blended with Montreal, Canada: a snowy brick street, a red-leaf maple, winter light and a timber house, a rugby pitch. A single bright turban-coloured cloth lies on a hay bale, sparkling gently. Palette of mustard yellow, bright blue and warm brick. Wide angle, no people.",
+    "subject": "Golden Punjab wheat fields with a village at sunset",
+    "look": "Punjab countryside at golden hour: endless golden wheat and yellow mustard fields, a village with a white gurdwara dome and a brick water tower, a red tractor parked by a tube well splashing water into a channel, a dirt road lined with trees and a bright orange cloth drying on a hay bale. Big bright blue sky with soft clouds. Palette of mustard yellow, bright blue and warm brick. One wide continuous landscape view.",
     "must": [
-      "golden Punjab farmland and tractor",
-      "village with a domed shrine",
-      "snowy Montreal street",
-      "maple tree and rugby pitch",
-      "a loose folded cloth glowing on a hay bale"
+      "golden wheat and mustard fields",
+      "village with white gurdwara dome",
+      "red tractor by a tube well",
+      "orange cloth on a hay bale"
     ],
     "avoid": [
       "man wearing a turban",
       "superhero cape",
       "faces",
       "text in Gurmukhi or English",
-      "Khanda symbol"
+      "Khanda symbol",
+      "multiple panels",
+      "collage",
+      "split image"
     ],
-    "setting": "Punjab and Montreal",
+    "setting": "Punjab village fields",
     "sources": [
       "https://en.wikipedia.org/wiki/Super_Singh"
     ]
   },
   {
     "slug": "supergirl",
-    "subject": "Argo City dome among Krypton ruins and a Midvale farm",
-    "look": "A rocky floating fragment of the destroyed planet Krypton with a glass-domed city of white crystalline towers and silver arches under starlit space, a green glow of rock, shattered rocky shards drifting, and a red-orange dying star. A Midwest American small-town cornfield and red barn at golden sunset inset as bright contrast. Palette of crystalline white, silver blue and warm sunny gold. Wide cinematic angle, no people.",
+    "subject": "American Midwest farm at sunset under a sky with a falling green meteor",
+    "look": "A Midwest American farm at golden sunset: tall green-gold cornfield, a red barn with white trim, a wooden windmill and a dirt road. High in the deep blue evening sky a glowing crystal-green meteor trails light toward the horizon, and faint stars appear above a red-orange setting sun. Palette of sunny gold, barn red, crystal green and evening blue. One wide continuous landscape view from the field edge.",
     "must": [
-      "glass dome over crystal towers",
-      "drifting rock fragments in space",
-      "green glowing stone",
-      "red dying star",
-      "small-town cornfield at sunset"
+      "red barn and cornfield at sunset",
+      "windmill and dirt road",
+      "green glowing meteor in the sky"
     ],
     "avoid": [
       "girl in cape or skirt",
       "S-shield or any crest",
       "flying figure",
-      "spaceship pod design"
+      "spaceship pod design",
+      "inset picture",
+      "framed photo",
+      "multiple panels"
     ],
-    "setting": "Argo City and Midvale",
+    "setting": "Midwest farm at sunset",
     "sources": [
       "https://en.wikipedia.org/wiki/Supergirl"
     ]
@@ -544,22 +547,23 @@
   },
   {
     "slug": "supremo",
-    "subject": "1980s Bombay film studio and Marine Drive night",
-    "look": "A 1980s Mumbai scene: Marine Drive curve of Art Deco buildings along the sea at dusk, a vintage film studio set with big lights, movie cameras and painted backdrop, a hidden gadget workshop with blueprints and a fast motorbike without branding. Old taxis, a hand-painted cinema hoarding without legible text. Warm vintage palette of ochre, teal and neon pink, grainy retro comic print texture. Wide view, no people.",
+    "subject": "1980s Mumbai Marine Drive at dusk with a vintage film studio",
+    "look": "Mumbai in the 1980s at dusk: the Marine Drive curve of Art Deco buildings along the Arabian Sea, old black-and-yellow taxis on the road, and in the foreground an open-air vintage film set with big studio lights on stands, a movie camera on a tripod and a plain painted sky backdrop, a classic motorbike parked beside it. Warm vintage palette of ochre, teal and neon pink with a grainy retro comic print texture. One wide continuous view.",
     "must": [
-      "Mumbai Marine Drive Art Deco curve",
-      "film studio with lights and cameras",
-      "gadget workshop with blueprints",
-      "1980s hand-painted hoarding",
-      "retro orange-teal tone"
+      "Marine Drive Art Deco curve by the sea",
+      "old black-and-yellow taxis",
+      "vintage film set with lights and camera",
+      "classic motorbike"
     ],
     "avoid": [
       "film star face or portrait",
       "costume with mask",
       "emblem or star logo",
-      "readable posters or names"
+      "readable posters or names",
+      "signboard",
+      "any letters or words"
     ],
-    "setting": "Bombay (Mumbai), 1980s",
+    "setting": "1980s Mumbai seafront",
     "sources": [
       "https://en.wikipedia.org/wiki/Supremo_(comics)"
     ]
@@ -612,23 +616,26 @@
   },
   {
     "slug": "the-mask",
-    "subject": "Neon-lit Edge City 1990s night street with a jade mask on a table",
-    "look": "A seedy but vivid 1990s American city at night, Edge City: wet street with a pawn shop shuttered window, a run-down apartment block, a neon-lit nightclub front without readable text, and a dumpster. On a dusty table in the foreground sits an ancient green jade mask-shaped carving (no face expression). Green smoke curls from it, cartoonish oversized stars and swirling green light in the air, a cheerful crooked skyline. Palette of jade green, magenta neon and black. Eye-level wide angle, no people.",
+    "subject": "Neon-lit 1990s city street at night with a glowing jade box",
+    "look": "A vivid 1990s American city side street at night after rain: wet cobbled road reflecting magenta and jade light, tall old brick apartment blocks with fire escapes, steel roller shutters pulled down on every storefront, a metal dumpster and a lamp post glowing. On a weathered wooden table in the foreground sits a small ancient carved jade box. Green smoke curls up from it into cartoonish oversized glowing stars and swirling green light, above a cheerful crooked skyline. Palette of jade green, magenta and black. Eye-level wide angle.",
     "must": [
-      "wet neon city street",
-      "pawn shop window",
-      "jade-green carved ancient object on a table",
-      "green smoke and swirling light",
-      "comic-style distorted skyline"
+      "wet night street with brick buildings and roller shutters",
+      "small carved jade box on a wooden table",
+      "green smoke curling into glowing stars",
+      "crooked cartoon skyline",
+      "jade green and magenta palette"
     ],
     "avoid": [
       "wide-toothed grin face",
       "yellow suit",
       "green head on a person",
       "text on signs",
-      "Jim Carrey likeness"
+      "Jim Carrey likeness",
+      "mask",
+      "face shape",
+      "neon words or letters"
     ],
-    "setting": "Edge City",
+    "setting": "1990s American city street at night",
     "sources": [
       "https://en.wikipedia.org/wiki/The_Mask_(comics)"
     ]
@@ -858,7 +865,7 @@
   {
     "slug": "vedha-mirai",
     "subject": "Himalayan hidden temple and ancient manuscripts",
-    "look": "A mystical Himalayan mountain valley: a stone temple with a heavy door, stairs among mist, a rope bridge, and an inner chamber where nine ancient palm-leaf manuscripts rest on a lotus altar under glowing light. Outside, a busy Indian market town alley with a pickpocket's clothesline and tiled roofs. A mythic staff-like pole planted at the cave entrance (plain, generic), golden dawn light. Palette of ochre, gold and misty blue. Wide view, no people.",
+    "look": "A mystical Himalayan mountain valley: a stone temple with a heavy door, stairs among mist, a rope bridge, and an inner chamber where nine ancient palm-leaf manuscripts rest on a lotus altar under glowing light. Outside, an empty Indian market town alley with a clothesline and tiled roofs. A mythic staff-like pole planted at the cave entrance (plain, generic), golden dawn light. Palette of ochre, gold and misty blue. Wide view, no people.",
     "must": [
       "Himalayan temple among mist",
       "nine palm-leaf manuscripts on an altar",
@@ -870,7 +877,10 @@
       "young man or hero",
       "sacred star weapon design",
       "warrior or villain",
-      "Telugu script"
+      "Telugu script",
+      "people",
+      "crowd",
+      "walking figures"
     ],
     "setting": "Himalayan temple and town, India",
     "sources": [

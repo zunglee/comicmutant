@@ -58,6 +58,18 @@ def colour(h):
 # Researched visual briefs (content/image-iconography/*.json): subject, look, must, avoid, setting, sources.
 ICON = {x['slug']: x for f in sorted(glob.glob('content/image-iconography/*.json')) for x in json.load(open(f))}
 
+def positive(t):
+    """FLUX has no negative prompt: naming a thing invites it. Strip 'no X' / '(blank)' style phrases."""
+    t = re.sub(r'\((?:blank|generic|plain)[^)]*\)', '', t)
+    t = re.sub(r',?\s*\b(?:no|without)\s+(?:readable|legible)?\s*(?:text|people|figures|branding|letters)\b[^.,;]*', '', t, flags=re.I)
+    return re.sub(r'\s+([.,;])', r'\1', t)
+
+def scene(i, style):
+    """Scene prompt, positive wording only."""
+    return clean(positive(f"Original cinematic concept-art environment: {i['subject']}. {i['look']} Setting: {i.get('setting', '')}. "
+                          f"Clearly showing: {'; '.join(i.get('must') or [])}. A quiet, empty place seen as one unified wide view, "
+                          f"plain unmarked surfaces. {style}"))
+
 def from_icon(i, kind, style_tail):
     """Prompt led by the researched look: subject first, exact features next, style last."""
     avoid = ', '.join(i.get('avoid') or [])
@@ -106,10 +118,7 @@ for p in sorted(glob.glob('content/characters/*/*.json')):
     if d['slug'] in ICON:
         out.append(dict(id=f"theme-{d['slug']}", group=f"theme-{d['universe']}", slug=d['slug'], name=d['name'],
                         kind='theme', aspect='16:9', out=f"public/assets/ai/themes/{d['slug']}",
-                        prompt=from_icon(ICON[d['slug']], 'Original cinematic concept-art environment, empty scene',
-                                         "No people, no figures, no silhouettes, no faces, no costumes, no masks, "
-                                         "no emblems, no logos, no symbols, no text from any existing comic, film or "
-                                         f"anime. {STYLE}")))
+                        prompt=scene(ICON[d['slug']], STYLE)))
         continue
     text = (f"Original atmospheric concept-art scene that evokes the theme of '{t.get('motif', 'heroism')}' with a "
             f"{t.get('mood', 'dramatic')} mood, in colours {', '.join(dict.fromkeys(colour(v) for v in pal.values())) or 'deep blues and golds'}. "
