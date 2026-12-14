@@ -15,6 +15,7 @@ import {
   voterOf,
 } from '~/.server/polls';
 import { packFor } from '~/.server/themes';
+import { AiArt } from '~/components/ai-art';
 import { Atmosphere, useAtmosphere } from '~/components/atmosphere';
 import {
   CharacterCard,
@@ -31,6 +32,7 @@ import { PollCard } from '~/components/learn/poll-card';
 import { TakeComposer, TakeList } from '~/components/takes';
 import { MilestoneStrip } from '~/components/timeline';
 import { usePackVars } from '~/components/ui/page-theme';
+import { hasAiArt } from '~/lib/ai-art';
 import { CLIP_LABEL } from '~/lib/clips/manifest';
 import { photoSrc, photoSrcSet } from '~/lib/photos';
 import type { Gossip, QuizItem, StoryBeat } from '~/lib/schema';
@@ -134,6 +136,7 @@ export default function CharacterPage({ loaderData: d }: Route.ComponentProps) {
         <Splash d={d} params={params} />
       </div>
       <div className="relative z-[1] mx-auto max-w-7xl space-y-24 px-4 pb-20">
+        <WorldScene slug={c.slug} name={c.name} />
         <PowerFile c={c} />
         <Storyline beats={c.storyline} params={params} />
         {c.timeline && (
@@ -666,6 +669,30 @@ function MiniQuiz({ items, name }: { items: QuizItem[]; name: string }) {
           </fieldset>
         )}
       </div>
+    </section>
+  );
+}
+
+/** Character-free scene of the hero's world (ruling S23: no people, costumes or logos). */
+function WorldScene({ slug, name }: { slug: string; name: string }) {
+  if (!hasAiArt('themes', slug)) return null;
+  return (
+    <section aria-labelledby="world-h">
+      <p className="kicker">Where the story lives</p>
+      <h2 id="world-h" className="h-display ink-text mb-6 text-5xl text-c1-text sm:text-6xl">
+        {name}'s world
+      </h2>
+      <figure className="panel max-w-5xl overflow-hidden p-0 shadow-ink-lg">
+        <AiArt
+          kind="themes"
+          slug={slug}
+          alt={`An empty scene from ${name}'s world. AI illustration.`}
+          sizes="(min-width: 1024px) 64rem, 100vw"
+        />
+        <figcaption className="border-line border-t-[3px] px-3 py-1.5 text-muted text-xs">
+          AI illustration of the setting, made for ComicMutant. No characters shown.
+        </figcaption>
+      </figure>
     </section>
   );
 }

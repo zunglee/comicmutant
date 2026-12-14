@@ -3,12 +3,14 @@ import { useState } from 'react';
 import { data, Link } from 'react-router';
 import { allFighters, getFighter } from '~/.server/content';
 import { packFor } from '~/.server/themes';
+import { AiArt } from '~/components/ai-art';
 import { Atmosphere, useAtmosphere } from '~/components/atmosphere';
 import { KindTag } from '~/components/bits';
 import { IconPad, IconPin } from '~/components/icons';
 import { SpriteClip } from '~/components/sprite';
 import { usePackVars } from '~/components/ui/page-theme';
 import type { SpriteClipProps } from '~/game/SpriteClip';
+import { hasAiArt } from '~/lib/ai-art';
 import { SPRITE_POSES } from '~/lib/clips/gate';
 import { useTheme } from '~/lib/theme/context';
 import type { Route } from './+types/fighter';
@@ -116,9 +118,26 @@ export default function FighterPage({ loaderData: d }: Route.ComponentProps) {
             </button>
           </div>
         </div>
-        <div className="panel overflow-hidden p-0 shadow-ink-lg">
-          <SpriteClip fighter={f} pose="special" />
-        </div>
+        {hasAiArt('fighters', f.slug) ? (
+          <div className="relative mx-auto w-full max-w-md">
+            <div className="panel overflow-hidden p-0 shadow-ink-lg">
+              <AiArt
+                kind="fighters"
+                slug={f.slug}
+                alt={`${f.alias}, ${f.archetype}: ComicMutant original, AI illustration`}
+                sizes="(min-width: 1024px) 28rem, 90vw"
+                priority
+              />
+            </div>
+            <div className="panel absolute -bottom-6 -left-3 w-36 -rotate-3 overflow-hidden p-0 sm:-left-8 sm:w-44">
+              <SpriteClip fighter={f} pose="special" />
+            </div>
+          </div>
+        ) : (
+          <div className="panel overflow-hidden p-0 shadow-ink-lg">
+            <SpriteClip fighter={f} pose="special" />
+          </div>
+        )}
       </section>
 
       <section className="relative z-[1] mx-auto max-w-7xl px-4 pb-20" aria-labelledby="moves-h">

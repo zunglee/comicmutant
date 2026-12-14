@@ -1,8 +1,10 @@
 import { m } from 'motion/react';
 import { Link } from 'react-router';
 import { allFighters } from '~/.server/content';
+import { AiArt } from '~/components/ai-art';
 import { KindTag, SectionHead } from '~/components/bits';
 import { SpriteClip } from '~/components/sprite';
+import { hasAiArt } from '~/lib/ai-art';
 import { scopeVars } from '~/lib/theme/compute';
 import type { Route } from './+types/originals';
 
@@ -46,13 +48,27 @@ export default function Originals({ loaderData: d }: Route.ComponentProps) {
               style={scopeVars(f.theme.palette) as React.CSSProperties}
               className="panel group block overflow-hidden transition-transform hover:-translate-y-1 hover:rotate-1"
             >
-              <div className="border-line border-b-[3px]">
-                <SpriteClip
-                  decorative
-                  hoverPlay
-                  fighter={f}
-                  pose={i % 3 === 0 ? 'special' : i % 3 === 1 ? 'idle' : 'punch'}
+              <div className="relative border-line border-b-[3px]">
+                <AiArt
+                  kind="fighters"
+                  slug={f.slug}
+                  alt=""
+                  sizes="(min-width: 1024px) 15rem, (min-width: 640px) 30vw, 45vw"
                 />
+                <div
+                  className={
+                    hasAiArt('fighters', f.slug)
+                      ? 'absolute inset-0 grid place-items-center bg-bg opacity-0 transition-opacity duration-skin-base group-hover:opacity-100 group-focus-visible:opacity-100'
+                      : ''
+                  }
+                >
+                  <SpriteClip
+                    decorative
+                    hoverPlay
+                    fighter={f}
+                    pose={i % 3 === 0 ? 'special' : i % 3 === 1 ? 'idle' : 'punch'}
+                  />
+                </div>
               </div>
               <div className="space-y-1 p-3">
                 <KindTag kind={f.kind} />
