@@ -16,6 +16,7 @@ import { SacredDoorBanner } from '~/components/sacred/sections';
 import { CLIP_GATE } from '~/lib/clips/gate';
 import { SFX } from '~/lib/clips/motifs';
 import { VERSUS_PROMPTS } from '~/lib/community';
+import { SACRED_VISIBLE } from '~/lib/flags';
 import { PUBLISHED_UNIVERSES, type PublishedUniverse, UNIVERSE_LABEL } from '~/lib/taxonomy';
 import { useTheme } from '~/lib/theme/context';
 import type { Route } from './+types/home';
@@ -212,7 +213,7 @@ export default function Home({ loaderData: d }: Route.ComponentProps) {
         </div>
       </div>
 
-      <SacredDoorBanner />
+      {SACRED_VISIBLE && <SacredDoorBanner />}
 
       {/* ── universes ── */}
       <section className="mx-auto max-w-7xl px-4 pt-20">

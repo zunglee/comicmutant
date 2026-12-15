@@ -1,5 +1,6 @@
 import { allCharacters, allFighters } from '~/.server/content';
 import { allFigures } from '~/.server/sacred';
+import { SACRED_VISIBLE } from '~/lib/flags';
 import { TRADITION_TABLE } from '~/lib/sacred-taxonomy';
 
 export function loader({ request }: { request: Request }) {
@@ -17,10 +18,14 @@ export function loader({ request }: { request: Request }) {
     '/themes',
     '/about',
     '/desi',
-    '/sacred',
-    '/sacred/learn',
-    ...TRADITION_TABLE.map((t) => `/sacred/${t.id}`),
-    ...allFigures.map((f) => `/sacred/f/${f.slug}`),
+    ...(SACRED_VISIBLE
+      ? [
+          '/sacred',
+          '/sacred/learn',
+          ...TRADITION_TABLE.map((t) => `/sacred/${t.id}`),
+          ...allFigures.map((f) => `/sacred/f/${f.slug}`),
+        ]
+      : []),
     ...allCharacters().map((c) => `/c/${c.slug}`),
     ...allFighters().map((f) => `/originals/${f.slug}`),
   ];

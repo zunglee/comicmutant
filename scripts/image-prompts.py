@@ -128,6 +128,25 @@ for p in sorted(glob.glob('content/characters/*/*.json')):
     out.append(dict(id=f"theme-{d['slug']}", group=f"theme-{d['universe']}", slug=d['slug'], name=d['name'],
                     kind='theme', aspect='16:9', out=f"public/assets/ai/themes/{d['slug']}", prompt=clean(text)))
 
+# --- Hero portraits (Marvel, DC, Indian comics/series): the CHARACTER is the subject, background is soft. ---
+HERO_STYLE = ('Original hand-painted comic-book illustration with cinematic lighting. The hero fills the frame as one '
+              'clear subject: razor-sharp focus, crisp clean linework, richly detailed costume and face, strong rim '
+              'light on the figure, centred full-body composition. The background is a simple place seen through '
+              'heavy depth-of-field blur, dim, muted and low in contrast so the character stands out.')
+FEMALE = ('An adult woman with a fit, toned athletic hourglass figure, graceful and glamorous, confident expression, '
+          'wearing her form-fitting costume with tight leggings or fitted trousers as in her comics.')
+HERO_FILES = sorted(glob.glob('content/image-iconography/heroes-*.json')) + sorted(glob.glob('content/image-iconography/raj-comics-new.json'))
+for f in HERO_FILES:
+    for i in json.load(open(f)):
+        glam = ' ' + FEMALE if i.get('gender') == 'f' and i.get('adult', True) else ''
+        text = (f"Original comic-book character illustration, full-body: {i['subject']}. {i['look']} "
+                f"Pose: {i.get('pose', 'a confident heroic stance')}.{glam} "
+                f"Must clearly show: {'; '.join(i.get('must') or [])}. "
+                f"Background (soft and blurred): {i.get('setting', 'a simple city skyline')}. {HERO_STYLE} "
+                "Family-friendly action, no blood. " + AVOID)
+        out.append(dict(id=f"hero-{i['slug']}", group='heroes', slug=i['slug'], name=i.get('name', i['slug']),
+                        kind='portrait', aspect='3:4', out=f"public/assets/ai/heroes/{i['slug']}", prompt=clean(positive(text))))
+
 json.dump(out, open('content/image-prompts.json', 'w'), indent=2, ensure_ascii=False)
 open('content/image-prompts.json', 'a').write('\n')
 from collections import Counter

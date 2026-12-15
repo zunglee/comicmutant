@@ -24,6 +24,7 @@ import { LazyMotion, MotionConfig } from 'motion/react';
 import { type ReactNode, useContext, useEffect, useRef } from 'react';
 import type { ShouldRevalidateFunctionArgs } from 'react-router';
 import {
+  data,
   isRouteErrorResponse,
   Link,
   Links,
@@ -41,6 +42,7 @@ import { SkinAtmosphere } from '~/components/atmosphere/index';
 import { Footer, Header, MobileTabs, OfflineBanner, ThemeDock } from '~/components/chrome';
 import { EasterEggs } from '~/components/eggs';
 import { LoaderStage } from '~/components/loaders';
+import { SACRED_VISIBLE } from '~/lib/flags';
 import { FX_COOKIE, type Fx, FxProvider } from '~/lib/fx';
 import { NonceContext } from '~/lib/nonce';
 import { ThemeProvider } from '~/lib/theme/context';
@@ -54,6 +56,10 @@ import type { Route } from './+types/root';
 const loadMotionFeatures = () => import('~/lib/motion-features').then((r) => r.default);
 
 export async function loader({ request }: Route.LoaderArgs) {
+  // Sacred India is hidden (lib/flags.ts): its pages answer 404 until the flag is flipped.
+  if (!SACRED_VISIBLE && /^\/sacred(\/|$)/.test(new URL(request.url).pathname)) {
+    throw data('Not found.', { status: 404 });
+  }
   const sql = await getSql();
   const user = await currentUser(sql, request);
   const { current, top5 } = readThemeState(request);

@@ -5,6 +5,7 @@ import { Form, Link, NavLink, useLocation } from 'react-router';
 import { isSacredPath } from '~/components/sacred/realm';
 import { MOTIFS } from '~/components/sacred/symbol-art';
 import { TRADITION_LOOK } from '~/components/sacred/types';
+import { SACRED_VISIBLE } from '~/lib/flags';
 import { useFxSetting } from '~/lib/fx';
 import { TRADITION_TABLE } from '~/lib/sacred-taxonomy';
 import { useTheme } from '~/lib/theme/context';
@@ -69,9 +70,9 @@ export const NAV = [
   { to: '/timeline', label: 'Timeline', icon: IconClock },
   { to: '/gadgets', label: 'Gadget Lab', icon: IconGear },
   // Appended last: the phone tab bar picks NAV[0..2] and NAV[6] by index.
-  { to: '/sacred', label: 'Sacred', icon: IconLotus },
+  ...(SACRED_VISIBLE ? [{ to: '/sacred', label: 'Sacred', icon: IconLotus }] : []),
   { to: '/desi', label: 'Desi', icon: IconBolt },
-] as const;
+];
 
 /** Character pages belong to the Roster section, so it stays lit there. */
 function inSection(to: string, pathname: string) {
@@ -149,15 +150,17 @@ function ComicHeader({ user }: { user: ChromeUser | null }) {
           ))}
         </nav>
         <div className="ml-auto flex items-center gap-2">
-          <ButtonLink
-            to="/sacred"
-            size="sm"
-            className="hidden whitespace-nowrap lg:inline-flex"
-            title="Sacred India: a calm space for India's faiths and their figures"
-          >
-            <IconLotus className="size-4" />
-            Sacred
-          </ButtonLink>
+          {SACRED_VISIBLE && (
+            <ButtonLink
+              to="/sacred"
+              size="sm"
+              className="hidden whitespace-nowrap lg:inline-flex"
+              title="Sacred India: a calm space for India's faiths and their figures"
+            >
+              <IconLotus className="size-4" />
+              Sacred
+            </ButtonLink>
+          )}
           <SkinPicker variant="header" className="hidden xl:inline-flex 2xl:hidden" />
           <Button
             size="sm"
@@ -350,7 +353,7 @@ export function ThemeDock() {
 }
 
 // Phone tab bar: Home, Roster, Arena, Quiz, Themes (the rest live in the menu).
-const TABS = [{ to: '/', label: 'Home', icon: IconHome }, ...NAV.slice(0, 3), NAV[6]] as const;
+const TABS = [{ to: '/', label: 'Home', icon: IconHome }, ...NAV.slice(0, 3), ...NAV.slice(6, 7)];
 
 // Phone tab bar (5 max): the four traditions and Learn. The hub is the wordmark in the header, and
 // each tradition page links back to it.
