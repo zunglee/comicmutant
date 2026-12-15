@@ -134,16 +134,18 @@ HERO_STYLE = ('Original hand-painted comic-book illustration with cinematic ligh
               'light on the figure, centred full-body composition. The background is a simple place seen through '
               'heavy depth-of-field blur, dim, muted and low in contrast so the character stands out.')
 FEMALE = ('An adult woman with a fit, toned athletic hourglass figure, graceful and glamorous, confident expression, '
-          'wearing her form-fitting costume with tight leggings or fitted trousers as in her comics.')
+          'wearing her canonical form-fitting costume, with tight leggings where her costume covers the legs.')
 HERO_FILES = sorted(glob.glob('content/image-iconography/heroes-*.json')) + sorted(glob.glob('content/image-iconography/raj-comics-new.json'))
 for f in HERO_FILES:
     for i in json.load(open(f)):
         glam = ' ' + FEMALE if i.get('gender') == 'f' and i.get('adult', True) else ''
-        text = (f"Original comic-book character illustration, full-body: {i['subject']}. {i['look']} "
-                f"Pose: {i.get('pose', 'a confident heroic stance')}.{glam} "
+        sub = i['subject'].rstrip('. ')
+        pose = i.get('pose', 'a confident heroic stance').rstrip('. ')
+        text = (f"Original comic-book character illustration, full-body: {sub}. {i['look']} "
+                f"Pose: {pose}.{glam} "
                 f"Must clearly show: {'; '.join(i.get('must') or [])}. "
-                f"Background (soft and blurred): {i.get('setting', 'a simple city skyline')}. {HERO_STYLE} "
-                "Family-friendly action, no blood. " + AVOID)
+                f"Background (soft and blurred): {i.get('setting', 'a simple city skyline').rstrip('. ')}. {HERO_STYLE} "
+                "Family-friendly action, no blood. " + AVOID.replace(" blur,", ""))
         out.append(dict(id=f"hero-{i['slug']}", group='heroes', slug=i['slug'], name=i.get('name', i['slug']),
                         kind='portrait', aspect='3:4', out=f"public/assets/ai/heroes/{i['slug']}", prompt=clean(positive(text))))
 

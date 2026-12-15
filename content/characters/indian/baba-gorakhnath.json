@@ -1,0 +1,146 @@
+{
+  "slug": "baba-gorakhnath",
+  "name": "Baba Gorakhnath",
+  "universe": "indian",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "A holy man of about 300 years and Nagraj's first mentor and long-time ally. Baba Gorakhnath reads minds and keeps a mystic black mongoose named Shikangi. Debuted in 1986.",
+  "origin": "In Nagraj's debut mission, Baba Gorakhnath guarded a temple statue and defeated Nagraj with the help of his mongoose Shikangi. Reading Nagraj's mind, he found that Professor Nagmani had planted a control capsule in his head and removed it by surgery. Nagraj became his disciple and vowed to fight crime and terror.",
+  "creators": [
+    "Parshuram Sharma (credited as writer of the debut issue)",
+    "Pratap Mullick (credited as artist of the debut issue)"
+  ],
+  "firstAppearance": {
+    "title": "Nagraj",
+    "year": 1986,
+    "issue": "GENL #14"
+  },
+  "powers": [
+    "Mind reading",
+    "Mystic mongoose companion Shikangi",
+    "Healing and surgery",
+    "Long life",
+    "Spiritual guidance"
+  ],
+  "affiliations": [],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1986",
+      "title": "Guarding the statue",
+      "beat": "In Nagraj's first story the Baba guards a temple statue and beats Nagraj with Shikangi's help."
+    },
+    {
+      "era": "Revelation",
+      "years": "1986",
+      "title": "The control capsule",
+      "beat": "By reading Nagraj's mind he learns that Professor Nagmani planted a control capsule in his head."
+    },
+    {
+      "era": "Surgery",
+      "years": "1986",
+      "title": "Freeing Nagraj",
+      "beat": "He removes the capsule by surgery, and Nagraj becomes his disciple."
+    },
+    {
+      "era": "Mentor",
+      "years": "1986 onward",
+      "title": "A guide for life",
+      "beat": "Nagraj vows to fight crime and terror, with Baba Gorakhnath as his first mentor and long-time ally."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He is said to be about 300 years old.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "Shikangi, his mystic black mongoose, helped him defeat Nagraj at first.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "He appeared in Nagraj's debut issue and was the first person to guide him.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: is a mongoose the perfect companion for the mentor of a snake hero?",
+      "spice": 3
+    },
+    {
+      "type": "gossip",
+      "text": "What-if: Professor Nagmani's capsule had gone unnoticed. Would Nagraj have turned out a villain?",
+      "spice": 3
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who is Baba Gorakhnath's mongoose?",
+      "options": [
+        "Shikangi",
+        "Jingaloo",
+        "Masterr",
+        "Louhaangi"
+      ],
+      "answer": 0,
+      "why": "His mystic black mongoose is Shikangi."
+    },
+    {
+      "q": "Who did Baba Gorakhnath mentor?",
+      "options": [
+        "Nagraj",
+        "Doga",
+        "Bankelal",
+        "Dhananjay"
+      ],
+      "answer": 0,
+      "why": "Nagraj became his disciple."
+    },
+    {
+      "q": "Who planted the control capsule in Nagraj's head?",
+      "options": [
+        "Professor Nagmani",
+        "Ballaar",
+        "Halkan Singh",
+        "Richa"
+      ],
+      "answer": 0,
+      "why": "The Baba found it planted by Professor Nagmani."
+    },
+    {
+      "q": "What does the Baba do by reading minds?",
+      "options": [
+        "Learns Nagmani's trick",
+        "Wins races",
+        "Builds gadgets",
+        "Flies"
+      ],
+      "answer": 0,
+      "why": "He read Nagraj's mind to find the capsule."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "nagraj"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#E8892B",
+      "c2": "#EFE6D2",
+      "c3": "#2B2B2B"
+    },
+    "motif": "mind",
+    "mood": "light",
+    "tagline": "Calm eyes, a black mongoose, a long memory."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Raj_Comics",
+    "nagraj": "https://en.wikipedia.org/wiki/Nagraj",
+    "manojGupta": "https://en.wikipedia.org/wiki/Manoj_Gupta"
+  },
+  "heat": 33
+}

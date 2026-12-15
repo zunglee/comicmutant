@@ -1,0 +1,146 @@
+{
+  "slug": "jingaloo",
+  "name": "Jingaloo",
+  "universe": "indian",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "The yeti prince of the Himalayas and a loyal friend of Super Commando Dhruva, Jingaloo is a gentle giant of the snow said to descend from Hanuman. Debuted in 1990.",
+  "origin": "Jingaloo debuted in the 1990 snowbound story Barf Ki Chita as a hidden mountain royal. His people live in the high Himalayas, away from humans. He claims descent from Lord Hanuman and became one of Dhruva's closest allies from outside his circle. Later Raj Comics lists place him among the Extended Protectors.",
+  "creators": [
+    "Anupam Sinha (credited as writer and artist of the debut issue)"
+  ],
+  "firstAppearance": {
+    "title": "Barf Ki Chita",
+    "year": 1990,
+    "issue": "GENL #140"
+  },
+  "powers": [
+    "Great strength",
+    "Cold resistance",
+    "Mountain tracking",
+    "Royal command over yetis"
+  ],
+  "affiliations": [
+    "Extended Protectors"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1990",
+      "title": "Barf Ki Chita",
+      "beat": "Jingaloo first appears in a snowbound story as a royal of a hidden Himalayan people."
+    },
+    {
+      "era": "Alliance",
+      "years": "1990s",
+      "title": "Friend of Dhruva",
+      "beat": "He becomes one of Dhruva's closest allies from outside the usual circle."
+    },
+    {
+      "era": "Lineage",
+      "years": "Ongoing",
+      "title": "Hanuman's descendant",
+      "beat": "He claims descent from Lord Hanuman, which ties the yeti prince to a famous legend."
+    },
+    {
+      "era": "Team lists",
+      "years": "Later years",
+      "title": "Extended Protectors",
+      "beat": "Later Raj Comics lists place him among the Extended Protectors."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Jingaloo is a yeti prince, not just a snow beast; his people live far from humans in the Himalayas.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He claims descent from Hanuman.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "He debuted in the 1990 story Barf Ki Chita.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: is a yeti prince the best gentle-giant ally in Indian comics?",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "What-if: Jingaloo visited a Mumbai summer. How would a snow prince cope with the heat?",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What kind of creature is Jingaloo?",
+      "options": [
+        "A yeti prince",
+        "A snake",
+        "A toad",
+        "A robot"
+      ],
+      "answer": 0,
+      "why": "He is the yeti prince of the Himalayas."
+    },
+    {
+      "q": "Which figure does he claim descent from?",
+      "options": [
+        "Hanuman",
+        "Garuda",
+        "Shiva",
+        "Parashurama"
+      ],
+      "answer": 0,
+      "why": "He claims descent from Lord Hanuman."
+    },
+    {
+      "q": "In which story did he debut?",
+      "options": [
+        "Barf Ki Chita",
+        "Curfew",
+        "Swarg Ki Tabahi",
+        "Nagraj"
+      ],
+      "answer": 0,
+      "why": "He debuted in Barf Ki Chita in 1990."
+    },
+    {
+      "q": "Which hero is his close friend?",
+      "options": [
+        "Dhruva",
+        "Doga",
+        "Bankelal",
+        "Yoddha"
+      ],
+      "answer": 0,
+      "why": "He is a loyal friend of Super Commando Dhruva."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "super-commando-dhruva"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#EEF2F6",
+      "c2": "#3B4252",
+      "c3": "#C62E2E"
+    },
+    "motif": "ice",
+    "mood": "light",
+    "tagline": "A gentle giant of the high snow."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Raj_Comics",
+    "dhruvaSupporting": "https://en.wikipedia.org/wiki/List_of_Dhruva_supporting_characters",
+    "dhruvaComics": "https://en.wikipedia.org/wiki/List_of_Dhruva_comics"
+  },
+  "heat": 26
+}

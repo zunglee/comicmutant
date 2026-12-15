@@ -1,0 +1,126 @@
+{
+  "slug": "bauna-waman",
+  "name": "Bauna Waman",
+  "universe": "indian",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "A Dhruva villain who builds toys and turns them into weapons. He is counted among Dhruva's tricksters.",
+  "origin": "Bauna Waman debuted in the 1991 special Khooni Khilone, whose title means killer toys. His craft is making playthings and then using them to hurt people. His name means dwarf, a nod to his small stature.",
+  "creators": [
+    "Anupam Sinha (writer and artist of debut issue)"
+  ],
+  "firstAppearance": {
+    "title": "Khooni Khilone (SPCL #7)",
+    "year": 1991
+  },
+  "powers": [
+    "Toy-making expertise",
+    "Weaponised toys",
+    "Trickery",
+    "Trap planning"
+  ],
+  "affiliations": [],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1991",
+      "title": "Khooni Khilone",
+      "beat": "The special introduces a toymaker who treats playthings as weapons."
+    },
+    {
+      "era": "Trickster file",
+      "years": "1990s onward",
+      "title": "Among Dhruva's tricksters",
+      "beat": "He is grouped with Dhruva's trick-minded foes rather than with his brute-force enemies."
+    },
+    {
+      "era": "Legacy",
+      "years": "Later years",
+      "title": "Small man, big traps",
+      "beat": "He stays a memorable toy-themed trickster, valued for his unusual gimmick over raw strength."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "His debut title Khooni Khilone translates roughly as killer toys.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His name means dwarf, so it describes his stature.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: are toys the creepiest weapon in comics, or does a villain need a bigger threat to last?",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "What if Bauna Waman built a toy for every Dhruva ally? Which one would be the most dangerous?",
+      "spice": 2
+    },
+    {
+      "type": "myth",
+      "text": "Toy villains are only for children's comics.",
+      "truth": "Bauna Waman is an adult trickster whose toys are built to hurt people.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What does the title Khooni Khilone mean?",
+      "options": [
+        "Killer toys",
+        "Magnetic trap",
+        "Voice of ruin",
+        "Forest of doom"
+      ],
+      "answer": 0,
+      "why": "The special's title means killer toys."
+    },
+    {
+      "q": "Which hero is Bauna Waman's enemy?",
+      "options": [
+        "Nagraj",
+        "Dhruva",
+        "Parmanu",
+        "Vanputra"
+      ],
+      "answer": 1,
+      "why": "He is a Dhruva villain."
+    },
+    {
+      "q": "What does the name Bauna mean?",
+      "options": [
+        "Giant",
+        "Dwarf",
+        "Shadow",
+        "Machine"
+      ],
+      "answer": 1,
+      "why": "The name means dwarf."
+    }
+  ],
+  "rivals": [
+    "super-commando-dhruva"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#C8372D",
+      "c2": "#2A2433",
+      "c3": "#F2C230"
+    },
+    "motif": "size",
+    "mood": "dark",
+    "tagline": "Playtime is over, and the toys know it."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/List_of_Dhruva_enemies",
+    "comics": "https://en.wikipedia.org/wiki/List_of_Dhruva_comics"
+  },
+  "heat": 20
+}

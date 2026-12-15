@@ -8,6 +8,8 @@ const list = (dir) =>
     .map((f) => f.slice(0, -5))
     .sort();
 
-const out = { fighters: list('fighters'), themes: list('themes') };
+const out = { fighters: list('fighters'), themes: list('themes'), heroes: list('heroes') };
 writeFileSync('app/lib/ai-art.json', `${JSON.stringify(out, null, 2)}\n`);
-console.log(`ai-art.json: ${out.fighters.length} fighters, ${out.themes.length} themes`);
+console.log(
+  `ai-art.json: ${out.fighters.length} fighters, ${out.themes.length} themes, ${out.heroes.length} heroes`,
+);

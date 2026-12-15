@@ -1,0 +1,125 @@
+{
+  "slug": "mahamanav",
+  "name": "Mahamanav",
+  "universe": "indian",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "A mentally gifted super-human who evolved faster than ordinary people. His psychic powers make him one of Dhruva's best-known foes.",
+  "origin": "Mahamanav first appeared in the 1990 solo issue that carries his name. His rapid evolution gave him mental abilities that ordinary humans lack. He is named among the best-known villains of the Dhruva series.",
+  "creators": [
+    "Anupam Sinha (writer and artist of debut issue)"
+  ],
+  "firstAppearance": {
+    "title": "Mahamanav (GENL #179)",
+    "year": 1990
+  },
+  "powers": [
+    "Psychic abilities",
+    "Mind control",
+    "Genius intellect",
+    "Accelerated evolution"
+  ],
+  "affiliations": [],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1990",
+      "title": "Mahamanav",
+      "beat": "An issue named after him introduces a man whose mind has evolved far past normal humans."
+    },
+    {
+      "era": "Best-known foe",
+      "years": "1990s onward",
+      "title": "Dhruva's psychic rival",
+      "beat": "He is listed among the better-known villains of the Dhruva series."
+    },
+    {
+      "era": "Mind game",
+      "years": "1990s onward",
+      "title": "Brain against brawn",
+      "beat": "His psychic gifts make him a very different test for a hero who relies on training."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "The name Mahamanav roughly means great human, a fitting title for a super-evolved man.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: a villain with mind powers versus a hero with none. Is Dhruva's training enough?",
+      "spice": 3
+    },
+    {
+      "type": "gossip",
+      "text": "What if evolution, not accidents, was the origin of every super-villain? Mahamanav is a case for that.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Do psychic villains work better in a grounded series like Dhruva's, or do they feel out of place?",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "His debut was a general issue, GENL #179, rather than a special.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What gave Mahamanav his mental powers?",
+      "options": [
+        "Fast evolution",
+        "A magic ring",
+        "A lab accident with toys",
+        "A demon pact"
+      ],
+      "answer": 0,
+      "why": "His accelerated evolution gave him powers ordinary humans lack."
+    },
+    {
+      "q": "In which year did he debut?",
+      "options": [
+        "1989",
+        "1990",
+        "1992",
+        "1994"
+      ],
+      "answer": 1,
+      "why": "The issue Mahamanav is dated 1990."
+    },
+    {
+      "q": "What kind of abilities does he have?",
+      "options": [
+        "Sonic",
+        "Magnetic",
+        "Psychic",
+        "Invisible"
+      ],
+      "answer": 2,
+      "why": "His powers are psychic and mental."
+    }
+  ],
+  "rivals": [
+    "super-commando-dhruva"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#5C6BC0",
+      "c2": "#22242B",
+      "c3": "#EAF1F7"
+    },
+    "motif": "mind",
+    "mood": "dark",
+    "tagline": "The next step of evolution, and it is angry."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/List_of_Dhruva_enemies",
+    "comics": "https://en.wikipedia.org/wiki/List_of_Dhruva_comics"
+  },
+  "heat": 25
+}

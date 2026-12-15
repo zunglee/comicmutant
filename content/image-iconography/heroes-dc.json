@@ -1,0 +1,837 @@
+[
+  {
+    "slug": "aquaman",
+    "gender": "m",
+    "adult": true,
+    "subject": "Aquaman, king of Atlantis, standing tall with his trident.",
+    "look": "Tall, broad-shouldered swimmer's build with shoulder-length blond hair, a trimmed blond beard and bright blue eyes. Classic costume is a bright orange scale-textured tunic with long sleeves, deep green leggings and bright green gloves and boots, with a gold belt at the waist. Some modern art swaps the shirt for dark scaled armour with gold arm guards, but the orange-and-green set is the signature. He carries a golden trident.",
+    "must": [
+      "orange scale-pattern tunic",
+      "green gloves, leggings and boots",
+      "blond hair and short beard",
+      "golden trident",
+      "gold belt",
+      "blue eyes"
+    ],
+    "avoid": [
+      "red cape",
+      "fish tail",
+      "purple costume",
+      "bald head"
+    ],
+    "pose": "Standing braced with the trident planted beside him and a calm stern gaze.",
+    "setting": "Underwater beside glowing Atlantean towers.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Arthur_Joseph_Curry_(New_Earth)",
+      "https://en.wikipedia.org/wiki/Aquaman"
+    ]
+  },
+  {
+    "slug": "batgirl",
+    "gender": "f",
+    "adult": true,
+    "subject": "Batgirl (Barbara Gordon) crouched on a rooftop edge ready to leap.",
+    "look": "Athletic, agile build with long red hair flowing out beneath the cowl, and blue eyes. The classic costume is a blue-grey cowl with pointed bat ears, a matching blue-grey bodysuit and a flowing cape with scalloped edge. A yellow oval holds a black bat emblem on the chest, and she wears yellow gloves, a yellow utility belt and boots. The lower face and mouth are left uncovered.",
+    "must": [
+      "pointed bat-ear cowl with open chin",
+      "long red hair flowing out the back",
+      "yellow oval with black bat on chest",
+      "scalloped cape",
+      "yellow gloves and belt",
+      "blue-grey suit"
+    ],
+    "avoid": [
+      "black Batman suit",
+      "mask covering mouth",
+      "short hair",
+      "wheelchair"
+    ],
+    "pose": "Crouching on a ledge with the cape billowing behind her, one fist forward.",
+    "setting": "Gotham rooftop at night with a pale moon.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Barbara_Gordon_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "batman",
+    "gender": "m",
+    "adult": true,
+    "subject": "Batman, the Dark Knight, caped and cowled in a brooding stance.",
+    "look": "Very tall, heavily muscled build with a square jaw and white lenses on the cowl hiding the eyes. The suit is charcoal grey with a black cowl, gloves, trunks, boots and cape, and the cape has a scalloped hem. A black bat emblem sits on the chest, sometimes ringed by a yellow oval in lighter versions. A yellow utility belt with pouches sits at the waist, and the gloves have three fins flaring from the gauntlet cuffs.",
+    "must": [
+      "cowl with tall pointed ears",
+      "white eye slits",
+      "black bat on grey chest",
+      "yellow utility belt with pouches",
+      "scalloped long cape",
+      "gauntlet gloves with three fins"
+    ],
+    "avoid": [
+      "red or blue costume",
+      "short cape",
+      "wide eyes visible",
+      "thin build"
+    ],
+    "pose": "Standing wide with arms at his sides and the cape wrapped around him like wings.",
+    "setting": "Gotham rooftop at night.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Bruce_Wayne_(New_Earth)",
+      "https://en.wikipedia.org/wiki/Batman"
+    ]
+  },
+  {
+    "slug": "beast-boy",
+    "gender": "m",
+    "adult": true,
+    "subject": "Beast Boy (Gar Logan) grinning mid-leap, ready to shapeshift.",
+    "look": "Lean, wiry teenage-to-young-adult build with green skin, short messy green hair, green eyes and slightly pointed ears. The Teen Titans costume is a white top and trunks with a purple stripe running through the middle, and a purple diagonal pattern on the sides. He wears purple-and-white gloves and boots. Face is cheeky and friendly with a wide grin.",
+    "must": [
+      "green skin",
+      "green messy hair",
+      "pointed ears",
+      "purple-and-white suit",
+      "big grin",
+      "slim build"
+    ],
+    "avoid": [
+      "red skin",
+      "orange costume",
+      "bulky build",
+      "animal head"
+    ],
+    "pose": "Mid-leap with one hand outstretched and a mischievous grin.",
+    "setting": "Leafy jungle clearing.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Garfield_Logan_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "black-adam",
+    "gender": "m",
+    "adult": true,
+    "subject": "Black Adam, ancient Egyptian champion, hovering with arms folded.",
+    "look": "Powerfully muscled, six-foot build with short black hair, dark brown eyes and a stern face. The suit is all black with a gold lightning bolt across the chest, a short gold-trimmed black cape with a white or gold hem, and a gold sash or belt. He wears gold armbands and gold-trimmed black boots, and has no mask. His expression is cold and commanding.",
+    "must": [
+      "gold lightning bolt on black chest",
+      "black suit with gold trim",
+      "short black cape",
+      "gold wrist and arm bands",
+      "black hair",
+      "stern menacing stare"
+    ],
+    "avoid": [
+      "red suit",
+      "white cape (Captain Marvel colours)",
+      "bare chest",
+      "helmet"
+    ],
+    "pose": "Hovering with arms crossed and crackling lightning around the fists.",
+    "setting": "Ruined Egyptian temple with carved hieroglyphs.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Teth-Adam_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "black-canary",
+    "gender": "f",
+    "adult": true,
+    "subject": "Black Canary (Dinah Lance) in a fighting stance, mouth open for her cry.",
+    "look": "Fit, athletic build with a long blonde mane, bright blue eyes and red lips. The costume is a black leotard with a deep neckline, black fishnet tights, tall black boots, long black gloves with a small gold trim and a black leather jacket in many versions. Her blonde hair is wavy and loose or in a ponytail.",
+    "must": [
+      "blonde wavy hair",
+      "black leotard",
+      "fishnet tights",
+      "black high boots",
+      "leather jacket",
+      "fighting stance"
+    ],
+    "avoid": [
+      "red costume",
+      "short hair",
+      "cape",
+      "mask"
+    ],
+    "pose": "Fighting stance with one fist raised and mouth open in her sonic scream.",
+    "setting": "Gritty city alley with a neon sign.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Dinah_Laurel_Lance_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "blue-beetle-jaime-reyes",
+    "gender": "m",
+    "adult": true,
+    "subject": "Blue Beetle (Jaime Reyes) in his armour, wings spread behind him.",
+    "look": "Teenage-to-young-adult hero of medium height, covered head to toe in blue and black armour. The head is a full helmet with a pointed beetle brow, narrow glowing yellow eyes and two long horns or antennas sweeping up. A black scarab-shaped plate sits at the chest and the armour has black segments at the stomach, forearm bands, and white spots at the wrists and ankles. Insect-like wings fold behind him.",
+    "must": [
+      "blue and black armour",
+      "yellow glowing narrow eyes",
+      "beetle emblem on chest",
+      "antennas on helmet",
+      "insect wings",
+      "white spots at wrists"
+    ],
+    "avoid": [
+      "bare face",
+      "red costume",
+      "gold beetle colours",
+      "bulky muscles"
+    ],
+    "pose": "Hovering with one palm open to fire an energy blast.",
+    "setting": "Desert city skyline at dusk.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Jaime_Reyes_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "booster-gold",
+    "gender": "m",
+    "adult": true,
+    "subject": "Booster Gold, golden showman, flashing a thumbs-up grin.",
+    "look": "Tall, muscular build with swept-back blond hair, blue eyes and a big confident smile. Gold and blue suit: golden chest armour with a blue star, blue sleeves, gold shoulder pads, gold skirt, blue and gold boots, and a golden cape. A gold visor with a black band covers the eyes, and a small floating robot, Skeets, follows him.",
+    "must": [
+      "gold chest armour with blue star",
+      "gold visor",
+      "blond hair",
+      "blue sleeves and gloves",
+      "gold-lined cape",
+      "floating Skeets robot"
+    ],
+    "avoid": [
+      "silver armour",
+      "red cape",
+      "dark hair",
+      "scowl"
+    ],
+    "pose": "Hovering with a thumbs-up and a bright smile.",
+    "setting": "Sunny city street with billboards.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Michael_Carter_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "brainiac",
+    "gender": "m",
+    "adult": true,
+    "subject": "Brainiac, cold green alien machine-mind, towering and menacing.",
+    "look": "Tall, gaunt and imposing with smooth green skin, a bald skull and a headpiece of antenna-like prongs or a wire-cage crown. Body wrapped in spiked black armour dotted with glowing magenta lights, with sharp ridges at the shoulders. Eyes are pale and emotionless, and his face is flat and cruel, with a thin mouth. Classic version wears a dark purple tunic.",
+    "must": [
+      "green skin",
+      "bald head with wire or prong crown",
+      "spiked black armour",
+      "glowing pink lights",
+      "cold stare",
+      "tall looming build"
+    ],
+    "avoid": [
+      "cheerful face",
+      "hair",
+      "red costume",
+      "human skin tone"
+    ],
+    "pose": "Looming forward with one clawed hand reaching toward the viewer.",
+    "setting": "Dark alien ship interior with a shrunken bottled city glowing.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Vril_Dox_I_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "cyborg",
+    "gender": "m",
+    "adult": true,
+    "subject": "Cyborg (Victor Stone), half man and half machine, arm cannon raised.",
+    "look": "Very tall, heavily muscled Black man with short dark hair, brown eyes and a stern face. Much of the body is silver and white machine plating, covering the left side of the face and head, the torso and limbs. Green and red glowing lenses show in one eye, the chest and the shoulders, and the plates have orange or black panels at the joints. His right arm folds into a sonic cannon.",
+    "must": [
+      "silver machine plating",
+      "one red eye lens",
+      "dark skin on one side",
+      "arm cannon",
+      "glowing chest lights",
+      "broad build"
+    ],
+    "avoid": [
+      "fully metal robot face",
+      "gold armour",
+      "slender build",
+      "cape"
+    ],
+    "pose": "Stands braced with the sonic cannon arm raised.",
+    "setting": "Ruined lab with sparks.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Victor_Stone_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "darkseid",
+    "gender": "m",
+    "adult": true,
+    "subject": "Darkseid, tyrant of Apokolips, standing immovable with glowing eyes.",
+    "look": "Colossal, massively muscled figure about nine feet tall with grey stone-textured skin, a heavy brow and a square jaw. His eyes glow red and the face is blank, hard and merciless. He wears a blue-and-grey armoured tunic with a red-brown belt and trunks, a dark cloak and tall dark boots.",
+    "must": [
+      "stone-grey skin",
+      "glowing red eyes",
+      "huge body",
+      "blue armoured tunic",
+      "dark boots",
+      "cruel face"
+    ],
+    "avoid": [
+      "hair",
+      "bright colours",
+      "human proportions",
+      "smile"
+    ],
+    "pose": "Standing with fists clenched and red beams starting from his eyes.",
+    "setting": "Fiery hellish city of Apokolips.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Darkseid_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "deathstroke",
+    "gender": "m",
+    "adult": true,
+    "subject": "Deathstroke the Terminator, mercenary swordsman, holding sword and rifle.",
+    "look": "Tall, powerful build with white hair and a patch over one eye when unmasked. The costume is a two-colour mask and suit, split down the middle with one half dark blue and the other orange, with a dark blue bodysuit, orange gloves and boots, and an orange-and-black utility belt. The mask is half orange, half blue and has a single eye hole. He wears a long sword on his back and carries a gun.",
+    "must": [
+      "split orange-and-blue mask",
+      "one-eye opening",
+      "blue bodysuit with orange boots",
+      "sword on back",
+      "utility belt",
+      "muscular build"
+    ],
+    "avoid": [
+      "red or grey colour scheme",
+      "full face mask with two eyes",
+      "no weapons",
+      "slim build"
+    ],
+    "pose": "Walks forward with sword drawn and gun in the other hand.",
+    "setting": "Dark warehouse with shipping crates.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Slade_Wilson_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "flash-barry-allen",
+    "gender": "m",
+    "adult": true,
+    "subject": "The Flash (Barry Allen), mid-sprint trailing yellow lightning.",
+    "look": "Lean athletic build with blond hair hidden under a cowl and blue eyes. The suit is bright red with golden lightning-bolt trim on the boots and belt line. A yellow lightning bolt appears on the chest, sometimes in a white circle, and the cowl has small yellow wings on each side of the head. He wears gold wristbands and yellow boots with a lightning trim.",
+    "must": [
+      "red suit",
+      "yellow chest lightning bolt",
+      "red cowl with side wings",
+      "gold wristbands",
+      "yellow boots",
+      "motion streaks"
+    ],
+    "avoid": [
+      "blue suit",
+      "visor goggles",
+      "bulky build",
+      "red cape"
+    ],
+    "pose": "Sprinting forward with one arm back and electric streaks behind him.",
+    "setting": "City street with blurred buildings.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Barry_Allen_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "flash-wally-west",
+    "gender": "m",
+    "adult": true,
+    "subject": "The Flash (Wally West), speeding with a confident grin.",
+    "look": "Lean athletic build with red hair, green eyes and a youthful grin. Red suit with yellow lightning bolts: a bolt on the chest in a white circle, bolts on the sides, and gold gloves and boots. Cowl is red with yellow goggles over the eyes, and no wings on the ears. His face below the goggles is visible.",
+    "must": [
+      "red suit",
+      "yellow goggles",
+      "chest lightning bolt",
+      "gold boots",
+      "red hair under cowl",
+      "speed streaks"
+    ],
+    "avoid": [
+      "blue eyes",
+      "winged cowl",
+      "dark suit",
+      "muscular build"
+    ],
+    "pose": "Mid-run with a cocky grin and lightning crackling around his legs.",
+    "setting": "City highway at sunset.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Wally_West_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "green-arrow",
+    "gender": "m",
+    "adult": true,
+    "subject": "Green Arrow (Oliver Queen), archer drawing a bow.",
+    "look": "Strong, lean archer's build with blond hair, a pointed goatee and blue eyes. Costume is a green tunic with a green hood and short domino mask, green boots and gloves, and a green quiver across the back. Small yellow belt and trim, with a feathered cap in older art. He holds a recurve bow.",
+    "must": [
+      "green hood and domino mask",
+      "blond goatee",
+      "recurve bow",
+      "quiver of arrows",
+      "green tunic",
+      "green boots"
+    ],
+    "avoid": [
+      "red costume",
+      "crossbow",
+      "clean-shaven",
+      "armour"
+    ],
+    "pose": "Drawing a bowstring back with a sharp aim.",
+    "setting": "Forest edge or city rooftop.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Oliver_Queen_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "green-lantern-hal-jordan",
+    "gender": "m",
+    "adult": true,
+    "subject": "Green Lantern (Hal Jordan) raising his power ring.",
+    "look": "Athletic test-pilot build with short brown hair, brown eyes and a square jaw. Green and black bodysuit with green shoulders and sleeves, a black waist and legs, white gloves and a green mask over the eyes. A circular green lantern emblem is on the chest, and a green ring is on his hand.",
+    "must": [
+      "green and black bodysuit",
+      "green domino mask",
+      "white gloves",
+      "lantern emblem on chest",
+      "green power ring",
+      "glowing green light"
+    ],
+    "avoid": [
+      "red costume",
+      "cape",
+      "visible eyes",
+      "blond hair"
+    ],
+    "pose": "Fist forward with the ring blazing and a green construct taking shape.",
+    "setting": "Outer space with stars.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Harold_Jordan_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "green-lantern-john-stewart",
+    "gender": "m",
+    "adult": true,
+    "subject": "Green Lantern (John Stewart), disciplined architect raising his ring fist.",
+    "look": "Tall, powerfully built Black man with short black hair and brown eyes. Black and green uniform similar to the Lantern Corps: black torso and legs with green sides, white gloves and boots. A green lantern emblem sits on the chest and a mask covers the eyes. He often has a serious, focused look.",
+    "must": [
+      "dark skin",
+      "green and black uniform",
+      "white gloves",
+      "green mask",
+      "lantern emblem on chest",
+      "green ring glow"
+    ],
+    "avoid": [
+      "red costume",
+      "cape",
+      "blond hair",
+      "smile"
+    ],
+    "pose": "Ring fist thrust forward with an energy construct forming.",
+    "setting": "Outer space beside a green glow.",
+    "sources": [
+      "https://dc.fandom.com/wiki/John_Stewart_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "harley-quinn",
+    "gender": "f",
+    "adult": true,
+    "subject": "Harley Quinn, playful jester, swinging a mallet.",
+    "look": "Slim, acrobatic build with blonde hair in two pigtails, one dyed red and the other black, blue eyes and white face makeup. The domino mask is black. Her costume is a red-and-black jester outfit with diamond patterns, a black and red cowl and bodice, fitted red and black body suit with diamonds, and a ruffled collar. She carries a large wooden mallet.",
+    "must": [
+      "red-and-black diamond suit",
+      "two pigtails red and black",
+      "white face makeup",
+      "black domino mask",
+      "big mallet",
+      "playful smirk"
+    ],
+    "avoid": [
+      "blue costume",
+      "long loose hair",
+      "armour",
+      "sad face"
+    ],
+    "pose": "A sideways playful stance with the mallet over her shoulder and a grin.",
+    "setting": "Run-down carnival.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Harleen_Quinzel_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "joker",
+    "gender": "m",
+    "adult": true,
+    "subject": "The Joker, grinning clown villain, striking a theatrical pose.",
+    "look": "Tall, thin and wiry with bone-white skin, bright green slicked-back hair, a wide red-lipped grin full of teeth and yellow-green eyes. He wears a purple suit with a long coat, a green or orange waistcoat, a purple hat in some versions, a wide-collared white shirt with a purple or green tie and lavender gloves and pointed shoes. A flower on his lapel is often present. The manic expression with a huge smile is his signature.",
+    "must": [
+      "white skin",
+      "green hair",
+      "huge red grin",
+      "purple suit",
+      "lavender gloves",
+      "flower on lapel"
+    ],
+    "avoid": [
+      "red nose clown makeup",
+      "normal skin",
+      "armour",
+      "muted colours"
+    ],
+    "pose": "Leaning forward theatrically with arms spread and head tilted in a manic laugh.",
+    "setting": "Gotham funhouse with distorted mirrors.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Joker_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "lex-luthor",
+    "gender": "m",
+    "adult": true,
+    "subject": "Lex Luthor, scheming genius, in a green-and-purple battle suit.",
+    "look": "Tall, broad-chested build with a bald head, green eyes and a cold, calculating face. Signature armour is a powered suit of bright green and purple metal, with a glowing circular chest emblem, blue boots and gloves. In his business look he wears a sharp dark suit and tie.",
+    "must": [
+      "bald head",
+      "green and purple armour",
+      "glowing chest emblem",
+      "cold smirk",
+      "blue boots",
+      "tall broad build"
+    ],
+    "avoid": [
+      "red hair",
+      "cape",
+      "goatee",
+      "hair of any colour"
+    ],
+    "pose": "Standing with arms crossed and a confident smirk.",
+    "setting": "Skyscraper boardroom at night.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Alexander_Luthor_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "martian-manhunter",
+    "gender": "m",
+    "adult": true,
+    "subject": "Martian Manhunter (J'onn J'onzz), floating with calm authority.",
+    "look": "Very tall, heavily muscled alien with green skin, a bald head with a heavy brow ridge and glowing red eyes. The costume is a blue cape clasped at the neck, a blue lower half and brown or dark-blue boots, and a red X-shaped harness crossing the bare green chest. A red circular clasp sits at the centre of the harness. Bare arms and chest show his green skin.",
+    "must": [
+      "green skin",
+      "glowing red eyes",
+      "blue cape",
+      "red crossed chest harness",
+      "bald brow ridge",
+      "brown or blue boots"
+    ],
+    "avoid": [
+      "hair",
+      "human skin",
+      "white eyes",
+      "purple costume"
+    ],
+    "pose": "Hovering with the cape flowing and a calm, solemn expression.",
+    "setting": "Open sky above a city.",
+    "sources": [
+      "https://dc.fandom.com/wiki/J'onn_J'onzz_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "nightwing",
+    "gender": "m",
+    "adult": true,
+    "subject": "Nightwing (Dick Grayson), acrobat in mid-flip.",
+    "look": "Athletic, acrobatic build with black hair, blue eyes and a domino mask. Black bodysuit with a blue bird symbol on the chest, with the blue streak running from the chest along the arms to the fingers, black gloves, black boots and a small utility belt. He carries twin escrima sticks.",
+    "must": [
+      "black suit with blue bird stripe",
+      "domino mask",
+      "black hair",
+      "escrima sticks",
+      "acrobatic build",
+      "no cape"
+    ],
+    "avoid": [
+      "red and green Robin suit",
+      "cape",
+      "bulky build",
+      "white eyes"
+    ],
+    "pose": "Mid-flip with escrima sticks in both hands.",
+    "setting": "Gotham rooftop at night.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Richard_Grayson_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "ras-al-ghul",
+    "gender": "m",
+    "adult": true,
+    "subject": "Ra's al Ghul, immortal eco-terrorist, standing with grave authority.",
+    "look": "Tall, lean and commanding with grey-streaked black hair swept back, a thin, sharp-featured face with a pointed grey goatee and cold green eyes. He wears a dark green robe with a high collar and gold trim over a black outfit, sometimes a long cape. His face is severe and aristocratic, with a faint scar.",
+    "must": [
+      "dark green high-collar robe",
+      "goatee and sharp face",
+      "green eyes",
+      "grey-streaked hair",
+      "gold trim",
+      "tall posture"
+    ],
+    "avoid": [
+      "armour",
+      "red outfit",
+      "bald head",
+      "smiling face"
+    ],
+    "pose": "Standing straight with a cold stare and one hand raised in command.",
+    "setting": "Desert fortress at dusk.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Ra%27s_al_Ghul_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "raven",
+    "gender": "f",
+    "adult": true,
+    "subject": "Raven (Rachel Roth), hooded sorceress, hovering with dark energy.",
+    "look": "Slender build with lavender-grey skin, short dark hair and violet eyes that glow white when she casts. She wears a dark blue hooded cloak with a gold gem clasp at the neck over a black leotard with a high-cut hip line, a dark sash and black boots. A red gem on the forehead is part of her look in some versions.",
+    "must": [
+      "dark blue hooded cloak",
+      "gem on forehead",
+      "lavender skin",
+      "glowing white eyes",
+      "black leotard",
+      "floating pose"
+    ],
+    "avoid": [
+      "bright colours",
+      "blonde hair",
+      "armour",
+      "bare feet"
+    ],
+    "pose": "Hovering with cloak open and arms spread, black energy swirling.",
+    "setting": "Dark gothic tower.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Raven_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "reverse-flash",
+    "gender": "m",
+    "adult": true,
+    "subject": "Reverse-Flash (Eobard Thawne), speedster in yellow, mid-sprint.",
+    "look": "Lean athletic build with a cowl and a pointed, scowling face. The suit is bright yellow with a red lightning bolt emblem on the chest and red boots, with a yellow cowl with small red ear lightning marks. His expression is vicious and cruel, with tight lips. Crackling red lightning follows him.",
+    "must": [
+      "yellow suit",
+      "red lightning emblem",
+      "cowl with red details",
+      "red boots",
+      "crackling red lightning",
+      "scowl"
+    ],
+    "avoid": [
+      "red suit",
+      "friendly face",
+      "blue costume",
+      "bulky build"
+    ],
+    "pose": "Sprinting forward with a snarl and red lightning trailing.",
+    "setting": "Crumbling city street with red lightning.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Eobard_Thawne_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "sinestro",
+    "gender": "m",
+    "adult": true,
+    "subject": "Sinestro, yellow-ring tyrant, floating with a glowing fist.",
+    "look": "Tall, lean, muscular figure with crimson-pink skin, a thin black moustache, pointed ears and black hair swept back. The costume is a black and yellow bodysuit with a yellow Sinestro Corps circular emblem on the chest, gloves and boots. The yellow ring glows on his fist. His face is stern and sneering, with sharp cheekbones.",
+    "must": [
+      "red skin",
+      "pointed ears",
+      "thin black moustache",
+      "yellow-and-black suit",
+      "yellow ring",
+      "sneer"
+    ],
+    "avoid": [
+      "green costume",
+      "blond hair",
+      "human skin tone",
+      "cape"
+    ],
+    "pose": "Hovering with a yellow-ringed fist forward and a sneer.",
+    "setting": "Glowing yellow space.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Thaal_Sinestro_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "starfire",
+    "gender": "f",
+    "adult": true,
+    "subject": "Starfire (Koriand'r), flying with glowing hands.",
+    "look": "Tall, athletic woman with golden-orange skin, long flowing auburn hair and glowing green eyes. Her costume is a skimpy purple top and a purple skirt or briefs, silver-purple metal arm guards and thigh-high boots, and a metal collar. Both hands glow with green starbolts.",
+    "must": [
+      "orange skin",
+      "long auburn hair",
+      "glowing green eyes",
+      "purple metallic outfit",
+      "metal arm guards",
+      "thigh-high boots"
+    ],
+    "avoid": [
+      "blonde hair",
+      "blue skin",
+      "wings",
+      "short hair"
+    ],
+    "pose": "Flying with both hands glowing green and hair streaming behind her.",
+    "setting": "Starry sky above a city.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Koriand%27r_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "static",
+    "gender": "m",
+    "adult": true,
+    "subject": "Static (Virgil Hawkins), lightning-wielding teen hero.",
+    "look": "Lean teen-to-young-adult with brown skin, dark short hair and bright eyes behind yellow goggles. Costume is a blue hooded cape or jacket with yellow trim, a white shirt with a round emblem, dark trousers and sneakers. Electric sparks crackle around his hands.",
+    "must": [
+      "yellow goggles",
+      "blue jacket or cape",
+      "lightning sparks",
+      "white shirt with emblem",
+      "dark skin",
+      "sneakers"
+    ],
+    "avoid": [
+      "tights",
+      "mask covering whole face",
+      "red costume",
+      "bulky build"
+    ],
+    "pose": "Floating in mid-air with arms out and electricity crackling.",
+    "setting": "City rooftop at night.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Static"
+    ]
+  },
+  {
+    "slug": "supergirl",
+    "gender": "f",
+    "adult": true,
+    "subject": "Supergirl (Kara Zor-El), flying with fist forward.",
+    "look": "Athletic young woman with long blonde hair, blue eyes and an open smile. Costume is a blue top with long sleeves, a red short skirt, a red cape and red boots, with a red-and-yellow S shield on the chest. A yellow belt sits at the waist.",
+    "must": [
+      "blue top with red-and-yellow S shield",
+      "red short skirt",
+      "red cape",
+      "red boots",
+      "long blonde hair",
+      "smile"
+    ],
+    "avoid": [
+      "black costume",
+      "dark hair",
+      "trousers",
+      "helmet"
+    ],
+    "pose": "Flying forward with the cape flowing and a fist ahead.",
+    "setting": "Sunny sky above a city.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Kara_Zor-El_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "superman",
+    "gender": "m",
+    "adult": true,
+    "subject": "Superman, flying with fist forward and cape rippling.",
+    "look": "Very tall and heavily muscled with short black hair with a curl falling over the forehead, blue eyes and a strong jaw. Costume is a blue bodysuit, a red cape, red trunks, red boots and a yellow belt. A red-and-yellow S shield sits on the chest, and the cape has the same S shield in the later versions.",
+    "must": [
+      "blue suit",
+      "red cape",
+      "red trunks and boots",
+      "yellow belt",
+      "S shield on chest",
+      "curl on forehead"
+    ],
+    "avoid": [
+      "slicked-back hair",
+      "dark suit",
+      "armour",
+      "beard"
+    ],
+    "pose": "Flying forward with a fist ahead and the cape rippling.",
+    "setting": "Metropolis skyline in sunlight.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Kal-El_(New_Earth)",
+      "https://en.wikipedia.org/wiki/Superman"
+    ]
+  },
+  {
+    "slug": "wonder-woman",
+    "gender": "f",
+    "adult": true,
+    "subject": "Wonder Woman (Diana), Amazon warrior, shield and sword ready.",
+    "look": "Tall and powerfully built with long black hair, blue eyes and a golden tiara with a red star. Costume is a red armoured bodice with a gold eagle on the chest, blue star-spangled bottoms, red-and-gold boots and silver bracelets. She carries the glowing golden lasso, a round shield and a sword.",
+    "must": [
+      "gold tiara with red star",
+      "red bodice with gold eagle",
+      "blue star-spangled bottoms",
+      "silver bracelets",
+      "golden lasso",
+      "red boots"
+    ],
+    "avoid": [
+      "blonde hair",
+      "cape",
+      "trousers",
+      "helmet"
+    ],
+    "pose": "Standing proudly with the shield raised and sword out.",
+    "setting": "Greek temple.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Diana_of_Themyscira_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "zatanna",
+    "gender": "f",
+    "adult": true,
+    "subject": "Zatanna, stage magician, casting a spell with her wand.",
+    "look": "Slender woman with long black hair, blue eyes and a confident smile. Costume is a black tailcoat jacket or vest, a white shirt, a top hat, black fishnet tights, black boots and white gloves. Often a red lining shows in the coat. She holds a magic wand.",
+    "must": [
+      "top hat",
+      "black tailcoat",
+      "fishnet tights",
+      "white gloves",
+      "wand",
+      "long black hair"
+    ],
+    "avoid": [
+      "witch hat",
+      "green clothes",
+      "short hair",
+      "armour"
+    ],
+    "pose": "Pointing the wand forward in a casting pose.",
+    "setting": "Theatre stage with curtains.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Zatanna_Zatara_(New_Earth)"
+    ]
+  }
+]

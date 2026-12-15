@@ -1,0 +1,148 @@
+{
+  "slug": "chandika",
+  "name": "Chandika",
+  "realName": "Shweta Mehra",
+  "universe": "indian",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "A masked heroine and the most frequent teammate in the Super Commando Dhruva series. Chandika relies on her wits and self-built gadgets instead of powers. Debuted in 1989.",
+  "origin": "Chandika is secretly Shweta Mehra, Dhruva's foster sister and the only biological child of IG Rajan Mehra and his wife. A budding scientist, she first put on the mask in the 1989 story that closed the mutant storyline. Among her circle, only Natasha knows who is behind it.",
+  "creators": [
+    "Anupam Sinha (credited as writer and artist of the debut issue)"
+  ],
+  "firstAppearance": {
+    "title": "Swarg Ki Tabahi",
+    "year": 1989,
+    "issue": "GENL #96"
+  },
+  "powers": [
+    "Scientific intelligence",
+    "Self-built gadgets",
+    "Strategic planning",
+    "Close-quarters combat training"
+  ],
+  "affiliations": [
+    "Dhruva's circle"
+  ],
+  "storyline": [
+    {
+      "era": "Backstory",
+      "years": "Before 1989",
+      "title": "A scientist at home",
+      "beat": "Shweta Mehra grows up as the biological daughter of IG Rajan Mehra, with Dhruva as her foster brother, and shows a talent for science."
+    },
+    {
+      "era": "Debut",
+      "years": "1989",
+      "title": "Swarg Ki Tabahi",
+      "beat": "She first dons the mask in the story that wraps up the mutant storyline."
+    },
+    {
+      "era": "Secret",
+      "years": "1990s onward",
+      "title": "One person knows",
+      "beat": "In her circle only Natasha knows who hides behind the mask."
+    },
+    {
+      "era": "Ongoing",
+      "years": "Later years",
+      "title": "Dhruva's regular partner",
+      "beat": "She becomes the most frequent teammate in the Super Commando Dhruva series, using gadgets and planning rather than powers."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Chandika's real name is Shweta Mehra, and she is Dhruva's foster sister.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "She has no superpowers; gadgets she builds herself are her edge.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "She is the most frequent teammate in the Super Commando Dhruva series.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: would the Dhruva team work as well without a scientist like her?",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "What-if: Natasha is the only one who knows her identity. What if more people found out?",
+      "spice": 3
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is Chandika's secret identity?",
+      "options": [
+        "Shweta Mehra",
+        "Richa Sharma",
+        "Natasha",
+        "Rajni"
+      ],
+      "answer": 0,
+      "why": "She is Shweta Mehra, Dhruva's foster sister."
+    },
+    {
+      "q": "What does she rely on instead of superpowers?",
+      "options": [
+        "Magic",
+        "Gadgets and wits",
+        "A divine weapon",
+        "A snake army"
+      ],
+      "answer": 1,
+      "why": "The data lists scientific intelligence and self-built gadgets."
+    },
+    {
+      "q": "Who among her circle knows her secret?",
+      "options": [
+        "Natasha",
+        "Dhruva",
+        "Doga",
+        "Nagraj"
+      ],
+      "answer": 0,
+      "why": "Only Natasha knows who is behind the mask."
+    },
+    {
+      "q": "In which year did she debut?",
+      "options": [
+        "1989",
+        "1993",
+        "1991",
+        "1986"
+      ],
+      "answer": 0,
+      "why": "She first appeared in Swarg Ki Tabahi in 1989."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "super-commando-dhruva",
+    "natasha-commander"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#7A3FA0",
+      "c2": "#1E2A44",
+      "c3": "#2F6FD6"
+    },
+    "motif": "mind",
+    "mood": "dark",
+    "tagline": "Brains, gadgets and a blue mask."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Raj_Comics",
+    "dhruvaSupporting": "https://en.wikipedia.org/wiki/List_of_Dhruva_supporting_characters",
+    "dhruvaComics": "https://en.wikipedia.org/wiki/List_of_Dhruva_comics"
+  },
+  "heat": 30
+}

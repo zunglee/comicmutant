@@ -1,0 +1,146 @@
+{
+  "slug": "dhananjay",
+  "name": "Dhananjay",
+  "universe": "indian",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "A golden-skinned warrior from a hidden undersea city, Dhananjay first fought Dhruva, then became his friend. He wields a golden lasso and can open portals. Debuted in 1991.",
+  "origin": "Dhananjay comes from Swarna Nagri, a hidden golden city on the ocean floor near India, home to the Swarna-Manavas, who are said to descend from gods. He met Dhruva as a rival in Dhruva's first solo special, then switched sides and became his friend. As a parting gift he gave Dhruva the ability to breathe underwater.",
+  "creators": [
+    "Anupam Sinha (credited as writer and artist of the debut issue)"
+  ],
+  "firstAppearance": {
+    "title": "Grand Master Robo",
+    "year": 1991,
+    "issue": "SPCL #2"
+  },
+  "powers": [
+    "Golden lasso",
+    "Opens interdimensional transit windows",
+    "Shares underwater breathing",
+    "Warrior combat skill"
+  ],
+  "affiliations": [
+    "Swarna-Manavas"
+  ],
+  "storyline": [
+    {
+      "era": "Origin",
+      "years": "Before 1991",
+      "title": "Swarna Nagri",
+      "beat": "Dhananjay lives in the golden city beneath the ocean, among people said to descend from gods."
+    },
+    {
+      "era": "Debut",
+      "years": "1991",
+      "title": "Rival of Dhruva",
+      "beat": "He meets Dhruva as an opponent in Grand Master Robo, Dhruva's first solo special."
+    },
+    {
+      "era": "Turn",
+      "years": "1991",
+      "title": "A change of side",
+      "beat": "Dhananjay switches sides and befriends Dhruva."
+    },
+    {
+      "era": "Gift",
+      "years": "1991 onward",
+      "title": "Breathing underwater",
+      "beat": "As a parting gift he gives Dhruva the power to breathe underwater."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "His home, Swarna Nagri, is a golden city hidden on the ocean floor near India.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He debuted as Dhruva's rival in Dhruva's first solo special, then became his friend.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "His golden lasso and his portals between dimensions are his signature tools.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: a friend who starts as a rival, does that make a stronger ally?",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "What-if: Dhananjay lent Dhruva the lasso for a full mission. Who would win a duel then?",
+      "spice": 3
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Where does Dhananjay come from?",
+      "options": [
+        "Swarna Nagri",
+        "Rajnagar",
+        "Himalayas",
+        "Mumbai"
+      ],
+      "answer": 0,
+      "why": "Swarna Nagri is the hidden golden city beneath the ocean."
+    },
+    {
+      "q": "What did he give Dhruva as a parting gift?",
+      "options": [
+        "A lasso",
+        "Underwater breathing",
+        "A crown",
+        "A portal key"
+      ],
+      "answer": 1,
+      "why": "He shared the ability to breathe underwater."
+    },
+    {
+      "q": "How did he first meet Dhruva?",
+      "options": [
+        "As a rival",
+        "As a student",
+        "As a servant",
+        "As a thief"
+      ],
+      "answer": 0,
+      "why": "He first appeared as Dhruva's rival, then switched sides."
+    },
+    {
+      "q": "What is his signature weapon?",
+      "options": [
+        "Trident",
+        "Golden lasso",
+        "Bow",
+        "Mace"
+      ],
+      "answer": 1,
+      "why": "He wields a golden lasso."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "super-commando-dhruva"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#D9A826",
+      "c2": "#0E3C4A",
+      "c3": "#E0553F"
+    },
+    "motif": "water",
+    "mood": "dark",
+    "tagline": "From the deep, with a golden loop."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Raj_Comics",
+    "dhruvaSupporting": "https://en.wikipedia.org/wiki/List_of_Dhruva_supporting_characters",
+    "dhruvaComics": "https://en.wikipedia.org/wiki/List_of_Dhruva_comics"
+  },
+  "heat": 24
+}

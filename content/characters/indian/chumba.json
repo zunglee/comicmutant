@@ -1,0 +1,120 @@
+{
+  "slug": "chumba",
+  "name": "Chumba",
+  "universe": "indian",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "A scientist who masters magnetism as a weapon. He is described as the most skilled expert in magnetic power.",
+  "origin": "Chumba debuted in the 1992 special Chumba Ka Chakravyuh, whose title points to a trap. His specialty is magnetic force, which he uses to pull, crush and throw metal. He is another of Dhruva's scientist enemies.",
+  "creators": [
+    "Anupam Sinha (writer and artist of debut issue)"
+  ],
+  "firstAppearance": {
+    "title": "Chumba Ka Chakravyuh (SPCL #13)",
+    "year": 1992
+  },
+  "powers": [
+    "Magnetism control",
+    "Metal manipulation",
+    "Scientific expertise",
+    "Gadget design"
+  ],
+  "affiliations": [],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1992",
+      "title": "Chumba Ka Chakravyuh",
+      "beat": "A special introduces a scientist whose weapon is magnetic force."
+    },
+    {
+      "era": "Scientist circle",
+      "years": "1990s onward",
+      "title": "Another scientist foe",
+      "beat": "He joins the line of scientist enemies facing Dhruva."
+    },
+    {
+      "era": "Legacy",
+      "years": "Later years",
+      "title": "Magnetic menace",
+      "beat": "He remains the series' go-to magnetism expert, a villain whose danger comes from the metal around him."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "His debut title Chumba Ka Chakravyuh points to a trap, and magnetism is his tool for building one.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Chakravyuh in his title refers to a famous trap formation from Indian epic tradition.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: is magnetism a stronger power than sound or toys? Rank Dhruva's scientists.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "What if Chumba took away every gun and blade from Rajnagar's police? Could Dhruva still win?",
+      "spice": 3
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What power does Chumba control?",
+      "options": [
+        "Magnetism",
+        "Sound",
+        "Fire",
+        "Time"
+      ],
+      "answer": 0,
+      "why": "His specialty is magnetic force."
+    },
+    {
+      "q": "In which year did he debut?",
+      "options": [
+        "1990",
+        "1991",
+        "1992",
+        "1996"
+      ],
+      "answer": 2,
+      "why": "Chumba Ka Chakravyuh is dated 1992."
+    },
+    {
+      "q": "What does his debut title point to?",
+      "options": [
+        "A trap",
+        "A race",
+        "A toy",
+        "A tree"
+      ],
+      "answer": 0,
+      "why": "The title points to a trap."
+    }
+  ],
+  "rivals": [
+    "super-commando-dhruva"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#2E5B93",
+      "c2": "#B9C0C8",
+      "c3": "#C62F2F"
+    },
+    "motif": "tech",
+    "mood": "dark",
+    "tagline": "Everything made of metal answers to him."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/List_of_Dhruva_enemies",
+    "comics": "https://en.wikipedia.org/wiki/List_of_Dhruva_comics"
+  },
+  "heat": 18
+}

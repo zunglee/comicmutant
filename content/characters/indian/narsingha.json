@@ -1,0 +1,146 @@
+{
+  "slug": "narsingha",
+  "name": "Narsingha",
+  "realName": "S.P. Sherkhan",
+  "universe": "indian",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "A lion-like mutant born when a police superintendent used a genetic formula. He leads an army of mutant man-animals against Dhruva.",
+  "origin": "Narsingha is S.P. Sherkhan of Lakshadweep island. A genetic formula, triggered through a wristband, turns him into a lion-man. He debuted in the 1988 story Aadamkhoron Ka Swarg and built an army of mutants from escaped prisoners. The tale ends in the next issue, Swarg Ki Tabahi, where Chandika also first appears.",
+  "creators": [
+    "Anupam Sinha (writer and artist of debut issue)"
+  ],
+  "firstAppearance": {
+    "title": "Aadamkhoron Ka Swarg",
+    "issue": "GENL #92",
+    "year": 1988
+  },
+  "powers": [
+    "Lion-man mutant strength",
+    "Genetic transformation via wristband",
+    "Command over a mutant army",
+    "Claws and speed"
+  ],
+  "affiliations": [
+    "Mutant army"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1988",
+      "title": "Aadamkhoron Ka Swarg",
+      "beat": "Police superintendent Sherkhan uses a genetic formula to become a lion-man and gathers escaped prisoners into an army of mutants."
+    },
+    {
+      "era": "Conclusion",
+      "years": "1988",
+      "title": "Swarg Ki Tabahi",
+      "beat": "The story wraps up in the next issue, which is also where Chandika makes her first appearance."
+    },
+    {
+      "era": "Legacy",
+      "years": "1988 onward",
+      "title": "A beast with a badge",
+      "beat": "Narsingha is remembered as the lawman who turned himself into a monster and led man-animals against Dhruva."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Narsingha's alter ego is a police superintendent, so the hero's foe wears a badge by day.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His story runs across two issues, and the second one is where Chandika first shows up.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "What-if: a police chief with a wristband that triggers a transformation. Would a lawman villain be easier or harder to stop than a gangster?",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: is an army of mutant man-animals more frightening than one lion-man? The data calls it his main weapon.",
+      "spice": 2
+    },
+    {
+      "type": "myth",
+      "text": "Narsingha was born a lion-man.",
+      "truth": "He is S.P. Sherkhan, a human who changes using a genetic formula triggered by his wristband.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Opinion prompt: the wristband is his off switch as much as his power switch. Would you target it first?",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is Narsingha's human identity?",
+      "options": [
+        "Mr. Disouza",
+        "S.P. Sherkhan",
+        "Professor Nagmani",
+        "Boss"
+      ],
+      "answer": 1,
+      "why": "He is S.P. Sherkhan of Lakshadweep island."
+    },
+    {
+      "q": "What triggers his change into a lion-man?",
+      "options": [
+        "A wristband",
+        "A helmet",
+        "A flute",
+        "A capsule"
+      ],
+      "answer": 0,
+      "why": "A genetic formula is triggered through his wristband."
+    },
+    {
+      "q": "Who first appears in the issue that concludes his debut story?",
+      "options": [
+        "Natasha",
+        "Chandika",
+        "Nagraj",
+        "Sapera"
+      ],
+      "answer": 1,
+      "why": "Swarg Ki Tabahi, the next issue, is where Chandika first appears."
+    },
+    {
+      "q": "Where did he raise his army of mutants from?",
+      "options": [
+        "Escaped prisoners",
+        "Circus performers",
+        "Museum guards",
+        "Snake charmers"
+      ],
+      "answer": 0,
+      "why": "He raised mutants from escaped prisoners."
+    }
+  ],
+  "rivals": [
+    "super-commando-dhruva"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#C9892E",
+      "c2": "#2B2118",
+      "c3": "#3A86E0"
+    },
+    "motif": "claw",
+    "mood": "dark",
+    "tagline": "Badge by day, mane by night."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/List_of_Dhruva_enemies",
+    "comics": "https://en.wikipedia.org/wiki/List_of_Dhruva_comics"
+  },
+  "heat": 25
+}

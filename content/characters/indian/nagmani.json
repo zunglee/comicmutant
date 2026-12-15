@@ -1,0 +1,144 @@
+{
+  "slug": "nagmani",
+  "name": "Professor Nagmani",
+  "universe": "indian",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "The scientist who raised Nagraj and used him as a weapon. He planted a mind-control capsule in Nagraj's head.",
+  "origin": "In Nagraj's 1986 debut issue, Nagmani unleashed him as an international terror weapon and sent him to steal a golden goddess statue from a temple. Baba Gorakhnath removed the control capsule, freeing Nagraj. Nagmani remains one of Nagraj's older foes and later made a weaker copy named Nagdant.",
+  "creators": [
+    "Parshuram Sharma (writer of debut issue)",
+    "Pratap Mullick (artist of debut issue)"
+  ],
+  "firstAppearance": {
+    "title": "Nagraj",
+    "issue": "GENL #14",
+    "year": 1986
+  },
+  "powers": [
+    "Scientific genius",
+    "Mind-control implants",
+    "Creation of living weapons",
+    "Scheming leadership"
+  ],
+  "affiliations": [],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1986",
+      "title": "Nagraj",
+      "beat": "Nagmani sends the snake-themed hero he raised to steal a golden goddess statue from a temple."
+    },
+    {
+      "era": "Freedom",
+      "years": "1986",
+      "title": "The capsule removed",
+      "beat": "Baba Gorakhnath takes out the control capsule from Nagraj's head, and Nagraj is free of his maker."
+    },
+    {
+      "era": "Copycat",
+      "years": "Later years",
+      "title": "Nagdant",
+      "beat": "Nagmani later creates a weaker copy of Nagraj called Nagdant."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Nagmani appears in Nagraj's debut issue, GENL #14 in 1986, so he is there from the very start.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "The debut story credits Parshuram Sharma as writer and Pratap Mullick as artist.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: is a creator who turns on his creation a better villain than a stranger? Nagmani is the creator and the problem.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "What-if: Baba Gorakhnath never removes the capsule. Does Nagraj ever become a hero?",
+      "spice": 2
+    },
+    {
+      "type": "myth",
+      "text": "Nagmani is a snake-themed villain.",
+      "truth": "He is a cold scientist whose weapons are mind-control capsules and living creations.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Opinion prompt: Nagdant is a weaker copy of Nagraj. Is copying a hero ever a good plan?",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What did Nagmani plant in Nagraj's head?",
+      "options": [
+        "A mind-control capsule",
+        "A tracker chip",
+        "A snake charm",
+        "A radio"
+      ],
+      "answer": 0,
+      "why": "He placed a control capsule in Nagraj's head."
+    },
+    {
+      "q": "Who freed Nagraj by removing the capsule?",
+      "options": [
+        "Dhruva",
+        "Baba Gorakhnath",
+        "Sapera",
+        "Chandika"
+      ],
+      "answer": 1,
+      "why": "Baba Gorakhnath removed the control capsule."
+    },
+    {
+      "q": "What was Nagraj sent to steal in his debut issue?",
+      "options": [
+        "A golden goddess statue",
+        "A Roman helmet",
+        "A trapeze",
+        "A pungi"
+      ],
+      "answer": 0,
+      "why": "He was sent to steal a golden goddess statue from a temple."
+    },
+    {
+      "q": "What is the name of Nagmani's weaker copy of Nagraj?",
+      "options": [
+        "Nagdant",
+        "Nagina",
+        "Narsingha",
+        "Nagpasha"
+      ],
+      "answer": 0,
+      "why": "Nagmani later created Nagdant."
+    }
+  ],
+  "rivals": [
+    "nagraj"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#E9EEF1",
+      "c2": "#1E2328",
+      "c3": "#3FBF6A"
+    },
+    "motif": "mind",
+    "mood": "dark",
+    "tagline": "A maker who never learned to let go."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Nagraj",
+    "creator": "https://en.wikipedia.org/wiki/Manoj_Gupta"
+  },
+  "heat": 28
+}

@@ -2,6 +2,8 @@
 import { m } from 'motion/react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router';
+import { AiBadge } from '~/components/ai-art';
+import { aiSrc, aiSrcSet, hasAiArt } from '~/lib/ai-art';
 import { ClipCanvas } from '~/lib/clips/ClipCanvas';
 import { DROPPED_MOTIF } from '~/lib/clips/gate';
 import type { ClipParams } from '~/lib/clips/registry';
@@ -150,7 +152,22 @@ export function CharacterCard({
           className="relative aspect-[4/5] overflow-hidden border-line border-b-skin"
           style={{ background: c.palette.c2 }}
         >
-          {c.photo ? (
+          {hasAiArt('heroes', c.slug) ? (
+            <>
+              <img
+                src={aiSrc('heroes', c.slug)}
+                srcSet={aiSrcSet('heroes', c.slug)}
+                sizes="(min-width: 1024px) 20vw, (min-width: 640px) 33vw, 50vw"
+                alt=""
+                loading="lazy"
+                decoding="async"
+                width={864}
+                height={1152}
+                className="h-full w-full object-cover object-top transition duration-300 group-hover:scale-105"
+              />
+              <AiBadge />
+            </>
+          ) : c.photo ? (
             <img
               src={photoSrc(c.photo.file)}
               srcSet={photoSrcSet(c.photo.file)}

@@ -1,0 +1,142 @@
+{
+  "slug": "sapera",
+  "name": "Sapera",
+  "universe": "indian",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "A snake charmer whose music is the one thing that weakens Nagraj. He is counted among Nagraj's surviving major enemies.",
+  "origin": "The Nagraj special that carries his name appeared in 1998. His gift is snake-charming music, which hits exactly where the snake-themed hero is most vulnerable. That makes him a rare foe who targets Nagraj's nature rather than his body.",
+  "creators": [
+    "Raj Comics team (individual credit not documented in the sources read)"
+  ],
+  "firstAppearance": {
+    "title": "Sapera",
+    "issue": "SPCL #120",
+    "year": 1998
+  },
+  "powers": [
+    "Snake-charming music",
+    "Control over snakes",
+    "Exploiting Nagraj's weakness",
+    "Street cunning"
+  ],
+  "affiliations": [],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1998",
+      "title": "Sapera",
+      "beat": "A special named after the snake charmer shows a foe whose music weakens Nagraj."
+    },
+    {
+      "era": "Weak spot",
+      "years": "1998",
+      "title": "Music as a weapon",
+      "beat": "Instead of fighting the body, Sapera uses sound to hit Nagraj's snake nature."
+    },
+    {
+      "era": "Standing",
+      "years": "1998 onward",
+      "title": "A surviving foe",
+      "beat": "He is counted among Nagraj's major enemies who are still alive."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Sapera debuted in a special issue of his own, SPCL #120 in 1998.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His music is the thing that weakens Nagraj, making sound his main weapon.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "What-if: Nagraj wears earplugs. Does Sapera have a plan B?",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: is a hero's weakness a better villain idea than a stronger enemy? Sapera is the case for yes.",
+      "spice": 2
+    },
+    {
+      "type": "myth",
+      "text": "Sapera wins by brute strength.",
+      "truth": "He relies on snake-charming music and control over snakes, not force.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Opinion prompt: a snake charmer against a snake hero sounds like a joke. Does it work as a serious threat?",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What weakens Nagraj in Sapera's story?",
+      "options": [
+        "Snake-charming music",
+        "A Roman helmet",
+        "A genetic formula",
+        "A capsule"
+      ],
+      "answer": 0,
+      "why": "Sapera's music hits Nagraj where he is most vulnerable."
+    },
+    {
+      "q": "In which year did the Sapera special appear?",
+      "options": [
+        "1987",
+        "1991",
+        "1993",
+        "1998"
+      ],
+      "answer": 3,
+      "why": "The Sapera special came out in 1998."
+    },
+    {
+      "q": "What kind of foe is Sapera, in terms of how he attacks?",
+      "options": [
+        "He targets Nagraj's snake nature",
+        "He uses a Roman helmet",
+        "He commands mutants",
+        "He steals statues"
+      ],
+      "answer": 0,
+      "why": "His music hits Nagraj's snake-themed nature rather than his body."
+    },
+    {
+      "q": "Whom does Sapera oppose?",
+      "options": [
+        "Nagraj",
+        "Dhruva",
+        "Chandika",
+        "Natasha"
+      ],
+      "answer": 0,
+      "why": "He is counted among Nagraj's major enemies."
+    }
+  ],
+  "rivals": [
+    "nagraj"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#E57C23",
+      "c2": "#3A2A22",
+      "c3": "#8B2430"
+    },
+    "motif": "nature",
+    "mood": "dark",
+    "tagline": "One tune that bends a snake hero."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Nagraj"
+  },
+  "heat": 23
+}

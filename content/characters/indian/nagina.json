@@ -1,0 +1,145 @@
+{
+  "slug": "nagina",
+  "name": "Nagina",
+  "universe": "indian",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "A female tantrik who can shape-shift into a snake and is a long-term enemy of Nagraj. She also appears as an ally of Nagpasha in later storylines.",
+  "origin": "She debuted in the 1993 Nagraj special named after her. Her tantrik knowledge and shape-shifting make her a serious threat. In the Nagayana series she poses as a lawyer named Gina and falsifies court records, until Nagpasha kills her and she returns as a powerful spirit.",
+  "creators": [
+    "Raj Comics team (individual credit not documented in the sources read)"
+  ],
+  "firstAppearance": {
+    "title": "Nagina",
+    "issue": "SPCL #20",
+    "year": 1993
+  },
+  "powers": [
+    "Shape-shifting into a snake",
+    "Tantrik magic",
+    "Deception",
+    "Spirit form after death"
+  ],
+  "affiliations": [
+    "Nagpasha (ally in later storylines)"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1993",
+      "title": "Nagina",
+      "beat": "A Nagraj special named after her introduces a tantrik who can take a snake form."
+    },
+    {
+      "era": "Disguise",
+      "years": "Nagayana series",
+      "title": "Gina the lawyer",
+      "beat": "In Nagayana she poses as a lawyer called Gina and falsifies court records."
+    },
+    {
+      "era": "Death",
+      "years": "Nagayana series",
+      "title": "Killed by Nagpasha",
+      "beat": "Nagpasha kills her, but she comes back as a powerful spirit."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Nagina's debut was a special issue of her own, SPCL #20 in 1993.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "In Nagayana she hides behind the name Gina and works as a lawyer.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "What-if: a tantrik who is also a lawyer. Is faking court records a bigger crime than casting spells?",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: she is an enemy of Nagraj but later helps Nagpasha. Does that make her a loyal villain or an opportunist?",
+      "spice": 2
+    },
+    {
+      "type": "myth",
+      "text": "Dying ends a villain's story.",
+      "truth": "Nagina returns as a powerful spirit after Nagpasha kills her.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Opinion prompt: shape-shifting into a snake against a snake-themed hero is a bold choice. Does it work?",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What can Nagina turn into?",
+      "options": [
+        "A snake",
+        "A lion",
+        "A turtle",
+        "A bird"
+      ],
+      "answer": 0,
+      "why": "She can shape-shift into a snake."
+    },
+    {
+      "q": "What false name does she use in Nagayana?",
+      "options": [
+        "Gina",
+        "Radha",
+        "Renu",
+        "Natasha"
+      ],
+      "answer": 0,
+      "why": "She poses as a lawyer named Gina."
+    },
+    {
+      "q": "Who kills her in Nagayana?",
+      "options": [
+        "Nagpasha",
+        "Dhruva",
+        "Nagmani",
+        "Thodanga"
+      ],
+      "answer": 0,
+      "why": "Nagpasha kills her and she returns as a spirit."
+    },
+    {
+      "q": "What year did Nagina debut?",
+      "options": [
+        "1986",
+        "1991",
+        "1993",
+        "1998"
+      ],
+      "answer": 2,
+      "why": "The Nagina special, SPCL #20, appeared in 1993."
+    }
+  ],
+  "rivals": [
+    "nagraj"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#5B2B7E",
+      "c2": "#1E1A20",
+      "c3": "#C9A24B"
+    },
+    "motif": "magic",
+    "mood": "dark",
+    "tagline": "Counsel for the dark side, spirit for hire."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Nagraj",
+    "nagayana": "https://www.indianetzone.com/57/nagayana.htm"
+  },
+  "heat": 24
+}

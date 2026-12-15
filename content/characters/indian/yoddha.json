@@ -1,0 +1,149 @@
+{
+  "slug": "yoddha",
+  "name": "Yoddha",
+  "universe": "indian",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "An ancient-age warrior carried across time into the modern world, Yoddha is half god and half demon. He fights with one weapon built for many jobs. Debuted in 1993.",
+  "origin": "Yoddha is the child of a god, Dev Shiromani, and a demon mother, so he carries two bloodlines at once. Mystic forces lifted him out of the ancient age and set him down in the present day. Among his enemies is Louhaangi, a woman once devoted to him who became his fiercest rival, along with Ballaar. He is also listed on the Brahmand Rakshak team.",
+  "creators": [
+    "Sanjay Gupta (credited creator on his Wikipedia page)",
+    "Manoj Gupta (credited co-creator on his Wikipedia page)"
+  ],
+  "firstAppearance": {
+    "title": "Yoddha",
+    "year": 1993,
+    "issue": "GENL #472"
+  },
+  "powers": [
+    "Immense physical strength",
+    "Mastery of many armed and unarmed fighting styles",
+    "Wields the multipurpose weapon Dhakmaanghan",
+    "Divine and demonic parentage"
+  ],
+  "affiliations": [
+    "Brahmand Rakshak"
+  ],
+  "storyline": [
+    {
+      "era": "Ancient age",
+      "years": "Before 1993",
+      "title": "A divided birth",
+      "beat": "Yoddha is born to a god, Dev Shiromani, and a demon mother, which leaves him between two worlds."
+    },
+    {
+      "era": "Debut",
+      "years": "1993",
+      "title": "Pulled through time",
+      "beat": "Mystic forces carry the warrior out of the ancient age and drop him into the modern world in his debut issue."
+    },
+    {
+      "era": "Rivalry",
+      "years": "1990s onward",
+      "title": "Louhaangi and Ballaar",
+      "beat": "Louhaangi, once devoted to him, becomes his fiercest enemy, while Ballaar also stands against him."
+    },
+    {
+      "era": "Team-up",
+      "years": "Later years",
+      "title": "Brahmand Rakshak",
+      "beat": "Raj Comics team lists place Yoddha among the Brahmand Rakshak, a gathering of its heroes."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "His weapon, Dhakmaanghan, is built to serve many purposes rather than being a plain sword.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Yoddha's father is a god called Dev Shiromani and his mother is a demon.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: is Louhaangi a villain or a heartbroken ally turned the wrong way?",
+      "spice": 3
+    },
+    {
+      "type": "gossip",
+      "text": "What-if: how would Yoddha handle a modern city without his ancient code of honour?",
+      "spice": 2
+    },
+    {
+      "type": "myth",
+      "text": "Yoddha is a purely divine hero.",
+      "spice": 2,
+      "truth": "The data gives him a demon mother, so his heritage is split between god and demon."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who is Yoddha's divine parent?",
+      "options": [
+        "Dev Shiromani",
+        "Shiva",
+        "Indra",
+        "Brahma"
+      ],
+      "answer": 0,
+      "why": "Yoddha is the child of a god named Dev Shiromani and a demon mother."
+    },
+    {
+      "q": "Which of these is his multipurpose weapon?",
+      "options": [
+        "Dhakmaanghan",
+        "Shikangi",
+        "Trishul",
+        "Gada"
+      ],
+      "answer": 0,
+      "why": "He wields the weapon called Dhakmaanghan."
+    },
+    {
+      "q": "Who is the former devotee who became his fiercest rival?",
+      "options": [
+        "Louhaangi",
+        "Chandika",
+        "Richa",
+        "Nagina"
+      ],
+      "answer": 0,
+      "why": "Louhaangi was once devoted to him and turned into his main enemy."
+    },
+    {
+      "q": "In which year did Yoddha debut?",
+      "options": [
+        "1987",
+        "1993",
+        "2002",
+        "1989"
+      ],
+      "answer": 1,
+      "why": "He first appeared in 1993 in GENL #472."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "nagraj",
+    "super-commando-dhruva"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#B3262E",
+      "c2": "#2B2B33",
+      "c3": "#C9A24B"
+    },
+    "motif": "shadow",
+    "mood": "dark",
+    "tagline": "Two bloodlines, one weapon, no way home."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Raj_Comics",
+    "indianetzone": "https://www.indianetzone.com/57/yoddha.htm",
+    "sanjayGupta": "https://en.wikipedia.org/wiki/Sanjay_Gupta_(comics)"
+  },
+  "heat": 28
+}

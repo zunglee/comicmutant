@@ -1,0 +1,130 @@
+{
+  "slug": "adrishya-hatyara",
+  "name": "Adrishya Hatyara",
+  "realName": "Professor Srikant",
+  "universe": "indian",
+  "kind": "antihero",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "An invisible killer whose side depends on the story. He shows up in Nagraj tales as both foe and ally, and later on the World Allied Rescuers list.",
+  "origin": "The 1994 Nagraj special named after him introduced the invisible-assassin identity. His real name is given as Professor Srikant. His personality shifts to suit each story, so readers can meet him on either side of a fight.",
+  "creators": [
+    "Raj Comics team (individual credit not documented in the sources read)"
+  ],
+  "firstAppearance": {
+    "title": "Adrishya Hatyara (SPCL #31)",
+    "year": 1994
+  },
+  "powers": [
+    "Invisibility",
+    "Stealth",
+    "Ambush tactics",
+    "Situation-driven personality"
+  ],
+  "affiliations": [
+    "World Allied Rescuers"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1994",
+      "title": "Adrishya Hatyara",
+      "beat": "A Nagraj special introduces the invisible assassin that the title promises."
+    },
+    {
+      "era": "Shifting sides",
+      "years": "1990s onward",
+      "title": "Foe or friend",
+      "beat": "He crosses paths with Nagraj as an enemy in some tales and as an ally in others."
+    },
+    {
+      "era": "Rescuers list",
+      "years": "Later years",
+      "title": "World Allied Rescuers",
+      "beat": "He is later counted on the World Allied Rescuers list, which marks him as more than a plain villain."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "His debut was a Nagraj special, not a Dhruva one, so he belongs to the Nagraj corner of the universe.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: is an invisible killer scarier as an enemy or more useful as an ally?",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "What if his changeable loyalty is the point, a hero-for-hire with no flag? Fans can argue that either way.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "His real name is given as Professor Srikant, a scientist-style title rather than a killer's.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "How would you draw an invisible character so readers still feel their presence on the page?",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is Adrishya Hatyara's real name given as?",
+      "options": [
+        "Professor Srikant",
+        "Doctor Virus",
+        "Robert Sheen",
+        "Jalaj"
+      ],
+      "answer": 0,
+      "why": "The data gives his real name as Professor Srikant."
+    },
+    {
+      "q": "Which hero's stories feature him most?",
+      "options": [
+        "Dhruva",
+        "Nagraj",
+        "Yoddha",
+        "Bankelal"
+      ],
+      "answer": 1,
+      "why": "He appears in Nagraj stories as both foe and ally."
+    },
+    {
+      "q": "In which year did his debut special appear?",
+      "options": [
+        "1990",
+        "1992",
+        "1994",
+        "1996"
+      ],
+      "answer": 2,
+      "why": "His debut special is dated 1994."
+    }
+  ],
+  "rivals": [
+    "nagraj"
+  ],
+  "allies": [
+    "nagraj"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#3A3F47",
+      "c2": "#EFEFEF",
+      "c3": "#8EA6C0"
+    },
+    "motif": "shadow",
+    "mood": "dark",
+    "tagline": "You will not see him. That is the plan."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Nagraj",
+    "enemies": "https://en.wikipedia.org/wiki/List_of_Dhruva_enemies"
+  },
+  "heat": 22
+}

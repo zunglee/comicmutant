@@ -1,0 +1,144 @@
+{
+  "slug": "bankelal",
+  "name": "Bankelal",
+  "universe": "indian",
+  "kind": "antihero",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "A scheming courtier in a medieval kingdom who keeps trying to kill the king and take the throne. His plans always help his targets, which earned him the title king of comedy. Debuted in 1987.",
+  "origin": "Bankelal was born to a farmer, Nanku, and his wife Gulabati, who had no children until Shiva granted them a son. He later dropped a frog into milk offered to Shiva and Parvati, and the god cursed him so that his wicked acts end up helping others. He first appeared in a 1987 one-shot and grew into a long series under writers including Tarun Kumar Wahi.",
+  "creators": [
+    "Jitendra Bedi (credited creator and artist, per Wikipedia)",
+    "Papinder Juneja (credited writer of the first issue)",
+    "Manoj Gupta (credited with developing him into a recurring character)"
+  ],
+  "firstAppearance": {
+    "title": "Bankelal Ka Kamaal",
+    "year": 1987
+  },
+  "powers": [
+    "Silver tongue",
+    "Cunning schemer's mind",
+    "Never gives up",
+    "Divine curse that turns his plots into favours"
+  ],
+  "affiliations": [],
+  "storyline": [
+    {
+      "era": "Birth",
+      "years": "Before 1987",
+      "title": "A gift from Shiva",
+      "beat": "Nanku and Gulabati, who had no children, are granted a son by Shiva."
+    },
+    {
+      "era": "The curse",
+      "years": "Before 1987",
+      "title": "A frog in the milk",
+      "beat": "Bankelal drops a frog into milk meant for Shiva and Parvati, and the god curses his wicked deeds to benefit others."
+    },
+    {
+      "era": "Debut",
+      "years": "1987",
+      "title": "Bankelal Ka Kamaal",
+      "beat": "He first appears in a one-shot as a courtier plotting against the king."
+    },
+    {
+      "era": "Series",
+      "years": "1987 onward",
+      "title": "King of comedy",
+      "beat": "Raj Comics turns him into a recurring character, and he is often called the king of comedy."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "His curse means every evil plan he makes ends up helping someone.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "He first appeared in a one-shot in 1987 and later got a long-running series.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "Credits are split: Jitendra Bedi as creator and artist per Wikipedia, Papinder Juneja as writer of the first issue, and Manoj Gupta developing him.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: is Bankelal a villain, or the funniest antihero in Indian comics?",
+      "spice": 3
+    },
+    {
+      "type": "gossip",
+      "text": "What-if: the curse lifted for one day. Would his plot finally work?",
+      "spice": 3
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is Bankelal's goal?",
+      "options": [
+        "Take the throne",
+        "Find treasure",
+        "Become a sage",
+        "Save the king"
+      ],
+      "answer": 0,
+      "why": "He keeps trying to kill the king and seize the throne."
+    },
+    {
+      "q": "Who cursed him after the frog and milk?",
+      "options": [
+        "Shiva",
+        "Hanuman",
+        "Indra",
+        "Yama"
+      ],
+      "answer": 0,
+      "why": "Shiva cursed him so his wicked acts help others."
+    },
+    {
+      "q": "What is his title?",
+      "options": [
+        "King of comedy",
+        "King of snakes",
+        "Lord of storms",
+        "Prince of yetis"
+      ],
+      "answer": 0,
+      "why": "He is called the king of comedy."
+    },
+    {
+      "q": "In which year did he debut?",
+      "options": [
+        "1987",
+        "1993",
+        "1990",
+        "1991"
+      ],
+      "answer": 0,
+      "why": "He first appeared in 1987 in Bankelal Ka Kamaal."
+    }
+  ],
+  "rivals": [],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#E0A82E",
+      "c2": "#3A2A1E",
+      "c3": "#B3282D"
+    },
+    "motif": "chaos",
+    "mood": "light",
+    "tagline": "A schemer whose evil plans keep doing good."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Bankelal",
+    "bankelal": "https://en.wikipedia.org/wiki/Bankelal",
+    "manojGupta": "https://en.wikipedia.org/wiki/Manoj_Gupta",
+    "sanjayGupta": "https://en.wikipedia.org/wiki/Sanjay_Gupta_(comics)"
+  },
+  "heat": 35
+}

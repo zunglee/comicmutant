@@ -24,7 +24,7 @@ type Props = {
 /** An AI illustration with its label, or nothing when the image isn't made yet. */
 export function AiArt({ kind, slug, alt, sizes, className = '', priority, badge = true }: Props) {
   if (!hasAiArt(kind, slug)) return null;
-  const portrait = kind === 'fighters';
+  const portrait = kind !== 'themes';
   return (
     <div className="relative">
       <img

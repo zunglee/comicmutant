@@ -1,0 +1,125 @@
+{
+  "slug": "chandkaal",
+  "name": "Chandkaal",
+  "universe": "indian",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "A demon who is the last of his kind on Earth. He wants to bring back his race, which sets him against Dhruva.",
+  "origin": "Chandkaal debuted in Dhruva's 1992 special Kirigi Ka Kahar, which fans remember as a record seller and which got a TV advert. The story presents him as a surviving rakshas. His goal is to restore the demon race.",
+  "creators": [
+    "Anupam Sinha (writer and artist of debut issue)"
+  ],
+  "firstAppearance": {
+    "title": "Kirigi Ka Kahar (SPCL #10)",
+    "year": 1992
+  },
+  "powers": [
+    "Demonic strength",
+    "Magic",
+    "Longevity",
+    "Fearsome presence"
+  ],
+  "affiliations": [],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1992",
+      "title": "Kirigi Ka Kahar",
+      "beat": "A special introduces the last surviving rakshas, who is on Earth to rebuild his kind."
+    },
+    {
+      "era": "Goal",
+      "years": "1992",
+      "title": "Reviving his race",
+      "beat": "His plan to bring back the demon race puts him directly against Dhruva."
+    },
+    {
+      "era": "Fan legacy",
+      "years": "1990s onward",
+      "title": "Record seller",
+      "beat": "Fans remember his debut as a big seller that earned a TV advert."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "His debut special is remembered by fans as a record seller and got a TV advert.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: is the last of a species more tragic or more menacing? Does Chandkaal deserve any sympathy?",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "What if Dhruva, who has no powers, had to face a demon with magic? Who has the edge?",
+      "spice": 3
+    },
+    {
+      "type": "fact",
+      "text": "Chandkaal is called a rakshas, a demon figure from Indian tradition.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Which Raj Comics special would you rank above Kirigi Ka Kahar and why?",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is Chandkaal's goal?",
+      "options": [
+        "Rule Rajnagar",
+        "Restore the demon race",
+        "Rob a bank",
+        "Destroy sound"
+      ],
+      "answer": 1,
+      "why": "He wants to bring back his race."
+    },
+    {
+      "q": "In which year did he debut?",
+      "options": [
+        "1991",
+        "1992",
+        "1994",
+        "1996"
+      ],
+      "answer": 1,
+      "why": "Kirigi Ka Kahar is dated 1992."
+    },
+    {
+      "q": "Which hero does he oppose?",
+      "options": [
+        "Dhruva",
+        "Nagraj",
+        "Doga",
+        "Tiranga"
+      ],
+      "answer": 0,
+      "why": "He is one of Dhruva's villains."
+    }
+  ],
+  "rivals": [
+    "super-commando-dhruva"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#A81E1E",
+      "c2": "#1B1B1F",
+      "c3": "#E8B52C"
+    },
+    "motif": "flame",
+    "mood": "dark",
+    "tagline": "The last demon is not done yet."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/List_of_Dhruva_enemies",
+    "comics": "https://en.wikipedia.org/wiki/List_of_Dhruva_comics"
+  },
+  "heat": 28
+}

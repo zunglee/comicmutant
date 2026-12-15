@@ -1,0 +1,147 @@
+{
+  "slug": "fighter-toads",
+  "name": "Fighter Toads",
+  "universe": "indian",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "Four mutant toads, Masterr, Computerr, Cutterr and Shooterr, make up one of Raj Comics' comedy-action groups. They debuted in 1993 in a giant issue named after them.",
+  "origin": "The four toads are Masterr, Computerr, Cutterr and Shooterr, and they first appeared in the 1993 giant issue named after them. They are classed among Raj Comics' comedy characters. In a later 2002 story they argue over which hero is the scariest and imitate Nagraj, Dhruva and Doga.",
+  "creators": [
+    "Anupam Sinha (credited as artist and co-writer of the debut issue)",
+    "Tarun Kumar Wahi (credited as co-writer of the debut issue)"
+  ],
+  "firstAppearance": {
+    "title": "Fighter Toads",
+    "year": 1993,
+    "issue": "Super SPCL #1"
+  },
+  "powers": [
+    "Mutant toad agility",
+    "Computer skills (Computerr)",
+    "Cutting weapons (Cutterr)",
+    "Marksmanship (Shooterr)",
+    "Leadership (Masterr)"
+  ],
+  "affiliations": [],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1993",
+      "title": "A giant multistarrer",
+      "beat": "The four toads first appear in the giant issue named after them, alongside Dhruva and Nagraj."
+    },
+    {
+      "era": "The team",
+      "years": "1990s",
+      "title": "Four names, four jobs",
+      "beat": "Masterr leads, Computerr handles technology, Cutterr uses blades and Shooterr is the marksman."
+    },
+    {
+      "era": "Comedy",
+      "years": "1990s onward",
+      "title": "Raj Comics' funny team",
+      "beat": "They are classed among the publisher's comedy characters rather than grim heroes."
+    },
+    {
+      "era": "Imitation",
+      "years": "2002",
+      "title": "Who is scariest?",
+      "beat": "In a later story they argue over the scariest hero and imitate Nagraj, Dhruva and Doga."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "The four names are Masterr, Computerr, Cutterr and Shooterr, each hinting at a skill.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "They debuted in a giant issue that also featured Dhruva and Nagraj.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "In a 2002 story they imitate Nagraj, Dhruva and Doga.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: which toad would you want on your team, the hacker or the marksman?",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "What-if: the toads did a parody of the whole Raj Comics universe in one issue.",
+      "spice": 3
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How many Fighter Toads are there?",
+      "options": [
+        "Three",
+        "Four",
+        "Five",
+        "Six"
+      ],
+      "answer": 1,
+      "why": "The team has four toads."
+    },
+    {
+      "q": "Which toad has computer skills?",
+      "options": [
+        "Computerr",
+        "Cutterr",
+        "Shooterr",
+        "Masterr"
+      ],
+      "answer": 0,
+      "why": "Computerr is the computer expert."
+    },
+    {
+      "q": "In which year did they debut?",
+      "options": [
+        "1993",
+        "1987",
+        "2002",
+        "1989"
+      ],
+      "answer": 0,
+      "why": "They debuted in 1993 in Super SPCL #1."
+    },
+    {
+      "q": "Which kind of Raj Comics group are they?",
+      "options": [
+        "Comedy characters",
+        "Horror",
+        "Mythology",
+        "Spies"
+      ],
+      "answer": 0,
+      "why": "They are classed among Raj Comics' comedy characters."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "super-commando-dhruva",
+    "nagraj",
+    "doga"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#6FA83C",
+      "c2": "#26323A",
+      "c3": "#E6B422"
+    },
+    "motif": "chaos",
+    "mood": "dark",
+    "tagline": "Four green fools with real firepower."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Raj_Comics",
+    "dhruvaComics": "https://en.wikipedia.org/wiki/List_of_Dhruva_comics"
+  },
+  "heat": 25
+}

@@ -342,7 +342,16 @@ function Splash({ d, params }: { d: D; params: Params }) {
         className="relative mx-auto w-full max-w-md"
       >
         <div className="panel overflow-hidden p-0 shadow-ink-lg">
-          {c.photo ? (
+          {hasAiArt('heroes', c.slug) ? (
+            <AiArt
+              kind="heroes"
+              slug={c.slug}
+              alt={`${c.name}, an original AI illustration of the character`}
+              sizes="(min-width: 1024px) 28rem, 90vw"
+              priority
+              className="object-top"
+            />
+          ) : c.photo ? (
             <img
               src={photoSrc(c.photo.file)}
               srcSet={photoSrcSet(c.photo.file)}

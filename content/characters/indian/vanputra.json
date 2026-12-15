@@ -1,0 +1,145 @@
+{
+  "slug": "vanputra",
+  "name": "Vanputra",
+  "universe": "indian",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "A tribal forest dweller who talks to plants and makes them grow, move and strike on his command. He guards the National Forest outside Rajnagar. Debuted in 1991.",
+  "origin": "Vanputra lives in the National Forest on the edge of Rajnagar and first appeared in the 1991 Dhruva story Vinaash Ke Vriksha, in which trees became weapons. His bond with plants lets him wake them at will. Later team lists place him among the World Allied Rescuers.",
+  "creators": [
+    "Anupam Sinha (credited as writer and artist of the debut issue)"
+  ],
+  "firstAppearance": {
+    "title": "Vinaash Ke Vriksha",
+    "year": 1991,
+    "issue": "GENL #255"
+  },
+  "powers": [
+    "Communicates with plants",
+    "Makes plants grow in seconds",
+    "Commands plants to move and attack",
+    "Forest survival skill"
+  ],
+  "affiliations": [
+    "World Allied Rescuers (W.A.R)"
+  ],
+  "storyline": [
+    {
+      "era": "Home",
+      "years": "Before 1991",
+      "title": "National Forest",
+      "beat": "Vanputra lives in the forest on the edge of Rajnagar, watching over it."
+    },
+    {
+      "era": "Debut",
+      "years": "1991",
+      "title": "Vinaash Ke Vriksha",
+      "beat": "He appears in a Dhruva story in which trees become weapons."
+    },
+    {
+      "era": "Powers",
+      "years": "1990s",
+      "title": "Commanding the green",
+      "beat": "His bond with plants lets him make them grow and strike on his command."
+    },
+    {
+      "era": "Team lists",
+      "years": "Later years",
+      "title": "World Allied Rescuers",
+      "beat": "Later team lists place him in the W.A.R rescue team."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Vanputra's name means roughly son of the forest.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He guards the National Forest outside Rajnagar.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He debuted in a story called Vinaash Ke Vriksha, where trees turned into weapons.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: would a plant commander beat a city hero on his own turf?",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "What-if: a concrete city with no trees. How useful is Vanputra then?",
+      "spice": 2
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which forest does Vanputra guard?",
+      "options": [
+        "National Forest",
+        "Sundarbans",
+        "Gir",
+        "Amazon"
+      ],
+      "answer": 0,
+      "why": "He guards the National Forest outside Rajnagar."
+    },
+    {
+      "q": "What can he do with plants?",
+      "options": [
+        "Eat them",
+        "Command them",
+        "Burn them",
+        "Sell them"
+      ],
+      "answer": 1,
+      "why": "He makes them grow, move and attack."
+    },
+    {
+      "q": "In which year did he debut?",
+      "options": [
+        "1991",
+        "1986",
+        "1993",
+        "2002"
+      ],
+      "answer": 0,
+      "why": "He debuted in 1991 in Vinaash Ke Vriksha."
+    },
+    {
+      "q": "Which rescue team lists him?",
+      "options": [
+        "W.A.R",
+        "Avengers",
+        "Justice League",
+        "Brahmand Rakshak"
+      ],
+      "answer": 0,
+      "why": "Later team lists place him among the World Allied Rescuers."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "super-commando-dhruva"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#2E7D3A",
+      "c2": "#2B1D14",
+      "c3": "#C99B52"
+    },
+    "motif": "nature",
+    "mood": "dark",
+    "tagline": "When the forest answers, so do the roots."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Raj_Comics",
+    "dhruvaSupporting": "https://en.wikipedia.org/wiki/List_of_Dhruva_supporting_characters"
+  },
+  "heat": 22
+}

@@ -1,0 +1,145 @@
+{
+  "slug": "jubisko",
+  "name": "Jubisko",
+  "universe": "indian",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "A circus strongman who killed Dhruva's father, the act that set the hero's whole story in motion. He is an ordinary, if very strong, human criminal.",
+  "origin": "Jubisko worked for the rival Globe Circus, run by a man known as Boss. In Dhruva's 1987 debut story he killed Shyam, a trapeze artist at Jupiter Circus, and Shyam's wife Radha died the same day. That left their young son an orphan. Jubisko also trained a lion, a tiger and a gorilla to hunt the boy down.",
+  "creators": [
+    "Anupam Sinha (writer and artist of debut issue)"
+  ],
+  "firstAppearance": {
+    "title": "Pratishodh Ki Jwala",
+    "issue": "GENL #74",
+    "year": 1987
+  },
+  "powers": [
+    "Great physical strength",
+    "Animal training",
+    "Brawling",
+    "Intimidation"
+  ],
+  "affiliations": [
+    "Globe Circus"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1987",
+      "title": "Pratishodh Ki Jwala",
+      "beat": "Jubisko, a strongman from Globe Circus, kills Jupiter Circus trapeze artist Shyam. Shyam's wife dies the same day, and their son is left alone."
+    },
+    {
+      "era": "Hunter",
+      "years": "1987",
+      "title": "Trained beasts",
+      "beat": "He trains a lion, a tiger and a gorilla to go after the orphaned boy who will grow into Dhruva."
+    },
+    {
+      "era": "Foundation",
+      "years": "1987",
+      "title": "An origin begins",
+      "beat": "His crime becomes the starting point of Dhruva's story, so he matters far more than his plain human abilities suggest."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Jubisko has no powers at all. He is a very strong circus man, which makes him unusual among Dhruva's foes.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His debut came in GENL #74 in 1987, the same story that begins Dhruva's origin.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: is a villain with no powers scarier than a mutant or a mad scientist? Jubisko's case is that his crime was personal.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "What-if: had Jubisko picked a different target, would Dhruva ever have become a hero? Fans love arguing it.",
+      "spice": 2
+    },
+    {
+      "type": "myth",
+      "text": "Jubisko is a superhuman with a secret power source.",
+      "truth": "The data lists him as an ordinary human criminal with great strength and animal training.",
+      "spice": 3
+    },
+    {
+      "type": "gossip",
+      "text": "Opinion prompt: the lion, tiger and gorilla make him a circus nightmare. Which animal is the scariest hunter?",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which circus did Jubisko work for?",
+      "options": [
+        "Jupiter Circus",
+        "Globe Circus",
+        "Rajnagar Circus",
+        "Moon Circus"
+      ],
+      "answer": 1,
+      "why": "He worked for the rival Globe Circus, run by Boss."
+    },
+    {
+      "q": "Whom did Jubisko kill in his debut story?",
+      "options": [
+        "Shyam, Dhruva's father",
+        "Boss",
+        "Peter",
+        "Sherkhan"
+      ],
+      "answer": 0,
+      "why": "Shyam was the Jupiter Circus trapeze artist who was Dhruva's father."
+    },
+    {
+      "q": "Which animals did he train to kill Dhruva?",
+      "options": [
+        "Lion, tiger and gorilla",
+        "Snake, eagle and wolf",
+        "Elephant and bear",
+        "Three cheetahs"
+      ],
+      "answer": 0,
+      "why": "He trained a lion, a tiger and a gorilla."
+    },
+    {
+      "q": "In which year did Jubisko debut?",
+      "options": [
+        "1986",
+        "1987",
+        "1991",
+        "1998"
+      ],
+      "answer": 1,
+      "why": "Pratishodh Ki Jwala (GENL #74) is from 1987."
+    }
+  ],
+  "rivals": [
+    "super-commando-dhruva"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#C58A2B",
+      "c2": "#1F1B18",
+      "c3": "#B03030"
+    },
+    "motif": "strength",
+    "mood": "dark",
+    "tagline": "The ringmaster of one very bad day."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/List_of_Dhruva_enemies",
+    "comics": "https://en.wikipedia.org/wiki/List_of_Dhruva_comics"
+  },
+  "heat": 22
+}

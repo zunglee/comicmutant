@@ -1,0 +1,122 @@
+{
+  "slug": "dhwaniraj",
+  "name": "Dhwaniraj",
+  "universe": "indian",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "A scientist who turns sound waves into weapons. He is one of Dhruva's recurring mad-scientist enemies.",
+  "origin": "Dhwaniraj debuted in the 1991 special Aawaj Ki Tabaahi, whose title means destruction by voice. A scientist by trade, he builds machines that use sound as a weapon. He reappears in the 2002 Parmanu story Dead Force, alongside Chandika.",
+  "creators": [
+    "Anupam Sinha (writer and artist of debut issue)"
+  ],
+  "firstAppearance": {
+    "title": "Aawaj Ki Tabaahi (SPCL #6)",
+    "year": 1991
+  },
+  "powers": [
+    "Sound-wave weapons",
+    "Sonic devices",
+    "Scientific genius",
+    "Ambitious planning"
+  ],
+  "affiliations": [],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1991",
+      "title": "Aawaj Ki Tabaahi",
+      "beat": "A special introduces a scientist who weaponises sound."
+    },
+    {
+      "era": "Return",
+      "years": "2002",
+      "title": "Dead Force",
+      "beat": "He appears again in a Parmanu story, this time beside Chandika."
+    },
+    {
+      "era": "Legacy",
+      "years": "Later years",
+      "title": "Recurring scientist",
+      "beat": "His sonic gadgets keep him in the pool of recurring mad-scientist enemies for later stories."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "His debut title Aawaj Ki Tabaahi translates roughly as destruction by voice.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He shows up in a Parmanu story in 2002, so he is not limited to Dhruva's world.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: sound is invisible, so how should a comic show a sonic attack? Does it work on the page?",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "What if Dhwaniraj faced Chumba? Sound versus magnetism, which weapon wins?",
+      "spice": 3
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What does Dhwaniraj weaponise?",
+      "options": [
+        "Sound",
+        "Heat",
+        "Toys",
+        "Plants"
+      ],
+      "answer": 0,
+      "why": "He builds machines that use sound as a weapon."
+    },
+    {
+      "q": "Which 2002 story brings him back?",
+      "options": [
+        "Dead Force",
+        "Khooni Khilone",
+        "Kirigi Ka Kahar",
+        "Mahamanav"
+      ],
+      "answer": 0,
+      "why": "He reappears in the Parmanu story Dead Force."
+    },
+    {
+      "q": "Which character appears beside him in that story?",
+      "options": [
+        "Chandika",
+        "Natasha",
+        "Chumba",
+        "Robo"
+      ],
+      "answer": 0,
+      "why": "He appears beside Chandika."
+    }
+  ],
+  "rivals": [
+    "super-commando-dhruva"
+  ],
+  "allies": [
+    "chandika"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#6B2F86",
+      "c2": "#1D1D22",
+      "c3": "#C7CDD4"
+    },
+    "motif": "bolt",
+    "mood": "dark",
+    "tagline": "Loud ideas, louder consequences."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/List_of_Dhruva_enemies",
+    "comics": "https://en.wikipedia.org/wiki/List_of_Dhruva_comics"
+  },
+  "heat": 20
+}

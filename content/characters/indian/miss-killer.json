@@ -1,0 +1,142 @@
+{
+  "slug": "miss-killer",
+  "name": "Miss Killer",
+  "universe": "indian",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "A young, evil scientist from Japan who works against Nagraj. She is one of the major living enemies in his rogues list.",
+  "origin": "Wikipedia describes her as a young, evil Japanese scientist and records her debut in the same GENL #240 as Thodanga. The 1991 year is inferred from neighbouring issue dates. A later solo issue is simply titled Miss Killer.",
+  "creators": [
+    "Raj Comics team (individual credit not documented in the sources read)"
+  ],
+  "firstAppearance": {
+    "title": "Miss Killer",
+    "issue": "GENL #240",
+    "year": 1991
+  },
+  "powers": [
+    "Scientific genius",
+    "Inventing deadly devices",
+    "Cunning",
+    "Combat skill"
+  ],
+  "affiliations": [],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1991 (inferred)",
+      "title": "Miss Killer",
+      "beat": "A young Japanese scientist arrives in GENL #240, the same issue that introduces Thodanga."
+    },
+    {
+      "era": "Rogue list",
+      "years": "1990s onward",
+      "title": "A major living enemy",
+      "beat": "She is counted among the major enemies of Nagraj who are still alive."
+    },
+    {
+      "era": "Solo issue",
+      "years": "Later issue",
+      "title": "Miss Killer",
+      "beat": "A later issue carries her name as its title."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Miss Killer and Thodanga both debut in Nagraj's GENL #240.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "Her 1991 debut year is inferred from neighbouring issues, not printed outright.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: a villain with a lab instead of powers. Does science make a better rival for a snake hero?",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "What-if: Miss Killer teams up with Professor Nagmani. Would two scientists be unstoppable or just argue about credit?",
+      "spice": 2
+    },
+    {
+      "type": "myth",
+      "text": "Miss Killer is dead and gone.",
+      "truth": "The data lists her among the major living enemies of Nagraj.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Opinion prompt: her solo issue is simply titled Miss Killer. Does a plain title suit her?",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is Miss Killer's profession?",
+      "options": [
+        "Scientist",
+        "Circus performer",
+        "Museum director",
+        "Lawyer"
+      ],
+      "answer": 0,
+      "why": "She is a young, evil scientist."
+    },
+    {
+      "q": "Where is Miss Killer from?",
+      "options": [
+        "Japan",
+        "Africa",
+        "Lakshadweep",
+        "Rome"
+      ],
+      "answer": 0,
+      "why": "She is described as a Japanese scientist."
+    },
+    {
+      "q": "Which other villain debuts in the same issue?",
+      "options": [
+        "Thodanga",
+        "Sapera",
+        "Nagina",
+        "Jubisko"
+      ],
+      "answer": 0,
+      "why": "Both debut in Nagraj's GENL #240."
+    },
+    {
+      "q": "What is the year of her debut, as inferred?",
+      "options": [
+        "1991",
+        "1986",
+        "1993",
+        "1998"
+      ],
+      "answer": 0,
+      "why": "The year 1991 is inferred from neighbouring issues."
+    }
+  ],
+  "rivals": [
+    "nagraj"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#E5E9EC",
+      "c2": "#14161A",
+      "c3": "#D6303B"
+    },
+    "motif": "tech",
+    "mood": "dark",
+    "tagline": "Genius with a cold smile and a full vial."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Nagraj"
+  },
+  "heat": 26
+}

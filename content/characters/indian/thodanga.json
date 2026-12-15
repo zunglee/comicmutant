@@ -1,0 +1,142 @@
+{
+  "slug": "thodanga",
+  "name": "Thodanga",
+  "universe": "indian",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "A strange African creature whose body blends human, turtle and rhinoceros traits. He is one of Nagraj's recurring enemies.",
+  "origin": "He is described as an odd creature with a combined body of human, turtle and rhinoceros parts. He was introduced in Nagraj's GENL #240, and the year 1991 is inferred from neighbouring issues. A later solo issue, Thodanga ki Maut, tells of his death.",
+  "creators": [
+    "Raj Comics team (individual credit not documented in the sources read)"
+  ],
+  "firstAppearance": {
+    "title": "Thodanga",
+    "issue": "GENL #240",
+    "year": 1991
+  },
+  "powers": [
+    "Rhino-like strength",
+    "Turtle-shell protection",
+    "Thick hide",
+    "Brute force"
+  ],
+  "affiliations": [],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1991 (inferred)",
+      "title": "Thodanga",
+      "beat": "Nagraj meets a hybrid creature in GENL #240, the same issue that introduces Miss Killer."
+    },
+    {
+      "era": "Recurring foe",
+      "years": "1990s",
+      "title": "A returning brute",
+      "beat": "He comes back as one of Nagraj's recurring enemies."
+    },
+    {
+      "era": "End",
+      "years": "Later issue",
+      "title": "Thodanga ki Maut",
+      "beat": "A solo issue named for his death tells how he meets his end."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Thodanga and Miss Killer both debut in Nagraj's GENL #240.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "The 1991 year for his debut is inferred from nearby issues, not stated outright.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: human, turtle and rhino in one body. Is shell or horn the better weapon?",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "What-if: Thodanga against Narsingha. Who wins, the shell or the claws?",
+      "spice": 2
+    },
+    {
+      "type": "myth",
+      "text": "Thodanga is a real animal from African wildlife.",
+      "truth": "He is a comic creation with human, turtle and rhinoceros traits.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Opinion prompt: a solo issue named for his death. Does a villain deserve a funeral issue?",
+      "spice": 2
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which three kinds of body parts does Thodanga combine?",
+      "options": [
+        "Human, turtle, rhinoceros",
+        "Lion, snake, eagle",
+        "Gorilla, tiger, bear",
+        "Human, bat, crocodile"
+      ],
+      "answer": 0,
+      "why": "He blends human, turtle and rhinoceros traits."
+    },
+    {
+      "q": "In which issue was Thodanga introduced?",
+      "options": [
+        "GENL #14",
+        "GENL #74",
+        "GENL #240",
+        "SPCL #120"
+      ],
+      "answer": 2,
+      "why": "He debuted in Nagraj's GENL #240."
+    },
+    {
+      "q": "What is the title of the issue about his death?",
+      "options": [
+        "Thodanga ki Maut",
+        "Swarg Ki Tabahi",
+        "Miss Killer",
+        "Sapera"
+      ],
+      "answer": 0,
+      "why": "Thodanga ki Maut tells of his death."
+    },
+    {
+      "q": "Which hero is Thodanga a recurring enemy of?",
+      "options": [
+        "Nagraj",
+        "Dhruva",
+        "Chandika",
+        "Shakti"
+      ],
+      "answer": 0,
+      "why": "He is one of Nagraj's recurring enemies."
+    }
+  ],
+  "rivals": [
+    "nagraj"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#6C8A5A",
+      "c2": "#35302B",
+      "c3": "#A9A9A9"
+    },
+    "motif": "strength",
+    "mood": "dark",
+    "tagline": "Shell on the back, horn in front."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Nagraj"
+  },
+  "heat": 16
+}

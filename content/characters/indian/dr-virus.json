@@ -1,0 +1,121 @@
+{
+  "slug": "dr-virus",
+  "name": "Dr. Virus",
+  "universe": "indian",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "A brilliant biologist turned mad-scientist enemy of Dhruva. He appears in the 1991 story where trees turn lethal.",
+  "origin": "Dr. Virus debuted in the 1991 issue Vinaash Ke Vriksha. His field is biology, and he sits among the scientist villains such as Dhwaniraj. The same issue introduces Vanputra, whose plant powers cross paths with his work.",
+  "creators": [
+    "Anupam Sinha (writer and artist of debut issue)"
+  ],
+  "firstAppearance": {
+    "title": "Vinaash Ke Vriksha (GENL #255)",
+    "year": 1991
+  },
+  "powers": [
+    "Genius in biology",
+    "Engineered organisms",
+    "Laboratory resources",
+    "Scheming intellect"
+  ],
+  "affiliations": [],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1991",
+      "title": "Vinaash Ke Vriksha",
+      "beat": "A story with deadly trees introduces the biologist and, in the same issue, Vanputra."
+    },
+    {
+      "era": "Scientist circle",
+      "years": "1990s onward",
+      "title": "Among the scientists",
+      "beat": "He is grouped with other scientist villains such as Dhwaniraj."
+    },
+    {
+      "era": "Plant clash",
+      "years": "1991",
+      "title": "Meeting Vanputra",
+      "beat": "His biology work collides with Vanputra's plant powers in the very issue that introduces both."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Dr. Virus and Vanputra both debut in the same issue, so their fates are tied from the start.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: is a biologist the most realistic villain of all, given how real the fear of engineered plagues is?",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "What if Dr. Virus and Vanputra had teamed up instead of clashing?",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "The title Vinaash Ke Vriksha translates roughly as trees of destruction.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is Dr. Virus's field?",
+      "options": [
+        "Physics",
+        "Biology",
+        "Sound",
+        "Magnetism"
+      ],
+      "answer": 1,
+      "why": "He is a biologist."
+    },
+    {
+      "q": "Which hero is introduced in his debut issue?",
+      "options": [
+        "Vanputra",
+        "Nagraj",
+        "Parmanu",
+        "Yoddha"
+      ],
+      "answer": 0,
+      "why": "Vanputra debuts in the same issue."
+    },
+    {
+      "q": "In which year did he debut?",
+      "options": [
+        "1990",
+        "1991",
+        "1993",
+        "1996"
+      ],
+      "answer": 1,
+      "why": "Vinaash Ke Vriksha is dated 1991."
+    }
+  ],
+  "rivals": [
+    "super-commando-dhruva",
+    "vanputra"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#4FA83D",
+      "c2": "#E8ECEF",
+      "c3": "#2A3A2A"
+    },
+    "motif": "nature",
+    "mood": "light",
+    "tagline": "Nature turns hostile in his lab."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/List_of_Dhruva_enemies",
+    "comics": "https://en.wikipedia.org/wiki/List_of_Dhruva_comics"
+  },
+  "heat": 22
+}

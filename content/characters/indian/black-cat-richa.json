@@ -1,0 +1,151 @@
+{
+  "slug": "black-cat-richa",
+  "name": "Black Cat",
+  "realName": "Richa",
+  "universe": "indian",
+  "kind": "antihero",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "A cat-themed masked heroine who leads trained cats and complicates Dhruva's love life. Black Cat's allegiance is ambiguous: sometimes friend, sometimes rival. Debuted in 1993.",
+  "origin": "Black Cat was introduced in 1993 in a self-titled two-part story as one more complication in Dhruva's romance. Her alter ego is Richa, and in the later Nagayana crossover she and Natasha compete over Dhruva. She is listed among the Extended Protectors and the W.A.R rescue team, and her son Rishi appears in Dhruva's lineage.",
+  "creators": [
+    "Anupam Sinha (credited as writer and artist of the debut issue)"
+  ],
+  "firstAppearance": {
+    "title": "Black Cat",
+    "year": 1993,
+    "issue": "GENL #450"
+  },
+  "powers": [
+    "Team of trained cats",
+    "Agility",
+    "Stealth",
+    "Hand-to-hand skill"
+  ],
+  "affiliations": [
+    "Extended Protectors",
+    "World Allied Rescuers (W.A.R)"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1993",
+      "title": "A two-part story",
+      "beat": "Black Cat arrives in a self-titled story as another complication in Dhruva's romantic life."
+    },
+    {
+      "era": "Rivalry",
+      "years": "Later years",
+      "title": "Nagayana crossover",
+      "beat": "In Nagayana she and Natasha compete for Dhruva's attention."
+    },
+    {
+      "era": "Teams",
+      "years": "Later years",
+      "title": "Protectors and W.A.R",
+      "beat": "She is listed among the Extended Protectors and the W.A.R rescue team."
+    },
+    {
+      "era": "Legacy",
+      "years": "Ongoing",
+      "title": "Rishi",
+      "beat": "Her son Rishi appears in Dhruva's lineage."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Her alter ego is Richa.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "She leads a squad of trained cats rather than using superpowers.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Her allegiance is ambiguous, sometimes friend and sometimes rival of Dhruva.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: Natasha or Black Cat, who is the better match for Dhruva?",
+      "spice": 3
+    },
+    {
+      "type": "gossip",
+      "text": "What-if: Black Cat and Chandika team up. Whose gadgets or cats win the night?",
+      "spice": 2
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is Black Cat's alter ego?",
+      "options": [
+        "Richa",
+        "Shweta",
+        "Natasha",
+        "Rajni"
+      ],
+      "answer": 0,
+      "why": "Her alter ego is Richa."
+    },
+    {
+      "q": "What does she command?",
+      "options": [
+        "Trained cats",
+        "Snakes",
+        "Plants",
+        "Yetis"
+      ],
+      "answer": 0,
+      "why": "She leads a squad of trained cats."
+    },
+    {
+      "q": "Who competes with her over Dhruva in Nagayana?",
+      "options": [
+        "Natasha",
+        "Chandika",
+        "Doga",
+        "Jingaloo"
+      ],
+      "answer": 0,
+      "why": "She and Natasha compete over Dhruva."
+    },
+    {
+      "q": "In which year did she debut?",
+      "options": [
+        "1993",
+        "1986",
+        "1989",
+        "2002"
+      ],
+      "answer": 0,
+      "why": "She debuted in 1993 in Black Cat (GENL #450)."
+    }
+  ],
+  "rivals": [
+    "natasha-commander"
+  ],
+  "allies": [
+    "super-commando-dhruva"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#17171C",
+      "c2": "#BFC3C9",
+      "c3": "#3FA66B"
+    },
+    "motif": "claw",
+    "mood": "dark",
+    "tagline": "Nine lives, one grey area."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Raj_Comics",
+    "dhruvaSupporting": "https://en.wikipedia.org/wiki/List_of_Dhruva_supporting_characters",
+    "dhruvaComics": "https://en.wikipedia.org/wiki/List_of_Dhruva_comics",
+    "nagayana": "https://www.indianetzone.com/57/nagayana.htm"
+  },
+  "heat": 32
+}

@@ -1,0 +1,144 @@
+{
+  "slug": "roman-assassin",
+  "name": "Roman Assassin",
+  "realName": "Mr. Disouza",
+  "universe": "indian",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "A museum official who takes a Roman helmet and gains great strength. His story is Dhruva's only solo issue without the hero on the cover.",
+  "origin": "He is Mr. Disouza, a deputy director at Kundanpur Museum, who took a Roman helmet and gained great strength from it. He debuted in 1988 in the issue Roman Hatyara, which also introduced Commando Force members Peter, Renu and Karim. The cover is famous for showing him fighting an elephant.",
+  "creators": [
+    "Anupam Sinha (writer and artist of debut issue)"
+  ],
+  "firstAppearance": {
+    "title": "Roman Hatyara",
+    "issue": "GENL #79",
+    "year": 1988
+  },
+  "powers": [
+    "Superhuman strength from the helmet",
+    "Armed combat",
+    "Cunning of a museum insider",
+    "Durability"
+  ],
+  "affiliations": [],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1988",
+      "title": "Roman Hatyara",
+      "beat": "Museum deputy director Disouza takes a Roman helmet from his own museum and gains great strength from it."
+    },
+    {
+      "era": "New faces",
+      "years": "1988",
+      "title": "Commando Force arrives",
+      "beat": "The same issue introduces Commando Force members Peter, Renu and Karim."
+    },
+    {
+      "era": "Cover legend",
+      "years": "1988",
+      "title": "The elephant cover",
+      "beat": "The issue is remembered for its cover, which shows the Assassin facing an elephant, and for leaving Dhruva off it."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Roman Hatyara is Dhruva's only solo issue where the hero is missing from the cover.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "The same issue introduced Commando Force members Peter, Renu and Karim.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: the elephant cover is famous. Would you buy a hero's comic that puts the villain front and centre?",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "What-if: the strength comes from the helmet, not the man. Who would you least want to find it next?",
+      "spice": 2
+    },
+    {
+      "type": "myth",
+      "text": "The Roman Assassin is an ancient soldier brought back to life.",
+      "truth": "He is Mr. Disouza, a museum deputy director who took a Roman helmet and gained strength from it.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Opinion prompt: a museum insider has the cunning to plan a heist. Is that scarier than raw strength?",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is the Roman Assassin's real name?",
+      "options": [
+        "Mr. Disouza",
+        "Peter",
+        "Karim",
+        "Shyam"
+      ],
+      "answer": 0,
+      "why": "He is Mr. Disouza, deputy director at Kundanpur Museum."
+    },
+    {
+      "q": "What gives him superhuman strength?",
+      "options": [
+        "A Roman helmet",
+        "A potion",
+        "A wristband",
+        "A snake bite"
+      ],
+      "answer": 0,
+      "why": "He gained great strength from a Roman helmet."
+    },
+    {
+      "q": "What is unusual about the cover of Roman Hatyara?",
+      "options": [
+        "It is all black",
+        "Dhruva is not on it",
+        "It shows no villain",
+        "It has no title"
+      ],
+      "answer": 1,
+      "why": "It is Dhruva's only solo issue without the hero on the cover."
+    },
+    {
+      "q": "Which animal does the famous cover show him fighting?",
+      "options": [
+        "An elephant",
+        "A lion",
+        "A gorilla",
+        "A tiger"
+      ],
+      "answer": 0,
+      "why": "The cover famously shows him fighting an elephant."
+    }
+  ],
+  "rivals": [
+    "super-commando-dhruva"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#B7791F",
+      "c2": "#27221C",
+      "c3": "#9E2A2B"
+    },
+    "motif": "strength",
+    "mood": "dark",
+    "tagline": "One cursed helmet, one very large elephant."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/List_of_Dhruva_enemies",
+    "comics": "https://en.wikipedia.org/wiki/List_of_Dhruva_comics"
+  },
+  "heat": 20
+}

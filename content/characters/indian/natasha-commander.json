@@ -1,0 +1,157 @@
+{
+  "slug": "natasha-commander",
+  "name": "Commander Natasha",
+  "universe": "indian",
+  "kind": "antihero",
+  "medium": "comics",
+  "publisher": "Raj Comics",
+  "summary": "Dhruva's main love interest and the daughter of his greatest enemy, Grand Master Robo. She moves between her father's criminal world and Dhruva's lawful one.",
+  "origin": "Natasha debuted in the 1991 special built around her father, then got her own solo issue, Commander Natasha, in 1996. In the alternate-universe Nagayana series she ends up as Dhruva's wife. At one point she borrowed the Chandika identity to protect Shweta, and a son named Jalaj shows up in later stories.",
+  "creators": [
+    "Anupam Sinha (writer and artist of debut issue)"
+  ],
+  "firstAppearance": {
+    "title": "Grand Master Robo (SPCL #2)",
+    "year": 1991
+  },
+  "powers": [
+    "Command skill",
+    "Combat training",
+    "Strategic thinking",
+    "Divided loyalties"
+  ],
+  "affiliations": [
+    "Robo Army"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1991",
+      "title": "Grand Master Robo",
+      "beat": "Natasha first appears in the special named for her father and is revealed as his daughter, which ties the hero's romance to his worst enemy."
+    },
+    {
+      "era": "Solo issue",
+      "years": "1996",
+      "title": "Commander Natasha",
+      "beat": "She gets a solo issue of her own, in which she drifts away from Dhruva and back toward her father's organisation."
+    },
+    {
+      "era": "Alternate world",
+      "years": "Nagayana series",
+      "title": "Dhruva's wife",
+      "beat": "In the Nagayana alternate-universe series Natasha is Dhruva's wife, a very different ending from the main line."
+    },
+    {
+      "era": "Borrowed identity",
+      "years": "Later stories",
+      "title": "The Chandika cover",
+      "beat": "She once takes on the Chandika identity as a way to shield Shweta from danger."
+    },
+    {
+      "era": "Next generation",
+      "years": "Later stories",
+      "title": "Jalaj",
+      "beat": "A son called Jalaj appears in later storylines, extending her family line beyond Robo."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Natasha was introduced in the same 1991 special that gave her father his big solo story.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Fan debate: is Natasha a villain who loves a hero, or a hero trapped in a villain's family? Which side does she really belong on?",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "What if she had never left Dhruva in 1996? Would Dhruva and Robo's feud have cooled, or got worse?",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "In the Nagayana series she is Dhruva's wife, so the daughter of his arch-enemy sits at his table.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Is Natasha better written as an antihero or a full hero? Fans can argue both from her solo issue.",
+      "spice": 1
+    },
+    {
+      "type": "myth",
+      "text": "Natasha is purely a villain's henchwoman.",
+      "truth": "The data lists her as an antihero who moves between her father's world and Dhruva's lawful one.",
+      "spice": 2
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who is Natasha's father?",
+      "options": [
+        "Chandkaal",
+        "Grand Master Robo",
+        "Mahamanav",
+        "Dr. Virus"
+      ],
+      "answer": 1,
+      "why": "She is the daughter of Dhruva's greatest enemy, Grand Master Robo."
+    },
+    {
+      "q": "Which series makes Natasha Dhruva's wife?",
+      "options": [
+        "Nagayana",
+        "Yoddha",
+        "Dead Force",
+        "Kirigi"
+      ],
+      "answer": 0,
+      "why": "In the Nagayana alternate-universe series she becomes Dhruva's wife."
+    },
+    {
+      "q": "In which year did her solo issue Commander Natasha come out?",
+      "options": [
+        "1989",
+        "1991",
+        "1996",
+        "2002"
+      ],
+      "answer": 2,
+      "why": "The origin notes her solo issue arrived in 1996."
+    },
+    {
+      "q": "Whose safety did she guard by taking the Chandika identity?",
+      "options": [
+        "Jalaj",
+        "Shweta",
+        "Dhruva",
+        "Robo"
+      ],
+      "answer": 1,
+      "why": "She used the Chandika identity to shield Shweta."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "super-commando-dhruva"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#2F5D3E",
+      "c2": "#1B1D22",
+      "c3": "#C0C5CC"
+    },
+    "motif": "tech",
+    "mood": "dark",
+    "tagline": "Loyal to two sides, trusted by neither."
+  },
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/List_of_Dhruva_supporting_characters",
+    "comics": "https://en.wikipedia.org/wiki/List_of_Dhruva_comics",
+    "nagayana": "https://www.indianetzone.com/57/nagayana.htm"
+  },
+  "heat": 30
+}
