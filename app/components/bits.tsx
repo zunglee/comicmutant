@@ -163,7 +163,7 @@ export function CharacterCard({
                 decoding="async"
                 width={864}
                 height={1152}
-                className="h-full w-full object-cover object-top transition duration-300 group-hover:scale-105"
+                className="h-full w-full object-cover object-top transition duration-skin-base group-hover:scale-105"
               />
               <AiBadge />
             </>
