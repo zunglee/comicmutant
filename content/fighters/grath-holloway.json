@@ -8,9 +8,9 @@
   "catchphrase": "Everything comes down. I just pick when.",
   "rig": {
     "build": "heavy",
-    "head": "bare",
+    "head": "helmet",
     "cape": false,
-    "skin": "#8ccf3a",
+    "skin": "#9c968a",
     "suit": "#23272b",
     "trim": "#ffb703",
     "eye": "#ff2a2a",
@@ -29,7 +29,7 @@
   "rivals": ["orrin-halvane", "rook-anselm", "ilex-sunder"],
   "theme": {
     "palette": {
-      "c1": "#b4ff3b",
+      "c1": "#ff7a1a",
       "c2": "#07090d",
       "c3": "#ffb703"
     },

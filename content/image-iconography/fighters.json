@@ -114,17 +114,16 @@
  },
  {
   "slug": "grath-holloway",
-  "subject": "Colossal bright-green demolition giant dropping his weight to shake the ground",
-  "look": "A gigantic, barrel-chested bald man towering over the buildings behind him, with thick bright lime-green skin, a heavy brow, a blunt square jaw, and glowing red eyes. He wears a charcoal-grey sleeveless work vest and heavy utility trousers with amber-yellow hazard trim and steel-toed boots, wrist bands of scuffed yellow, and no headgear. A sharp white fang emblem sits on the vest. No cape. He leaps and crashes down on both fists, cracking the paving in a ring of rubble and dust. Expression grimly bored and unstoppable.",
+  "subject": "Colossal concrete-grey demolition giant in a hard hat dropping his weight to shake the ground",
+  "look": "A gigantic, barrel-chested demolition worker towering over the buildings behind him, with rough concrete-grey skin streaked with pale dust like weathered stone, a heavy brow, a blunt square jaw, and glowing red eyes under a scuffed amber-yellow construction hard hat. He wears a charcoal-grey sleeveless work vest and heavy utility trousers with amber-yellow hazard trim and steel-toed boots, wrist bands of scuffed yellow. A sharp white fang emblem sits on the vest. He leaps and crashes down on both fists, cracking the paving in a ring of rubble and dust. Expression grimly bored and unstoppable.",
   "must": [
    "colossal heavy build",
-   "lime-green skin",
-   "bald head",
+   "concrete-grey stone-like skin",
+   "amber-yellow construction hard hat",
    "glowing red eyes",
    "charcoal sleeveless vest with amber hazard trim",
    "fang emblem on vest",
-   "both fists slamming ground with cracked rubble",
-   "no cape"
+   "both fists slamming ground with cracked rubble"
   ],
   "avoid": [
    "a smiling friendly face",
