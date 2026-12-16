@@ -1,927 +1,927 @@
 [
- {
-  "slug": "ant-man",
-  "gender": "m",
-  "adult": true,
-  "subject": "Hank Pym as Ant-Man, a lean scientist-hero standing ready with one fist raised.",
-  "look": "Lean athletic man of average-tall height with short blond hair and blue eyes. A tight red bodysuit with black gloves, boots, belt and a broad black band across the chest and shoulders. A shiny silver-grey helmet covers the head, with two short antennae and a clear round visor opening for the face. The look is simple and clean, with no cape and no weapons.",
-  "must": [
-   "Silver helmet with two antennae",
-   "Red bodysuit with black chest and shoulder band",
-   "Black gloves and boots",
-   "Black belt",
-   "Lean, non-bulky build"
-  ],
-  "avoid": [
-   "Giant ant mandibles",
-   "Cape",
-   "Mask covering the whole face",
-   "Heavy armour plating"
-  ],
-  "pose": "Standing tall with one fist held up at shoulder height and the other hand open at his side.",
-  "setting": "A sunlit laboratory bench with tiny ants and glass jars.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Henry_Pym_(Earth-616)",
-   "https://en.wikipedia.org/wiki/Ant-Man"
-  ]
- },
- {
-  "slug": "black-panther",
-  "gender": "m",
-  "adult": true,
-  "subject": "T'Challa as Black Panther, a sleek king-warrior crouched like a big cat.",
-  "look": "Tall muscular athlete with a lean strong build and dark brown skin. A skin-tight matte black bodysuit covers him from head to toe, with a full cowl that has pointed cat ears and white angled eye slits. Silver claws extend from the gloves, and he wears a slim silver necklace of pointed fangs at the collar and a silver belt with a round buckle. The black suit shows subtle blue-silver highlights, and he wears black boots with no cape.",
-  "must": [
-   "Full black cowl with pointed ears",
-   "White narrow eye slits",
-   "Silver claws on the fingers",
-   "Silver pointed-tooth necklace",
-   "Silver belt",
-   "All-black bodysuit with blue sheen"
-  ],
-  "avoid": [
-   "Open-face mask",
-   "Red or gold suit",
-   "Cape",
-   "Tail",
-   "Fur texture"
-  ],
-  "pose": "Low crouch with one hand on the ground and claws splayed, head lifted forward.",
-  "setting": "A misty green jungle ridge with a bright sky behind.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/T'Challa_(Earth-616)",
-   "https://en.wikipedia.org/wiki/Black_Panther_(comics)"
-  ]
- },
- {
-  "slug": "black-widow",
-  "gender": "f",
-  "adult": true,
-  "subject": "Natasha Romanoff as Black Widow, a spy-assassin in a ready combat stance.",
-  "look": "Athletic, slim woman of medium-tall height with long wavy red-orange hair and green eyes. A skin-tight glossy black catsuit with a zipped front, black gloves and black boots. A belt of small gold or silver discs circles the waist. Wide silver bracelets on both wrists carry a small hidden stinger. Her face is uncovered.",
-  "must": [
-   "Long red hair",
-   "Glossy black catsuit",
-   "Belt made of round discs",
-   "Silver wrist bracelets",
-   "Black boots",
-   "Green eyes"
-  ],
-  "avoid": [
-   "Short blond hair",
-   "Face mask",
-   "Cape",
-   "Large rifle",
-   "Bright colour costume"
-  ],
-  "pose": "Crouching low on one knee with arms spread, wrists turned toward the viewer.",
-  "setting": "A rain-soaked city rooftop at night.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Natalia_Romanova_(Earth-616)",
-   "https://en.wikipedia.org/wiki/Black_Widow_(Natasha_Romanova)"
-  ]
- },
- {
-  "slug": "captain-america",
-  "gender": "m",
-  "adult": true,
-  "subject": "Steve Rogers as Captain America, a super-soldier holding his round shield forward.",
-  "look": "Tall broad-shouldered man with a V-shaped build, blond hair and blue eyes. A tight blue scale-textured suit has a white star on the chest, and the stomach shows red and white vertical stripes. A blue cowl covers the head and neck with a white letter A on the forehead and small white wings at the sides, leaving the face open. He wears red gauntlet gloves with a white band, a brown belt with pouches, and red boots. The round shield is red outside, then white, then red and a blue centre with a white star.",
-  "must": [
-   "Round shield with a star",
-   "Blue cowl with white A and small wings",
-   "White star on the chest",
-   "Red and white striped waist",
-   "Red gauntlet gloves and boots",
-   "Blond hair under the cowl"
-  ],
-  "avoid": [
-   "Triangular shield",
-   "Full face mask",
-   "Cape",
-   "Dark muted colours",
-   "Star on the forehead"
-  ],
-  "pose": "Standing in a wide stance with the shield thrust forward on the left arm and the right fist ready.",
-  "setting": "A flag-draped city street with a clear blue sky.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Steven_Rogers_(Earth-616)",
-   "https://en.wikipedia.org/wiki/Captain_America"
-  ]
- },
- {
-  "slug": "captain-marvel",
-  "gender": "f",
-  "adult": true,
-  "subject": "Carol Danvers as Captain Marvel, a flying hero in an air-force-style flight suit.",
-  "look": "Tall strong athletic woman with short-to-medium blond hair and blue eyes. A dark blue flight-suit style costume with red panels and a large gold eight-pointed star on the chest. A red sash is tied at the waist. Red gloves and tall red boots, with no cape and no mask.",
-  "must": [
-   "Gold star on the chest",
-   "Dark blue and red flight suit",
-   "Red sash around the waist",
-   "Red gloves and boots",
-   "Short blond hair",
-   "Strong confident build"
-  ],
-  "avoid": [
-   "Long flowing hair",
-   "Cape",
-   "Mask",
-   "Bare midriff",
-   "Green and white colours"
-  ],
-  "pose": "Floating in mid-air with one fist forward and the other at her hip, glowing softly.",
-  "setting": "High above the clouds at sunset.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Carol_Danvers_(Earth-616)",
-   "https://en.wikipedia.org/wiki/Carol_Danvers"
-  ]
- },
- {
-  "slug": "cyclops",
-  "gender": "m",
-  "adult": true,
-  "subject": "Scott Summers as Cyclops, an X-Men leader with a visor firing a red beam.",
-  "look": "Tall lean muscular man with short brown hair. He wears a red ruby-quartz visor shaped like a long band across the eyes, so the eyes are hidden. A blue and yellow X-Men costume with a yellow X-shaped chest pattern and yellow belt with a gold buckle. Blue gloves and blue boots have yellow trim, and a blue cowl reaches over the head and forehead with the chin open.",
-  "must": [
-   "Red band visor over the eyes",
-   "Blue suit with yellow trim",
-   "Yellow belt with buckle",
-   "Blue cowl with open face",
-   "Blue gloves and boots",
-   "Red energy beam from the visor"
-  ],
-  "avoid": [
-   "Round sunglasses",
-   "Black leather suit",
-   "Visible eyes",
-   "Beam from the hands",
-   "Cape"
-  ],
-  "pose": "Standing firmly with head turned and a thick red beam from the visor.",
-  "setting": "A cliff overlooking a sunny field outside a mansion.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Scott_Summers_(Earth-616)",
-   "https://en.wikipedia.org/wiki/Cyclops_(Marvel_Comics)"
-  ]
- },
- {
-  "slug": "daredevil",
-  "gender": "m",
-  "adult": true,
-  "subject": "Matt Murdock as Daredevil, a horned acrobat balanced on a rooftop ledge.",
-  "look": "Athletic, lean-muscled man of average-tall height with short red-brown hair, though a full cowl hides it. A bright crimson suit with a small black D logo on the chest. A red full cowl with two small horns on top and white blank eye lenses. Red gloves and boots, a black belt and a hanging billy club in a simple cylindrical shape.",
-  "must": [
-   "Crimson full bodysuit",
-   "Two small horns on the cowl",
-   "Blank white eye lenses",
-   "D logo on the chest",
-   "Billy club",
-   "Black belt"
-  ],
-  "avoid": [
-   "Dark maroon suit",
-   "Open-eyes mask",
-   "Long horns",
-   "Cape",
-   "Visible hair"
-  ],
-  "pose": "Crouched low on a ledge holding the billy club in one hand.",
-  "setting": "A rooftop above New York at dusk.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Matthew_Murdock_(Earth-616)",
-   "https://en.wikipedia.org/wiki/Daredevil_(Marvel_Comics_character)"
-  ]
- },
- {
-  "slug": "doctor-doom",
-  "gender": "m",
-  "adult": true,
-  "subject": "Victor von Doom as Doctor Doom, a tyrant standing arms folded in a cloak.",
-  "look": "Tall stern figure with broad shoulders. A smooth steel-grey metal mask with a narrow nose, slit eyes and a flat mouth plate, framed by a dark green hood. Dark green long-sleeved tunic and a flowing cloak, with grey armour plating on the shoulders, chest, forearms and shins. Metal gauntlets, a belt with a round buckle, and metal boots with green trim. An imperious look and rigid posture.",
-  "must": [
-   "Smooth grey metal mask",
-   "Dark green hood and cloak",
-   "Grey armour plates on the shoulders",
-   "Metal gauntlets",
-   "Green tunic with a belt",
-   "Slit-eyed menacing face"
-  ],
-  "avoid": [
-   "Skin showing",
-   "Blue or black armour",
-   "Crown",
-   "Skull face",
-   "Sword"
-  ],
-  "pose": "Standing straight with arms crossed over the chest and chin raised.",
-  "setting": "A castle throne room with stone walls and torches.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
-   "https://en.wikipedia.org/wiki/Doctor_Doom"
-  ]
- },
- {
-  "slug": "doctor-strange",
-  "gender": "m",
-  "adult": true,
-  "subject": "Stephen Strange as Doctor Strange, a sorcerer casting a spell with glowing hands.",
-  "look": "Tall slim man with black hair swept back and silver streaks at the temples, a neat thin black moustache and pointed goatee. A blue tunic with a golden belt and a wide gold collar on the cloak, with a long red high-collared cloak. Gold-and-red trim accents, brown boots, and a golden amulet shaped like an eye on the chest. The face stays uncovered.",
-  "must": [
-   "Red cloak with a high collar",
-   "Blue tunic with a gold belt",
-   "Eye of Agamotto amulet on the chest",
-   "Silver streaks at the temples",
-   "Thin moustache and goatee",
-   "Glowing magic circle at the hands"
-  ],
-  "avoid": [
-   "Full mask",
-   "Armour",
-   "Cape of other colours",
-   "Wand",
-   "Short hair"
-  ],
-  "pose": "Both hands raised in front of the chest forming glowing mystic shapes.",
-  "setting": "A candle-lit sanctum with arched windows and floating glyphs.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Stephen_Strange_(Earth-616)"
-  ]
- },
- {
-  "slug": "galactus",
-  "gender": "m",
-  "adult": true,
-  "subject": "Galactus as a giant cosmic being towering over a planet.",
-  "look": "Gigantic imposing figure in purple and blue armour with a tall flared helmet that has two wide curved side horns reaching up and out. The face is a stern grey or tan with a heavy brow. Chest plate, shoulder guards, belt and skirt panels in bold purple, with a blue-purple body suit beneath. Long arms and wide cape or collar shapes in purple.",
-  "must": [
-   "Tall flared purple helmet with side horns",
-   "Purple and blue armour",
-   "Gigantic scale towering over a planet",
-   "Stern, calm face",
-   "Chest plate and shoulder guards",
-   "Cosmic backdrop"
-  ],
-  "avoid": [
-   "Human-sized figure",
-   "Small helmet",
-   "Red armour",
-   "Spiky crown only",
-   "Wings"
-  ],
-  "pose": "Standing with arms down at his sides, looming over a small planet.",
-  "setting": "Deep space with stars, a planet below.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Galan_(Earth-616)"
-  ]
- },
- {
-  "slug": "green-goblin",
-  "gender": "m",
-  "adult": true,
-  "subject": "Norman Osborn as the Green Goblin, a sneering raider on a glider.",
-  "look": "Tall man with a wide ghoulish grin, pointed ears and a sharp chin, with a green pointed goblin hood and mask look. A purple tunic with a tall collar worn over a green mail-like shirt, with a yellow-orange belt and pouches. Dark purple gloves and boots. A purple pointed hat or hood with a menacing cackling expression and glowing round bombs in hand.",
-  "must": [
-   "Pointed green goblin mask",
-   "Purple tunic and hat",
-   "Green scaly shirt",
-   "Orange pumpkin bomb",
-   "Wide pointed ears and sharp teeth",
-   "Glider"
-  ],
-  "avoid": [
-   "Metal armour",
-   "Black suit",
-   "Skull face",
-   "Wings",
-   "Red costume"
-  ],
-  "pose": "Hovering on a glider while hurling a round pumpkin bomb overhead.",
-  "setting": "Above a night skyline of tall buildings.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Norman_Osborn_(Earth-616)"
-  ]
- },
- {
-  "slug": "hawkeye",
-  "gender": "m",
-  "adult": true,
-  "subject": "Clint Barton as Hawkeye, an archer drawing his bow.",
-  "look": "Lean athletic man with short blond hair and blue eyes. A purple domino mask on the upper face, with a short pointed purple cowl with a small fin on the top and a lighter lower face. A purple suit with a slim torso, arm guards, and gloves; bare arms are common. A dark belt and quiver of arrows on the back, with purple boots. Holds a long recurve bow.",
-  "must": [
-   "Purple mask with cowl and fin",
-   "Bow",
-   "Quiver of arrows",
-   "Purple suit",
-   "Bare or short sleeves",
-   "Blue eyes"
-  ],
-  "avoid": [
-   "Crossbow",
-   "Black suit",
-   "Hood only",
-   "Red suit",
-   "Gun"
-  ],
-  "pose": "Drawing an arrow back toward the viewer, eyes focused.",
-  "setting": "A rooftop with a skyline and flying arrows.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Clinton_Barton_(Earth-616)"
-  ]
- },
- {
-  "slug": "hulk",
-  "gender": "m",
-  "adult": true,
-  "subject": "The Hulk as a giant green brute roaring in a smashing stance.",
-  "look": "Enormously muscular giant with bright green skin, wild thick black-dark hair, small angry green eyes and a heavy brow. He wears torn purple trousers, ragged at the knees, and he is otherwise bare chested, barefoot or in plain shoes. Fists are huge, with thick neck and shoulders.",
-  "must": [
-   "Bright green skin",
-   "Huge muscles",
-   "Torn purple trousers",
-   "Wild dark hair",
-   "Roaring angry face",
-   "Giant fists"
-  ],
-  "avoid": [
-   "Cape",
-   "Armour",
-   "Blue trousers",
-   "Fur",
-   "Small slim body"
-  ],
-  "pose": "Roaring with both fists raised overhead, ready to smash.",
-  "setting": "A rocky desert canyon with broken boulders.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Bruce_Banner_(Earth-616)"
-  ]
- },
- {
-  "slug": "human-torch",
-  "gender": "m",
-  "adult": true,
-  "subject": "Johnny Storm as the Human Torch, a blazing flier.",
-  "look": "Lean athletic young man with short blond hair and blue eyes. A bright blue four-colour super-suit with a white circular number 4 logo on the chest, with matching blue gloves and boots. The hero is wrapped in orange and yellow flames that streak off from the body and hands. A smile and cocky look.",
-  "must": [
-   "Flames covering the body",
-   "Blue suit with a 4 logo in a circle",
-   "Blond hair",
-   "Blue gloves and boots",
-   "Orange-yellow flames trailing behind",
-   "Cheerful face"
-  ],
-  "avoid": [
-   "Red costume",
-   "Black suit",
-   "Mask",
-   "Cape",
-   "Fire only from the head"
-  ],
-  "pose": "Flying forward with both arms back, trailing a fire streak.",
-  "setting": "A bright blue sky over skyscrapers.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Jonathan_Storm_(Earth-616)"
-  ]
- },
- {
-  "slug": "invisible-woman",
-  "gender": "f",
-  "adult": true,
-  "subject": "Sue Storm as the Invisible Woman, a force-field hero with her hands out.",
-  "look": "Slender woman with shoulder-length blond hair and blue eyes. A blue skin-tight bodysuit with a white circular 4 logo on the chest, with matching blue gloves and boots. She projects a clear blue-tinted bubble field around her with her hands extended. No mask.",
-  "must": [
-   "Blue costume with 4 logo",
-   "Shoulder-length blond hair",
-   "Translucent force-field bubble",
-   "Blue gloves and boots",
-   "Hands extended",
-   "Calm face"
-  ],
-  "avoid": [
-   "Mask",
-   "Pure transparency with no body",
-   "Red suit",
-   "Cape",
-   "Short hair"
-  ],
-  "pose": "Hands outstretched ahead, forming a shimmering energy shield.",
-  "setting": "A rooftop launch pad with a blue sky.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Susan_Storm_(Earth-616)"
-  ]
- },
- {
-  "slug": "iron-man",
-  "gender": "m",
-  "adult": true,
-  "subject": "Tony Stark as Iron Man, a flying armoured hero firing a palm blast.",
-  "look": "Powered suit of metallic armour in glossy red with gold on the helmet face plate, hands, boots and trim. A gold mask with narrow eye slits and a small mouth slit, a round glowing white circle on the chest and glowing circles in the palms. Streamlined, tall, thick armour plating with segments at the joints, and no cape.",
-  "must": [
-   "Gold face plate with eye slits",
-   "Red and gold armour",
-   "Round chest glow",
-   "Glowing palm circles",
-   "Jointed segments",
-   "Red boots with gold trim"
-  ],
-  "avoid": [
-   "Dark grey suit",
-   "Silver armour",
-   "Cape",
-   "Visible human face",
-   "Bulky mech parts"
-  ],
-  "pose": "Flying upward with one palm out firing a bright blast and the other arm back.",
-  "setting": "A glowing blue sky above a modern skyline.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Anthony_Stark_(Earth-616)"
-  ]
- },
- {
-  "slug": "jean-grey",
-  "gender": "f",
-  "adult": true,
-  "subject": "Jean Grey as Marvel Girl or Phoenix, a telepath with flame-like energy.",
-  "look": "Slender woman with long flowing red hair and green eyes. In the classic outfit, a green bodysuit with a yellow belt, yellow gloves, yellow boots and a yellow mask band across the eyes. As Phoenix, a green and gold suit with a golden bird-shaped emblem on the chest, and she is wrapped in orange-yellow firebird energy.",
-  "must": [
-   "Long red hair",
-   "Green and gold costume",
-   "Gold bird emblem on the chest",
-   "Yellow gloves and boots",
-   "Fiery energy aura",
-   "Green eyes"
-  ],
-  "avoid": [
-   "Short hair",
-   "Blue costume",
-   "Black suit",
-   "Blonde hair",
-   "Full cowl"
-  ],
-  "pose": "Floating with arms spread and flaming bird-shaped energy rising behind her.",
-  "setting": "A glowing cosmic sky with stars.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Jean_Grey_(Earth-616)"
-  ]
- },
- {
-  "slug": "kingpin",
-  "gender": "m",
-  "adult": true,
-  "subject": "Wilson Fisk as Kingpin, a gigantic crime boss leaning on a cane.",
-  "look": "Huge, very tall and very wide man with a bald head, a heavy square jaw and a stern, cold expression. A white suit jacket over a black shirt with a white tie and a small diamond tie pin. He holds a black cane topped with a gleaming gem. Large hands and a thick neck, and he looks solid rather than soft.",
-  "must": [
-   "Massive wide body",
-   "Bald head",
-   "White suit jacket",
-   "Cane with a gem",
-   "Stern cold face",
-   "Small tie pin"
-  ],
-  "avoid": [
-   "Fat jolly face",
-   "Thin build",
-   "Black full suit",
-   "Hair",
-   "Mask"
-  ],
-  "pose": "Standing planted wide, resting both hands on the cane.",
-  "setting": "A dim office with a large window of city lights.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Wilson_Fisk_(Earth-616)"
-  ]
- },
- {
-  "slug": "loki",
-  "gender": "m",
-  "adult": true,
-  "subject": "Loki as the Asgardian trickster, a scheming villain with a sly smile.",
-  "look": "Tall slender man with long sleek black hair slicked back and bright green eyes, with a narrow sly face. A green and black tunic with gold trim and a tall golden horned helmet, with two curved long horns sweeping up and out. A flowing green cape and black boots with gold trim. Often holds a golden sceptre. Menacing grin.",
-  "must": [
-   "Gold horned helmet",
-   "Green and black costume",
-   "Green cape",
-   "Long black hair",
-   "Sly grin",
-   "Green eyes"
-  ],
-  "avoid": [
-   "Blue skin",
-   "Short hair",
-   "Hammer",
-   "Plain armour",
-   "Red cape"
-  ],
-  "pose": "Standing with one hand raised in a mischievous gesture and a sly look.",
-  "setting": "An Asgardian hall with golden pillars.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Loki_Laufeyson_(Earth-616)"
-  ]
- },
- {
-  "slug": "magneto",
-  "gender": "m",
-  "adult": true,
-  "subject": "Magneto as master of magnetism, with his arms raised amid floating metal.",
-  "look": "Tall powerfully built older man with white-silver hair and a stern face. A red and purple costume: a red tight bodysuit with a deep red cape, a tall red helmet with a swept-forward shape that leaves the face open, with purple gloves, boots and shorts or a belt. Menacing look, with floating metal objects around him.",
-  "must": [
-   "Red helmet with open face",
-   "Red cape",
-   "Purple gloves and boots",
-   "Magnetic floating metal",
-   "White hair",
-   "Stern expression"
-  ],
-  "avoid": [
-   "Black suit",
-   "Blue cape",
-   "Goatee",
-   "Sword",
-   "Mask"
-  ],
-  "pose": "Arms extended with palms open and metal debris floating around him.",
-  "setting": "Ruins of a battle with scrap and steel beams.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Max_Eisenhardt_(Earth-616)"
-  ]
- },
- {
-  "slug": "mister-fantastic",
-  "gender": "m",
-  "adult": true,
-  "subject": "Reed Richards as Mister Fantastic, a stretching scientist.",
-  "look": "Tall lean man with brown hair that is grey at the temples, brown eyes and a thoughtful, calm face. A blue four-colour super-suit with a white circular 4 logo on the chest, with blue gloves and boots. One arm stretches out long and thin, like rubber.",
-  "must": [
-   "Grey temples",
-   "Blue suit with 4 logo",
-   "Stretching rubbery arm",
-   "Blue gloves and boots",
-   "Lean build",
-   "Calm look"
-  ],
-  "avoid": [
-   "Mask",
-   "Red suit",
-   "Cape",
-   "Bald head",
-   "Tiny size"
-  ],
-  "pose": "Stretching one arm far into the distance while the other hand is at his hip.",
-  "setting": "A science lab with a gadget wall.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Reed_Richards_(Earth-616)"
-  ]
- },
- {
-  "slug": "professor-x",
-  "gender": "m",
-  "adult": true,
-  "subject": "Charles Xavier as Professor X, a bald telepath in a hover wheelchair.",
-  "look": "Bald man of average build, with calm bright blue eyes and a kind but focused face, seated in a wheelchair. A smart yellow or brown suit with a tie, or plain dark clothing. A telepathic pose with fingers to the temple. Strong brow and a calm gaze.",
-  "must": [
-   "Bald head",
-   "Wheelchair",
-   "Fingers to the temple",
-   "Suit and tie",
-   "Calm intense eyes",
-   "Telepathic glow"
-  ],
-  "avoid": [
-   "Hair",
-   "Cape",
-   "Mask",
-   "Villain look",
-   "Standing upright"
-  ],
-  "pose": "Seated with two fingers to the temple, eyes focused.",
-  "setting": "A study room in a grand school mansion.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Charles_Xavier_(Earth-616)"
-  ]
- },
- {
-  "slug": "red-skull",
-  "gender": "m",
-  "adult": true,
-  "subject": "Red Skull as a scheming Nazi-era villain with a bright red skull face.",
-  "look": "Tall man whose head is a bare bright red skull-like face, with deep black eye sockets and a ghastly grin. A dark green military-style uniform with black gloves, black boots, a belt, a black cape sometimes and a red arm band. Cold, menacing posture, fists clasped.",
-  "must": [
-   "Bright red skull face",
-   "Dark green uniform",
-   "Black gloves and boots",
-   "Black cape",
-   "Menacing grin",
-   "Red arm band"
-  ],
-  "avoid": [
-   "Black skull",
-   "Hair",
-   "Mask hood",
-   "White skull",
-   "Wings"
-  ],
-  "pose": "Standing stiffly with hands clasped behind his back and a cold look.",
-  "setting": "A dark fortress hall with banners.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Johann_Shmidt_(Earth-616)"
-  ]
- },
- {
-  "slug": "scarlet-witch",
-  "gender": "f",
-  "adult": true,
-  "subject": "Wanda Maximoff as Scarlet Witch, a hex caster with glowing hands.",
-  "look": "Slim woman with long wavy auburn-brown hair, with a tall pointed red tiara headpiece with curved spiked tips. A red bodysuit with a deep red cape, red gloves and tall red boots, with a high-cut look. Red-pink energy swirls around her hands.",
-  "must": [
-   "Red tiara headdress",
-   "Red costume",
-   "Red cape",
-   "Long auburn hair",
-   "Glowing red hex energy",
-   "Red boots"
-  ],
-  "avoid": [
-   "Short hair",
-   "Blue costume",
-   "Mask",
-   "Wand",
-   "Green energy"
-  ],
-  "pose": "Hands raised and fingers spread with swirling red magic.",
-  "setting": "A stormy sky with crimson light.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Wanda_Maximoff_(Earth-616)"
-  ]
- },
- {
-  "slug": "spider-man",
-  "gender": "m",
-  "adult": true,
-  "subject": "Peter Parker as Spider-Man, a wall-crawler swinging mid-air.",
-  "look": "Athletic, lean, agile young man of average height in a full-face mask. A red and blue suit: the head, hands, chest, arms and boots are red with a black web pattern, while the sides under the arms and the legs are blue. A black spider emblem sits on the chest and a larger red-black spider on the back. Large white eye lenses with a black outline cover the eyes.",
-  "must": [
-   "Red mask with black web lines",
-   "Large white eye lenses",
-   "Black spider on the chest",
-   "Red torso and arms, blue legs",
-   "Red gloves",
-   "Red boots"
-  ],
-  "avoid": [
-   "Black suit",
-   "White spider",
-   "Cape",
-   "Mouth opening",
-   "Muscle bulk"
-  ],
-  "pose": "Swinging through the air on a web line, one hand shooting a web.",
-  "setting": "Between tall skyscrapers in New York.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Peter_Parker_(Earth-616)",
-   "https://en.wikipedia.org/wiki/Spider-Man"
-  ]
- },
- {
-  "slug": "storm",
-  "gender": "f",
-  "adult": true,
-  "subject": "Ororo Munroe as Storm, a weather goddess with her arms raised.",
-  "look": "Tall elegant woman with long flowing white hair and bright blue eyes, with dark brown skin. A black leotard with a cape that is black on the outside and silver-white inside, with a high collar, black boots and gloves, and a golden or silver tiara-like circlet. She floats with lightning around her.",
-  "must": [
-   "Long white hair",
-   "Black costume with a long cape",
-   "Lightning bolts",
-   "Black boots and gloves",
-   "Blue eyes",
-   "Elegant height"
-  ],
-  "avoid": [
-   "Short hair",
-   "Blue costume",
-   "Mask",
-   "Staff",
-   "Red cape"
-  ],
-  "pose": "Floating with arms spread wide, lightning crackling about.",
-  "setting": "A stormy sky with thunder clouds.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Ororo_Munroe_(Earth-616)"
-  ]
- },
- {
-  "slug": "thanos",
-  "gender": "m",
-  "adult": true,
-  "subject": "Thanos as the Mad Titan, in massive armour with a gauntlet.",
-  "look": "Huge, broad-shouldered figure with purple-grey skin, a large chin with deep lines, a heavy brow and red eyes. A golden-blue armour set, with a gold helmet with side fins that leaves the face open, a blue tunic with a gold chest and shoulder guard, and a gold belt. An Infinity Gauntlet of gold with six coloured gems sits on the left hand. Cold menace.",
-  "must": [
-   "Purple-grey skin",
-   "Heavy chin",
-   "Gold helmet with side fins",
-   "Gold and blue armour",
-   "Infinity Gauntlet with gems",
-   "Giant build"
-  ],
-  "avoid": [
-   "Green skin",
-   "Full mask",
-   "Cape",
-   "Hair",
-   "Orange gauntlet"
-  ],
-  "pose": "Standing with the gauntlet fist raised and a cold glare.",
-  "setting": "A barren cosmic plateau under a purple sky.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Thanos_(Earth-616)"
-  ]
- },
- {
-  "slug": "the-thing",
-  "gender": "m",
-  "adult": true,
-  "subject": "Ben Grimm as the Thing, a rocky strongman with a fist raised.",
-  "look": "Huge bulky man of rock-orange craggy skin made of square boulder-like plates, with a heavy square brow and blue eyes, no hair. He wears only blue trunks. The body is orange-brown and thick, with four thick fingers on each hand. The mouth is in a wide grin.",
-  "must": [
-   "Orange rocky skin",
-   "Blue trunks",
-   "Square craggy plates",
-   "Four fingers per hand",
-   "Heavy brow",
-   "No hair"
-  ],
-  "avoid": [
-   "Smooth skin",
-   "Grey rock",
-   "Costume top",
-   "Cape",
-   "Five fingers"
-  ],
-  "pose": "Fist raised overhead and the other hand clenched, with a \"Clobberin' Time\" look.",
-  "setting": "A New York street with a city skyline.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Benjamin_Grimm_(Earth-616)"
-  ]
- },
- {
-  "slug": "thor",
-  "gender": "m",
-  "adult": true,
-  "subject": "Thor as the Asgardian thunder god swinging his hammer.",
-  "look": "Tall hugely muscled man with long blond hair and blue eyes, a short beard sometimes. A silver winged helmet, a red cape, a silver chest armour with round discs on the chest, a blue tunic and silver wrist guards, and a belt with a round buckle. Carries the hammer Mjolnir with a leather loop on the handle.",
-  "must": [
-   "Winged silver helmet",
-   "Red cape",
-   "Mjolnir hammer",
-   "Round silver discs on the chest",
-   "Long blond hair",
-   "Silver wrist guards"
-  ],
-  "avoid": [
-   "Axe",
-   "Dark hair",
-   "Bare head",
-   "Black armour",
-   "Blue cape"
-  ],
-  "pose": "Swinging the hammer overhead with a low, wide stance, lightning above.",
-  "setting": "A stormy sky above a rainbow bridge.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Thor_Odinson_(Earth-616)"
-  ]
- },
- {
-  "slug": "ultron",
-  "gender": "m",
-  "adult": true,
-  "subject": "Ultron as a sinister robot with an angry glare.",
-  "look": "Tall metal robot with a grey-silver body with a smooth-plated head, glowing red eyes, and a narrow mouth grille with vertical bars. Thin neck, broad shoulders, jointed metal limbs and hands with long fingers. Often has a small crest on the head. A silver-blue metallic gloss and cold menace.",
-  "must": [
-   "Silver-grey metal body",
-   "Glowing eyes",
-   "Mouth grille with bars",
-   "Jointed limbs",
-   "Sharp crest on head",
-   "Cold menace"
-  ],
-  "avoid": [
-   "Human face",
-   "Cape",
-   "Red armour",
-   "Hair",
-   "Soft skin"
-  ],
-  "pose": "Standing with arms spread and a menacing glare.",
-  "setting": "A ruined factory lit by sparks.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Ultron_(Earth-616)"
-  ]
- },
- {
-  "slug": "venom",
-  "gender": "m",
-  "adult": true,
-  "subject": "Venom as a hulking symbiote anti-hero with a huge toothy grin.",
-  "look": "Huge muscular figure with a black glossy symbiote skin all over, with large white eye patches shaped like narrow slanted ovals on the face. A giant mouth full of sharp teeth with a long tongue. A big white spider symbol on the chest with long limbs stretching over the arms. Hands have claws. Strong menacing hunched posture.",
-  "must": [
-   "Black glossy body",
-   "White spider on the chest",
-   "Large white eyes",
-   "Huge toothy grin",
-   "Long tongue",
-   "Claws"
-  ],
-  "avoid": [
-   "Red suit",
-   "Blue",
-   "Thin build",
-   "Mask only",
-   "Human face"
-  ],
-  "pose": "Crouching with claws raised and a wide snarl, tongue out.",
-  "setting": "A dark alley with a rainy city street.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616)"
-  ]
- },
- {
-  "slug": "vision",
-  "gender": "m",
-  "adult": true,
-  "subject": "Vision as a synthetic being drifting in a floating pose.",
-  "look": "Tall slim figure with red skin, a smooth head with a yellow forehead jewel and bright pale glowing eyes. A green cape with yellow collar, yellow boots and gloves, and a green bodysuit trimmed in yellow, with a golden circular jewel on the forehead. The body is a red synthetic face with no hair, calm expression.",
-  "must": [
-   "Red face and skin",
-   "Yellow gem on forehead",
-   "Green and yellow suit",
-   "Green cape",
-   "Yellow gloves and boots",
-   "Calm face"
-  ],
-  "avoid": [
-   "Human skin",
-   "Hair",
-   "Blue suit",
-   "Mask",
-   "Armor"
-  ],
-  "pose": "Floating gently above the ground with arms down and a calm look.",
-  "setting": "A quiet room with tall windows.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Vision_(Earth-616)"
-  ]
- },
- {
-  "slug": "wasp",
-  "gender": "f",
-  "adult": true,
-  "subject": "Janet van Dyne as the Wasp, a tiny winged hero in flight.",
-  "look": "Slim woman with short dark auburn hair and blue eyes, with small translucent insect wings on her back. A yellow and black costume, with black stripes on the yellow, black gloves and boots, with a black antennae headband. Fires small bursts of energy from her hands.",
-  "must": [
-   "Translucent insect wings",
-   "Yellow and black stripes",
-   "Antennae headband",
-   "Short dark hair",
-   "Black gloves and boots",
-   "Small stings from hands"
-  ],
-  "avoid": [
-   "Long blond hair",
-   "Red suit",
-   "Helmet",
-   "Bee body",
-   "Big wings"
-  ],
-  "pose": "Hovering in flight with one hand out and a small blast.",
-  "setting": "Near flowers and trees in a sunny garden.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/Janet_Van_Dyne_(Earth-616)"
-  ]
- },
- {
-  "slug": "wolverine",
-  "gender": "m",
-  "adult": true,
-  "subject": "Logan as Wolverine, a feral mutant with claws out.",
-  "look": "Short, extremely muscular and wiry man with thick dark hair swept up into two pointed sides on his head, thick sideburns and a scowling face. A yellow and blue costume: yellow suit with blue side and sleeve panels, with a blue mask with two pointed fin-like ears and open face. Three metal claws extend from each hand between the knuckles. Yellow belt, blue gloves and yellow boots.",
-  "must": [
-   "Mask with pointed ears",
-   "Three claws from each fist",
-   "Yellow and blue suit",
-   "Wild sideburns",
-   "Short stocky build",
-   "Scowling face"
-  ],
-  "avoid": [
-   "Tall body",
-   "Two claws",
-   "Brown suit",
-   "Beard",
-   "Cape"
-  ],
-  "pose": "Crouched forward with both claws out and a snarl.",
-  "setting": "A snowy forest.",
-  "sources": [
-   "https://marvel.fandom.com/wiki/James_Howlett_(Earth-616)"
-  ]
- }
+  {
+    "slug": "ant-man",
+    "gender": "m",
+    "adult": true,
+    "subject": "Hank Pym as Ant-Man, a lean scientist-hero standing ready with one fist raised.",
+    "look": "Lean athletic man of average-tall height with short blond hair and blue eyes. A tight red bodysuit with black gloves, boots, belt and a broad black band across the chest and shoulders. A shiny silver-grey helmet covers the head, with two short antennae and a clear round visor opening for the face. The look is simple and clean, with no cape and no weapons.",
+    "must": [
+      "Silver helmet with two antennae",
+      "Red bodysuit with black chest and shoulder band",
+      "Black gloves and boots",
+      "Black belt",
+      "Lean, non-bulky build"
+    ],
+    "avoid": [
+      "Giant ant mandibles",
+      "Cape",
+      "Mask covering the whole face",
+      "Heavy armour plating"
+    ],
+    "pose": "Standing tall with one fist held up at shoulder height and the other hand open at his side.",
+    "setting": "A sunlit laboratory bench with tiny ants and glass jars.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Henry_Pym_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Ant-Man"
+    ]
+  },
+  {
+    "slug": "black-panther",
+    "gender": "m",
+    "adult": true,
+    "subject": "T'Challa as Black Panther, a sleek king-warrior crouched like a big cat.",
+    "look": "Tall muscular athlete with a lean strong build and dark brown skin. A skin-tight matte black bodysuit covers him from head to toe, with a full cowl that has pointed cat ears and white angled eye slits. Silver claws extend from the gloves, and he wears a slim silver necklace of pointed fangs at the collar and a silver belt with a round buckle. The black suit shows subtle blue-silver highlights, and he wears black boots with no cape.",
+    "must": [
+      "Full black cowl with pointed ears",
+      "White narrow eye slits",
+      "Silver claws on the fingers",
+      "Silver pointed-tooth necklace",
+      "Silver belt",
+      "All-black bodysuit with blue sheen"
+    ],
+    "avoid": [
+      "Open-face mask",
+      "Red or gold suit",
+      "Cape",
+      "Tail",
+      "Fur texture"
+    ],
+    "pose": "Low crouch with one hand on the ground and claws splayed, head lifted forward.",
+    "setting": "A misty green jungle ridge with a bright sky behind.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/T'Challa_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Black_Panther_(comics)"
+    ]
+  },
+  {
+    "slug": "black-widow",
+    "gender": "f",
+    "adult": true,
+    "subject": "Natasha Romanoff as Black Widow, a spy-assassin in a ready combat stance.",
+    "look": "Athletic, slim woman of medium-tall height with long wavy red-orange hair and green eyes. A skin-tight glossy black catsuit with a zipped front, black gloves and black boots. A belt of small gold or silver discs circles the waist. Wide silver bracelets on both wrists carry a small hidden stinger. Her face is uncovered.",
+    "must": [
+      "Long red hair",
+      "Glossy black catsuit",
+      "Belt made of round discs",
+      "Silver wrist bracelets",
+      "Black boots",
+      "Green eyes"
+    ],
+    "avoid": [
+      "Short blond hair",
+      "Face mask",
+      "Cape",
+      "Large rifle",
+      "Bright colour costume"
+    ],
+    "pose": "Standing tall and upright, one hand resting on hip, steady confident gaze, poised and elegant.",
+    "setting": "A rain-soaked city rooftop at night.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Natalia_Romanova_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Black_Widow_(Natasha_Romanova)"
+    ]
+  },
+  {
+    "slug": "captain-america",
+    "gender": "m",
+    "adult": true,
+    "subject": "Steve Rogers as Captain America, a super-soldier holding his round shield forward.",
+    "look": "Tall broad-shouldered man with a V-shaped build, blond hair and blue eyes. A tight blue scale-textured suit has a white star on the chest, and the stomach shows red and white vertical stripes. A blue cowl covers the head and neck with a white letter A on the forehead with a small white wing emblem painted on each temple, leaving the face open; the ears are normal and covered by the cowl. He wears red gauntlet gloves with a white band, a brown belt with pouches, and red boots. The round shield is red outside, then white, then red and a blue centre with a white star.",
+    "must": [
+      "Round shield with a star",
+      "Blue cowl with white A and temple wing emblems",
+      "White star on the chest",
+      "Red and white striped waist",
+      "Red gauntlet gloves and boots",
+      "Blond hair under the cowl"
+    ],
+    "avoid": [
+      "Triangular shield",
+      "Full face mask",
+      "Cape",
+      "Dark muted colours",
+      "Star on the forehead"
+    ],
+    "pose": "Standing tall and upright, ONE round shield on the left arm only, right hand a relaxed open palm, heroic and calm.",
+    "setting": "A flag-draped city street with a clear blue sky.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Steven_Rogers_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Captain_America"
+    ]
+  },
+  {
+    "slug": "captain-marvel",
+    "gender": "f",
+    "adult": true,
+    "subject": "Carol Danvers as Captain Marvel, a flying hero in an air-force-style flight suit.",
+    "look": "Tall strong athletic woman with short-to-medium blond hair and blue eyes. A dark blue flight-suit style costume with red panels and a large gold eight-pointed star on the chest. A red sash is tied at the waist. Red gloves and tall red boots, with no cape and no mask.",
+    "must": [
+      "Gold star on the chest",
+      "Dark blue and red flight suit",
+      "Red sash around the waist",
+      "Red gloves and boots",
+      "Short blond hair",
+      "Strong confident build"
+    ],
+    "avoid": [
+      "Long flowing hair",
+      "Cape",
+      "Mask",
+      "Bare midriff",
+      "Green and white colours"
+    ],
+    "pose": "Floating upright in the air, one fist forward, golden glow around her fists, poised and elegant.",
+    "setting": "High above the clouds at sunset.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Carol_Danvers_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Carol_Danvers"
+    ]
+  },
+  {
+    "slug": "cyclops",
+    "gender": "m",
+    "adult": true,
+    "subject": "Scott Summers as Cyclops, an X-Men leader with a visor firing a red beam.",
+    "look": "Tall lean muscular man with short brown hair. He wears a red ruby-quartz visor shaped like a long band across the eyes, so the eyes are hidden. A blue and yellow X-Men costume with a yellow X-shaped chest pattern and yellow belt with a gold buckle. Blue gloves and blue boots have yellow trim, and a blue cowl reaches over the head and forehead with the chin open.",
+    "must": [
+      "Red band visor over the eyes",
+      "Blue suit with yellow trim",
+      "Yellow belt with buckle",
+      "Blue cowl with open face",
+      "Blue gloves and boots",
+      "Red energy beam from the visor"
+    ],
+    "avoid": [
+      "Round sunglasses",
+      "Black leather suit",
+      "Visible eyes",
+      "Beam from the hands",
+      "Cape"
+    ],
+    "pose": "Standing firmly with head turned and a thick red beam from the visor.",
+    "setting": "A cliff overlooking a sunny field outside a mansion.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Scott_Summers_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Cyclops_(Marvel_Comics)"
+    ]
+  },
+  {
+    "slug": "daredevil",
+    "gender": "m",
+    "adult": true,
+    "subject": "Matt Murdock as Daredevil, a horned acrobat balanced on a rooftop ledge.",
+    "look": "Athletic, lean-muscled man of average-tall height with short red-brown hair, though a full cowl hides it. A bright crimson suit with a small black D logo on the chest. A red full cowl with two small horns on top and white blank eye lenses. Red gloves and boots, a black belt and a hanging billy club in a simple cylindrical shape.",
+    "must": [
+      "Crimson full bodysuit",
+      "Two small horns on the cowl",
+      "Blank white eye lenses",
+      "D logo on the chest",
+      "Billy club",
+      "Black belt"
+    ],
+    "avoid": [
+      "Dark maroon suit",
+      "Open-eyes mask",
+      "Long horns",
+      "Cape",
+      "Visible hair"
+    ],
+    "pose": "Standing tall and upright on a rooftop, billy club in the right hand, heroic and calm.",
+    "setting": "A rooftop above New York at dusk.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Matthew_Murdock_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Daredevil_(Marvel_Comics_character)"
+    ]
+  },
+  {
+    "slug": "doctor-doom",
+    "gender": "m",
+    "adult": true,
+    "subject": "Victor von Doom as Doctor Doom, a tyrant standing arms folded in a cloak.",
+    "look": "Tall stern figure with broad shoulders. A smooth steel-grey metal mask with a narrow nose, slit eyes and a flat mouth plate, framed by a dark green hood. Dark green long-sleeved tunic and a flowing cloak, with grey armour plating on the shoulders, chest, forearms and shins. Metal gauntlets, a belt with a round buckle, and metal boots with green trim. An imperious look and rigid posture.",
+    "must": [
+      "Smooth grey metal mask",
+      "Dark green hood and cloak",
+      "Grey armour plates on the shoulders",
+      "Metal gauntlets",
+      "Green tunic with a belt",
+      "Slit-eyed menacing face"
+    ],
+    "avoid": [
+      "Skin showing",
+      "Blue or black armour",
+      "Crown",
+      "Skull face",
+      "Sword"
+    ],
+    "pose": "Standing straight with arms crossed over the chest and chin raised.",
+    "setting": "A castle throne room with stone walls and torches.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Victor_von_Doom_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Doctor_Doom"
+    ]
+  },
+  {
+    "slug": "doctor-strange",
+    "gender": "m",
+    "adult": true,
+    "subject": "Stephen Strange as Doctor Strange, a sorcerer casting a spell with glowing hands.",
+    "look": "Tall slim man with black hair swept back and silver streaks at the temples, a neat thin black moustache and pointed goatee. A blue tunic with a golden belt and a wide gold collar on the cloak, with a long red high-collared cloak. Gold-and-red trim accents, brown boots, and a golden amulet shaped like an eye on the chest. The face stays uncovered.",
+    "must": [
+      "Red cloak with a high collar",
+      "Blue tunic with a gold belt",
+      "Eye of Agamotto amulet on the chest",
+      "Silver streaks at the temples",
+      "Thin moustache and goatee",
+      "Glowing magic circle at the hands"
+    ],
+    "avoid": [
+      "Full mask",
+      "Armour",
+      "Cape of other colours",
+      "Wand",
+      "Short hair"
+    ],
+    "pose": "Both hands raised in front of the chest forming glowing mystic shapes.",
+    "setting": "A candle-lit sanctum with arched windows and floating glyphs.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Stephen_Strange_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "galactus",
+    "gender": "m",
+    "adult": true,
+    "subject": "Galactus as a giant cosmic being towering over a planet.",
+    "look": "Gigantic imposing figure in purple and blue armour with a tall flared helmet that has two wide curved side horns reaching up and out. The face is a stern grey or tan with a heavy brow. Chest plate, shoulder guards, belt and skirt panels in bold purple, with a blue-purple body suit beneath. Long arms and wide cape or collar shapes in purple.",
+    "must": [
+      "Tall flared purple helmet with side horns",
+      "Purple and blue armour",
+      "Gigantic scale towering over a planet",
+      "Stern, calm face",
+      "Chest plate and shoulder guards",
+      "Cosmic backdrop"
+    ],
+    "avoid": [
+      "Human-sized figure",
+      "Small helmet",
+      "Red armour",
+      "Spiky crown only",
+      "Wings"
+    ],
+    "pose": "Standing with arms down at his sides, looming over a small planet.",
+    "setting": "Deep space with stars, a planet below.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Galan_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "green-goblin",
+    "gender": "m",
+    "adult": true,
+    "subject": "Norman Osborn as the Green Goblin, a sneering raider on a glider.",
+    "look": "Tall man with a wide ghoulish grin, pointed ears and a sharp chin, with a green pointed goblin hood and mask look. A purple tunic with a tall collar worn over a green mail-like shirt, with a yellow-orange belt and pouches. Dark purple gloves and boots. A purple pointed hat or hood with a menacing cackling expression and glowing round bombs in hand.",
+    "must": [
+      "Pointed green goblin mask",
+      "Purple tunic and hat",
+      "Green scaly shirt",
+      "Orange pumpkin bomb",
+      "Wide pointed ears and sharp teeth",
+      "Glider"
+    ],
+    "avoid": [
+      "Metal armour",
+      "Black suit",
+      "Skull face",
+      "Wings",
+      "Red costume"
+    ],
+    "pose": "Hovering on a glider while hurling a round pumpkin bomb overhead.",
+    "setting": "Above a night skyline of tall buildings.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Norman_Osborn_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "hawkeye",
+    "gender": "m",
+    "adult": true,
+    "subject": "Clint Barton as Hawkeye, an archer drawing his bow.",
+    "look": "Lean athletic man with short blond hair and blue eyes. A purple domino mask on the upper face, with a short pointed purple cowl with a small fin on the top and a lighter lower face. A purple suit with a slim torso, arm guards, and gloves; bare arms are common. A dark belt and quiver of arrows on the back, with purple boots. Holds a long recurve bow.",
+    "must": [
+      "Purple mask with cowl and fin",
+      "Bow",
+      "Quiver of arrows",
+      "Purple suit",
+      "Bare or short sleeves",
+      "Blue eyes"
+    ],
+    "avoid": [
+      "Crossbow",
+      "Black suit",
+      "Hood only",
+      "Red suit",
+      "Gun"
+    ],
+    "pose": "Drawing an arrow back toward the viewer, eyes focused.",
+    "setting": "A rooftop with a skyline and flying arrows.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Clinton_Barton_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "hulk",
+    "gender": "m",
+    "adult": true,
+    "subject": "The Hulk as a giant green brute roaring in a smashing stance.",
+    "look": "Enormously muscular giant with bright green skin, wild thick black-dark hair, small angry green eyes and a heavy brow. He wears torn purple trousers, ragged at the knees, and he is otherwise bare chested, barefoot or in plain shoes. Fists are huge, with thick neck and shoulders.",
+    "must": [
+      "Bright green skin",
+      "Huge muscles",
+      "Torn purple trousers",
+      "Wild dark hair",
+      "Roaring angry face",
+      "Giant fists"
+    ],
+    "avoid": [
+      "Cape",
+      "Armour",
+      "Blue trousers",
+      "Fur",
+      "Small slim body"
+    ],
+    "pose": "Roaring with both fists raised overhead, ready to smash.",
+    "setting": "A rocky desert canyon with broken boulders.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Bruce_Banner_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "human-torch",
+    "gender": "m",
+    "adult": true,
+    "subject": "Johnny Storm as the Human Torch, a blazing flier.",
+    "look": "Lean athletic young man with short blond hair and blue eyes. A bright blue four-colour super-suit with a white circular number 4 logo on the chest, with matching blue gloves and boots. The hero is wrapped in orange and yellow flames that streak off from the body and hands. A smile and cocky look.",
+    "must": [
+      "Flames covering the body",
+      "Blue suit with a 4 logo in a circle",
+      "Blond hair",
+      "Blue gloves and boots",
+      "Orange-yellow flames trailing behind",
+      "Cheerful face"
+    ],
+    "avoid": [
+      "Red costume",
+      "Black suit",
+      "Mask",
+      "Cape",
+      "Fire only from the head"
+    ],
+    "pose": "Flying forward with both arms back, trailing a fire streak.",
+    "setting": "A bright blue sky over skyscrapers.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Jonathan_Storm_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "invisible-woman",
+    "gender": "f",
+    "adult": true,
+    "subject": "Sue Storm as the Invisible Woman, a force-field hero with her hands out.",
+    "look": "Slender woman with shoulder-length blond hair and blue eyes. A blue skin-tight bodysuit with a white circular 4 logo on the chest, with matching blue gloves and boots. She projects a clear blue-tinted bubble field around her with her hands extended. No mask.",
+    "must": [
+      "Blue costume with 4 logo",
+      "Shoulder-length blond hair",
+      "Translucent force-field bubble",
+      "Blue gloves and boots",
+      "Hands extended",
+      "Calm face"
+    ],
+    "avoid": [
+      "Mask",
+      "Pure transparency with no body",
+      "Red suit",
+      "Cape",
+      "Short hair"
+    ],
+    "pose": "Hands outstretched ahead, forming a shimmering energy shield.",
+    "setting": "A rooftop launch pad with a blue sky.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Susan_Storm_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "iron-man",
+    "gender": "m",
+    "adult": true,
+    "subject": "Tony Stark as Iron Man, a flying armoured hero firing a palm blast.",
+    "look": "Powered suit of metallic armour in glossy red with gold on the helmet face plate, hands, boots and trim. A gold mask with narrow eye slits and a small mouth slit, a round glowing white circle on the chest and glowing circles in the palms. Streamlined, tall, thick armour plating with segments at the joints, and no cape.",
+    "must": [
+      "Gold face plate with eye slits",
+      "Red and gold armour",
+      "Round chest glow",
+      "Glowing palm circles",
+      "Jointed segments",
+      "Red boots with gold trim"
+    ],
+    "avoid": [
+      "Dark grey suit",
+      "Silver armour",
+      "Cape",
+      "Visible human face",
+      "Bulky mech parts"
+    ],
+    "pose": "Flying upward with one palm out firing a bright blast and the other arm back.",
+    "setting": "A glowing blue sky above a modern skyline.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Anthony_Stark_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "jean-grey",
+    "gender": "f",
+    "adult": true,
+    "subject": "Jean Grey as Marvel Girl or Phoenix, a telepath with flame-like energy.",
+    "look": "Slender woman with long flowing red hair and green eyes. In the classic outfit, a green bodysuit with a yellow belt, yellow gloves, yellow boots and a yellow mask band across the eyes. As Phoenix, a green and gold suit with a golden bird-shaped emblem on the chest, and she is wrapped in orange-yellow firebird energy.",
+    "must": [
+      "Long red hair",
+      "Green and gold costume",
+      "Gold bird emblem on the chest",
+      "Yellow gloves and boots",
+      "Fiery energy aura",
+      "Green eyes"
+    ],
+    "avoid": [
+      "Short hair",
+      "Blue costume",
+      "Black suit",
+      "Blonde hair",
+      "Full cowl"
+    ],
+    "pose": "Floating with arms spread and flaming bird-shaped energy rising behind her.",
+    "setting": "A glowing cosmic sky with stars.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Jean_Grey_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "kingpin",
+    "gender": "m",
+    "adult": true,
+    "subject": "Wilson Fisk as Kingpin, a gigantic crime boss leaning on a cane.",
+    "look": "Huge, very tall and very wide man with a bald head, a heavy square jaw and a stern, cold expression. A white suit jacket over a black shirt with a white tie and a small diamond tie pin. He holds a black cane topped with a gleaming gem. Large hands and a thick neck, and he looks solid rather than soft.",
+    "must": [
+      "Massive wide body",
+      "Bald head",
+      "White suit jacket",
+      "Cane with a gem",
+      "Stern cold face",
+      "Small tie pin"
+    ],
+    "avoid": [
+      "Fat jolly face",
+      "Thin build",
+      "Black full suit",
+      "Hair",
+      "Mask"
+    ],
+    "pose": "Standing planted wide, resting both hands on the cane.",
+    "setting": "A dim office with a large window of city lights.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Wilson_Fisk_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "loki",
+    "gender": "m",
+    "adult": true,
+    "subject": "Loki as the Asgardian trickster, a scheming villain with a sly smile.",
+    "look": "Tall slender man with long sleek black hair slicked back and bright green eyes, with a narrow sly face. A green and black tunic with gold trim and a tall golden horned helmet, with two curved long horns sweeping up and out. A flowing green cape and black boots with gold trim. Often holds a golden sceptre. Menacing grin.",
+    "must": [
+      "Gold horned helmet",
+      "Green and black costume",
+      "Green cape",
+      "Long black hair",
+      "Sly grin",
+      "Green eyes"
+    ],
+    "avoid": [
+      "Blue skin",
+      "Short hair",
+      "Hammer",
+      "Plain armour",
+      "Red cape"
+    ],
+    "pose": "Standing with one hand raised in a mischievous gesture and a sly look.",
+    "setting": "An Asgardian hall with golden pillars.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Loki_Laufeyson_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "magneto",
+    "gender": "m",
+    "adult": true,
+    "subject": "Magneto as master of magnetism, with his arms raised amid floating metal.",
+    "look": "Tall powerfully built older man with white-silver hair and a stern face. A red and purple costume: a red tight bodysuit with a deep red cape, a tall red helmet with a swept-forward shape that leaves the face open, with purple gloves, boots and shorts or a belt. Menacing look, with floating metal objects around him.",
+    "must": [
+      "Red helmet with open face",
+      "Red cape",
+      "Purple gloves and boots",
+      "Magnetic floating metal",
+      "White hair",
+      "Stern expression"
+    ],
+    "avoid": [
+      "Black suit",
+      "Blue cape",
+      "Goatee",
+      "Sword",
+      "Mask"
+    ],
+    "pose": "Arms extended with palms open and metal debris floating around him.",
+    "setting": "Ruins of a battle with scrap and steel beams.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Max_Eisenhardt_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "mister-fantastic",
+    "gender": "m",
+    "adult": true,
+    "subject": "Reed Richards as Mister Fantastic, a stretching scientist.",
+    "look": "Tall lean man with brown hair that is grey at the temples, brown eyes and a thoughtful, calm face. A blue four-colour super-suit with a white circular 4 logo on the chest, with blue gloves and boots. One arm stretches out long and thin, like rubber.",
+    "must": [
+      "Grey temples",
+      "Blue suit with 4 logo",
+      "Stretching rubbery arm",
+      "Blue gloves and boots",
+      "Lean build",
+      "Calm look"
+    ],
+    "avoid": [
+      "Mask",
+      "Red suit",
+      "Cape",
+      "Bald head",
+      "Tiny size"
+    ],
+    "pose": "Stretching one arm far into the distance while the other hand is at his hip.",
+    "setting": "A science lab with a gadget wall.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Reed_Richards_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "professor-x",
+    "gender": "m",
+    "adult": true,
+    "subject": "Charles Xavier as Professor X, a bald telepath in a hover wheelchair.",
+    "look": "Bald man of average build, with calm bright blue eyes and a kind but focused face, seated in a wheelchair. A smart yellow or brown suit with a tie, or plain dark clothing. A telepathic pose with fingers to the temple. Strong brow and a calm gaze.",
+    "must": [
+      "Bald head",
+      "Wheelchair",
+      "Fingers to the temple",
+      "Suit and tie",
+      "Calm intense eyes",
+      "Telepathic glow"
+    ],
+    "avoid": [
+      "Hair",
+      "Cape",
+      "Mask",
+      "Villain look",
+      "Standing upright"
+    ],
+    "pose": "Seated with two fingers to the temple, eyes focused.",
+    "setting": "A study room in a grand school mansion.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Charles_Xavier_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "red-skull",
+    "gender": "m",
+    "adult": true,
+    "subject": "Red Skull as a scheming Nazi-era villain with a bright red skull face.",
+    "look": "Tall man whose head is a bare bright red skull-like face, with deep black eye sockets and a ghastly grin. A dark green military-style uniform with black gloves, black boots, a belt, a black cape sometimes and a red arm band. Cold, menacing posture, fists clasped.",
+    "must": [
+      "Bright red skull face",
+      "Dark green uniform",
+      "Black gloves and boots",
+      "Black cape",
+      "Menacing grin",
+      "Red arm band"
+    ],
+    "avoid": [
+      "Black skull",
+      "Hair",
+      "Mask hood",
+      "White skull",
+      "Wings"
+    ],
+    "pose": "Standing stiffly with hands clasped behind his back and a cold look.",
+    "setting": "A dark fortress hall with banners.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Johann_Shmidt_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "scarlet-witch",
+    "gender": "f",
+    "adult": true,
+    "subject": "Wanda Maximoff as Scarlet Witch, a hex caster with glowing hands.",
+    "look": "Slim woman with long wavy auburn-brown hair, with a tall pointed red tiara headpiece with curved spiked tips. A red bodysuit with a deep red cape, red gloves and tall red boots, with a high-cut look. Red-pink energy swirls around her hands.",
+    "must": [
+      "Red tiara headdress",
+      "Red costume",
+      "Red cape",
+      "Long auburn hair",
+      "Glowing red hex energy",
+      "Red boots"
+    ],
+    "avoid": [
+      "Short hair",
+      "Blue costume",
+      "Mask",
+      "Wand",
+      "Green energy"
+    ],
+    "pose": "Hands raised and fingers spread with swirling red magic.",
+    "setting": "A stormy sky with crimson light.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Wanda_Maximoff_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "spider-man",
+    "gender": "m",
+    "adult": true,
+    "subject": "Peter Parker as Spider-Man, a wall-crawler swinging mid-air.",
+    "look": "Athletic, lean, agile young man of average height in a full-face mask. A red and blue suit: the head, hands, chest, arms and boots are red with a black web pattern, while the sides under the arms and the legs are blue. A black emblem sits on the chest. Large white eye lenses with a black outline cover the eyes.",
+    "must": [
+      "Red mask with black web lines",
+      "Large white eye lenses",
+      "Black emblem on the chest",
+      "Red torso and arms, blue legs",
+      "Red gloves",
+      "Red boots"
+    ],
+    "avoid": [
+      "Black suit",
+      "White spider",
+      "Cape",
+      "Mouth opening",
+      "Muscle bulk"
+    ],
+    "pose": "Mid-swing, one arm shooting a web line, athletic and dynamic.",
+    "setting": "Between tall skyscrapers in New York.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Peter_Parker_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Spider-Man"
+    ]
+  },
+  {
+    "slug": "storm",
+    "gender": "f",
+    "adult": true,
+    "subject": "Ororo Munroe as Storm, a weather goddess with her arms raised.",
+    "look": "Tall elegant woman with long flowing white hair and bright blue eyes, with dark brown skin. A black leotard with a cape that is black on the outside and silver-white inside, with a high collar, black boots and gloves, and a golden or silver tiara-like circlet. She floats with lightning around her.",
+    "must": [
+      "Long white hair",
+      "Black costume with a long cape",
+      "Lightning bolts",
+      "Black boots and gloves",
+      "Blue eyes",
+      "Elegant height"
+    ],
+    "avoid": [
+      "Short hair",
+      "Blue costume",
+      "Mask",
+      "Staff",
+      "Red cape"
+    ],
+    "pose": "Floating with arms spread wide, lightning crackling about.",
+    "setting": "A stormy sky with thunder clouds.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Ororo_Munroe_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "thanos",
+    "gender": "m",
+    "adult": true,
+    "subject": "Thanos as the Mad Titan, in massive armour with a gauntlet.",
+    "look": "Huge, broad-shouldered figure with purple-grey skin, a large chin with deep lines, a heavy brow and red eyes. A golden-blue armour set, with a gold helmet with side fins that leaves the face open, a blue tunic with a gold chest and shoulder guard, and a gold belt. An Infinity Gauntlet of gold with six coloured gems sits on the left hand. Cold menace.",
+    "must": [
+      "Purple-grey skin",
+      "Heavy chin",
+      "Gold helmet with side fins",
+      "Gold and blue armour",
+      "Infinity Gauntlet with gems",
+      "Giant build"
+    ],
+    "avoid": [
+      "Green skin",
+      "Full mask",
+      "Cape",
+      "Hair",
+      "Orange gauntlet"
+    ],
+    "pose": "Standing with the gauntlet fist raised and a cold glare.",
+    "setting": "A barren cosmic plateau under a purple sky.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Thanos_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "the-thing",
+    "gender": "m",
+    "adult": true,
+    "subject": "Ben Grimm as the Thing, a rocky strongman with a fist raised.",
+    "look": "Huge bulky man of rock-orange craggy skin made of square boulder-like plates, with a heavy square brow and blue eyes, no hair. He wears only blue trunks. The body is orange-brown and thick, with four thick fingers on each hand. The mouth is in a wide grin.",
+    "must": [
+      "Orange rocky skin",
+      "Blue trunks",
+      "Square craggy plates",
+      "Four fingers per hand",
+      "Heavy brow",
+      "No hair"
+    ],
+    "avoid": [
+      "Smooth skin",
+      "Grey rock",
+      "Costume top",
+      "Cape",
+      "Five fingers"
+    ],
+    "pose": "Fist raised overhead and the other hand clenched, with a \"Clobberin' Time\" look.",
+    "setting": "A New York street with a city skyline.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Benjamin_Grimm_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "thor",
+    "gender": "m",
+    "adult": true,
+    "subject": "Thor as the Asgardian thunder god swinging his hammer.",
+    "look": "Tall hugely muscled man with long blond hair and blue eyes, a short beard sometimes. A silver winged helmet, a red cape, a silver chest armour with round discs on the chest, a blue tunic and silver wrist guards, and a belt with a round buckle. Carries the hammer Mjolnir with a leather loop on the handle.",
+    "must": [
+      "Winged silver helmet",
+      "Red cape",
+      "Mjolnir hammer",
+      "Round silver discs on the chest",
+      "Long blond hair",
+      "Silver wrist guards"
+    ],
+    "avoid": [
+      "Axe",
+      "Dark hair",
+      "Bare head",
+      "Black armour",
+      "Blue cape"
+    ],
+    "pose": "Swinging the hammer overhead with a low, wide stance, lightning above.",
+    "setting": "A stormy sky above a rainbow bridge.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Thor_Odinson_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "ultron",
+    "gender": "m",
+    "adult": true,
+    "subject": "Ultron as a sinister robot with an angry glare.",
+    "look": "Tall metal robot with a grey-silver body with a smooth-plated head, glowing red eyes, and a narrow mouth grille with vertical bars. Thin neck, broad shoulders, jointed metal limbs and hands with long fingers. Often has a small crest on the head. A silver-blue metallic gloss and cold menace.",
+    "must": [
+      "Silver-grey metal body",
+      "Glowing eyes",
+      "Mouth grille with bars",
+      "Jointed limbs",
+      "Sharp crest on head",
+      "Cold menace"
+    ],
+    "avoid": [
+      "Human face",
+      "Cape",
+      "Red armour",
+      "Hair",
+      "Soft skin"
+    ],
+    "pose": "Standing with arms spread and a menacing glare.",
+    "setting": "A ruined factory lit by sparks.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Ultron_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "venom",
+    "gender": "m",
+    "adult": true,
+    "subject": "Venom as a hulking symbiote anti-hero with a huge toothy grin.",
+    "look": "Huge muscular figure with a black glossy symbiote skin all over, with large white eye patches shaped like narrow slanted ovals on the face. A giant mouth full of sharp teeth with a long tongue. A big white spider symbol on the chest with long limbs stretching over the arms. Hands have claws. Strong menacing hunched posture.",
+    "must": [
+      "Black glossy body",
+      "White spider on the chest",
+      "Large white eyes",
+      "Huge toothy grin",
+      "Long tongue",
+      "Claws"
+    ],
+    "avoid": [
+      "Red suit",
+      "Blue",
+      "Thin build",
+      "Mask only",
+      "Human face"
+    ],
+    "pose": "Crouching with claws raised and a wide snarl, tongue out.",
+    "setting": "A dark alley with a rainy city street.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Edward_Brock_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "vision",
+    "gender": "m",
+    "adult": true,
+    "subject": "Vision as a synthetic being drifting in a floating pose.",
+    "look": "Tall slim figure with red skin, a smooth head with a yellow forehead jewel and bright pale glowing eyes. A green cape with yellow collar, yellow boots and gloves, and a green bodysuit trimmed in yellow, with a golden circular jewel on the forehead. The body is a red synthetic face with no hair, calm expression.",
+    "must": [
+      "Red face and skin",
+      "Yellow gem on forehead",
+      "Green and yellow suit",
+      "Green cape",
+      "Yellow gloves and boots",
+      "Calm face"
+    ],
+    "avoid": [
+      "Human skin",
+      "Hair",
+      "Blue suit",
+      "Mask",
+      "Armor"
+    ],
+    "pose": "Floating gently above the ground with arms down and a calm look.",
+    "setting": "A quiet room with tall windows.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Vision_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "wasp",
+    "gender": "f",
+    "adult": true,
+    "subject": "Janet van Dyne as the Wasp, a tiny winged hero in flight.",
+    "look": "Slim woman with short dark auburn hair and blue eyes, with small translucent insect wings on her back. A yellow and black costume, with black stripes on the yellow, black gloves and boots, with a black antennae headband. Fires small bursts of energy from her hands.",
+    "must": [
+      "Translucent insect wings",
+      "Yellow and black stripes",
+      "Antennae headband",
+      "Short dark hair",
+      "Black gloves and boots",
+      "Small stings from hands"
+    ],
+    "avoid": [
+      "Long blond hair",
+      "Red suit",
+      "Helmet",
+      "Bee body",
+      "Big wings"
+    ],
+    "pose": "Hovering in flight with one hand out and a small blast.",
+    "setting": "Near flowers and trees in a sunny garden.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Janet_Van_Dyne_(Earth-616)"
+    ]
+  },
+  {
+    "slug": "wolverine",
+    "gender": "m",
+    "adult": true,
+    "subject": "Logan as Wolverine, a feral mutant with claws out.",
+    "look": "Short, extremely muscular and wiry man with thick dark hair swept up into two pointed sides on his head, thick sideburns and a scowling face. A yellow and blue costume: yellow suit with blue side and sleeve panels, with a blue mask that has two short pointed cowl fins on the top of the head, and an open face; his ears are normal and hidden by the mask. Three metal claws extend from each hand between the knuckles. Yellow belt, blue gloves and yellow boots.",
+    "must": [
+      "Mask with short pointed fins on top",
+      "Three claws from each fist",
+      "Yellow and blue suit",
+      "Wild sideburns",
+      "Short stocky build",
+      "Scowling face"
+    ],
+    "avoid": [
+      "Tall body",
+      "Two claws",
+      "Brown suit",
+      "Beard",
+      "Cape"
+    ],
+    "pose": "Standing upright, both arms slightly bent, three metal claws from each fist, fierce scowl.",
+    "setting": "A snowy forest.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/James_Howlett_(Earth-616)"
+    ]
+  }
 ]

@@ -132,9 +132,9 @@ for p in sorted(glob.glob('content/characters/*/*.json')):
 HERO_STYLE = ('Original hand-painted comic-book illustration with cinematic lighting. The hero fills the frame as one '
               'clear subject: razor-sharp focus, crisp clean linework, richly detailed costume and face, strong rim '
               'light on the figure, centred full-body composition. The background is a simple place seen through '
-              'heavy depth-of-field blur, dim, muted and low in contrast so the character stands out.')
-FEMALE = ('An adult woman with a fit, toned athletic hourglass figure, graceful and glamorous, confident expression, '
-          'wearing her canonical form-fitting costume, with tight leggings where her costume covers the legs.')
+              'heavy depth-of-field blur, dim, muted and low in contrast so the character stands out. Correct anatomy: exactly two arms and two hands, each hand holds at most one object, any other weapon rests sheathed on the back or belt.')
+FEMALE = ('An adult woman with a fit, toned athletic hourglass figure, elegant, classy and glamorous with a poised confident look, perfect curves, '
+          'wearing her canonical form-fitting costume in sleek skin-tight fabric, with tight leggings where her costume covers the legs.')
 HERO_FILES = sorted(glob.glob('content/image-iconography/heroes-*.json')) + sorted(glob.glob('content/image-iconography/raj-comics-new.json'))
 for f in HERO_FILES:
     for i in json.load(open(f)):

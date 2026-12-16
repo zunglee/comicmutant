@@ -1,761 +1,760 @@
 [
- {
-  "slug": "anthony",
-  "gender": "m",
-  "adult": true,
-  "subject": "Anthony, the undead avenger in a long dark coat with a black crow on his shoulder, hand wreathed in cold blue fire.",
-  "look": "A lean, tall man with a pale, deathly face, dark swept-back hair and sunken shadowed eyes. He wears a long black duster coat over dark shirt and trousers with heavy black boots, a stormy gothic musician-turned-ghost look. A black crow named Prince perches on his shoulder. Pale blue-white flame flickers around one raised hand.",
-  "must": [
-   "long black coat",
-   "pale ghostly face",
-   "black crow on shoulder",
-   "cold blue-white fire in hand",
-   "dark swept-back hair",
-   "heavy black boots"
-  ],
-  "avoid": [
-   "bright colours",
-   "cape",
-   "spandex",
-   "gun",
-   "skeleton face"
-  ],
-  "pose": "Standing in a stiff wind with coat flaring, one hand raised and burning with pale blue fire, the crow on the other shoulder.",
-  "setting": "A moonlit graveyard under storm clouds with lightning.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Raj_Comics"
-  ]
- },
- {
-  "slug": "ashwaraj",
-  "gender": "m",
-  "adult": true,
-  "subject": "Ashwaraj, the horse-bodied warrior prince, rearing with sword and shield raised.",
-  "look": "A centaur-like prince: a muscular human torso joins the shoulders of a powerful white horse body with four hooves and a flowing tail. He has long dark hair, a strong jaw and a golden-bronze armoured chest piece with arm guards and a headband or crown. In one hand he holds a straight sword and in the other a round shield. The horse half is clean white or pale with a gold-trimmed saddle cloth.",
-  "must": [
-   "human torso on horse body",
-   "four hooves",
-   "straight sword",
-   "round shield",
-   "golden armour and arm guards",
-   "long dark hair"
-  ],
-  "avoid": [
-   "two-legged human",
-   "unicorn horn",
-   "wings",
-   "modern clothes"
-  ],
-  "pose": "Rearing on hind legs with sword lifted high and shield forward.",
-  "setting": "A sunlit open plain with distant royal palace towers.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Raj_Comics"
-  ]
- },
- {
-  "slug": "atharva",
-  "gender": "m",
-  "adult": true,
-  "subject": "Atharva, the armoured warrior of the Origin graphic novel, sword drawn in a wide fighting stance.",
-  "look": "A powerfully built warrior with long dark hair, a short beard and intense dark eyes. He wears dark leather and metal plate armour with a bare-forearm look, shoulder guards, a wrapped cloth sash in deep red and a heavy belt. He carries a broad sword with a curved edge and has battle scars on his skin. The palette is charcoal, steel grey and burnt red with touches of old gold.",
-  "must": [
-   "long dark hair",
-   "short beard",
-   "dark layered armour",
-   "red cloth sash",
-   "broad sword",
-   "battle scars"
-  ],
-  "avoid": [
-   "modern jersey",
-   "cricket bat",
-   "cartoon proportions",
-   "bright cape"
-  ],
-  "pose": "Low wide stance, sword pointed forward, other fist clenched at the hip.",
-  "setting": "A rocky ancient battlefield at dusk with smoke.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Raj_Comics"
-  ]
- },
- {
-  "slug": "bahadur",
-  "gender": "m",
-  "adult": false,
-  "subject": "Bahadur, the teenage crime-fighter, standing with fists ready in a saffron kurta and jeans.",
-  "look": "A lean, athletic teenage boy with long black hair that reaches the neck, dark eyes and a determined, open face. He wears a saffron-orange kurta with rolled sleeves over blue jeans and simple sandals or sneakers. He is unmasked and wears no cape. The look is plain, everyday Indian youth wear rather than a hero suit.",
-  "must": [
-   "saffron kurta",
-   "blue jeans",
-   "long black hair",
-   "unmasked face",
-   "athletic teen build",
-   "bare simple footwear"
-  ],
-  "avoid": [
-   "cape",
-   "mask",
-   "muscle-bound adult body",
-   "pink t-shirt",
-   "weapons"
-  ],
-  "pose": "Feet apart, fists raised in a ready boxing guard, chin up.",
-  "setting": "A dusty village road edged with scrub hills.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Bahadur_(comics)"
-  ]
- },
- {
-  "slug": "bheriya",
-  "gender": "m",
-  "adult": true,
-  "subject": "Bheriya, the wolf-man guardian, crouched with claws out and head raised in a howl.",
-  "look": "A tall, muscular wolf-headed man with thick grey-brown fur over his body, a long snout, sharp white fangs, pointed ears and bright amber eyes. He is human in stance and proportion, with clawed hands and feet. He wears little: a simple dark leather waist wrap, cloth wrist bands and perhaps a pendant. The fur is darker on the back and lighter on the chest.",
-  "must": [
-   "wolf head with long snout",
-   "grey-brown fur",
-   "amber eyes",
-   "sharp claws",
-   "leather waist wrap",
-   "upright human build"
-  ],
-  "avoid": [
-   "dog face",
-   "full costume",
-   "tail-less cartoon wolf",
-   "armour"
-  ],
-  "pose": "Leaning forward with claws spread, mouth open mid-howl.",
-  "setting": "A misty jungle clearing at night under a full moon.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Raj_Comics"
-  ]
- },
- {
-  "slug": "bhokal",
-  "gender": "m",
-  "adult": true,
-  "subject": "Bhokal, the winged fairyland prince, hovering with sword and shield.",
-  "look": "A strong, handsome young warrior with long golden or light brown hair, a clean face and bright eyes. Large white feathered wings spread from his back. He wears a fantasy-style tunic or bare chest with golden shoulder guards, bracers and a short skirt-like kilt with sandals or boots. He carries a straight sword in one hand and a round shield in the other, both in gold and silver.",
-  "must": [
-   "large white feathered wings",
-   "long light hair",
-   "sword and shield",
-   "golden bracers and shoulder guards",
-   "fantasy kilt",
-   "clean-shaven face"
-  ],
-  "avoid": [
-   "bat wings",
-   "dark armour",
-   "modern clothes",
-   "gun"
-  ],
-  "pose": "Hovering mid-air with wings wide, sword thrust forward, shield held across the body.",
-  "setting": "Bright clouds above a fairyland of floating hills.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Raj_Comics"
-  ]
- },
- {
-  "slug": "celsius",
-  "gender": "f",
-  "adult": true,
-  "subject": "Celsius, the fire-and-ice heroine, with flame in her left hand and frost in her right.",
-  "look": "A slim, athletic woman of South Asian look with dark brown skin, long black hair and dark eyes. Her costume is a snug, colourful superhero outfit with Indian touches such as a bare midriff or sash. Fire glows around her left hand and icy blue frost around her right. Her skin-toned form is modelled on Indian photographs, so keep her face and features clearly South Asian.",
-  "must": [
-   "fire in left hand",
-   "ice in right hand",
-   "long black hair",
-   "South Asian features",
-   "snug hero outfit with sash",
-   "orange and icy blue glows"
-  ],
-  "avoid": [
-   "white skin",
-   "western styling",
-   "cape",
-   "helmet"
-  ],
-  "pose": "Arms spread wide, left hand burning orange, right hand crackling with blue ice.",
-  "setting": "A mountain temple courtyard at sunrise.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Celsius_(comics)"
-  ]
- },
- {
-  "slug": "chacha-chaudhary",
-  "gender": "m",
-  "adult": true,
-  "subject": "Chacha Chaudhary, the wise elderly man with the red turban, tapping his head with a smile.",
-  "look": "A short, round-faced elderly man with a large red turban, a thick white drooping moustache and bushy white eyebrows. He wears a plain light kurta with a dark waistcoat, a dhoti, and slippers. He carries a long wooden walking stick and a pocket watch on a chain. His eyes are small and twinkling, his expression kindly and sharp.",
-  "must": [
-   "large red turban",
-   "big white moustache",
-   "dark waistcoat over kurta",
-   "wooden stick",
-   "pocket watch",
-   "kind twinkling eyes"
-  ],
-  "avoid": [
-   "muscles",
-   "mask",
-   "modern clothes",
-   "young face",
-   "beard instead of moustache"
-  ],
-  "pose": "Standing relaxed, one finger tapping his temple, the other hand on his stick.",
-  "setting": "A busy Indian neighbourhood lane with shopfronts.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Chacha_Chaudhary"
-  ]
- },
- {
-  "slug": "chakra-the-invincible",
-  "gender": "m",
-  "adult": false,
-  "subject": "Chakra, the teenage hero in his glowing blue suit, fists radiant.",
-  "look": "A teenage boy in a sleek, armoured blue suit with a full helmet and visor. Small glowing rings in chakra colours run along the spine and torso, from red at the base to violet at the crown. The suit has panelled armour pieces at the shoulders, forearms and shins, and black gloves and boots. The glows light the surroundings softly.",
-  "must": [
-   "blue armoured suit",
-   "glowing chakra rings",
-   "full helmet with visor",
-   "panelled shoulder armour",
-   "rainbow glow along the spine",
-   "gloves and boots"
-  ],
-  "avoid": [
-   "cape",
-   "red suit",
-   "bare face",
-   "adult proportions"
-  ],
-  "pose": "Fists glowing, knees slightly bent, ready to leap.",
-  "setting": "A rooftop in a night-time Mumbai skyline.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Chakra_the_Invincible"
-  ]
- },
- {
-  "slug": "devi-virgin-comics",
-  "gender": "f",
-  "adult": true,
-  "subject": "Devi, the warrior goddess, with sword in hand and a tiger by her side.",
-  "look": "A tall, athletic woman with long dark hair, strong features and a calm, fierce stare. She wears a warrior outfit in rich red and gold with ornate jewellery, arm bands and a decorated top and skirt. She carries a curved sword and is often shown with a tiger. A faint glow or halo shows her divine power.",
-  "must": [
-   "long dark hair",
-   "red and gold outfit",
-   "ornate arm bands",
-   "curved sword",
-   "tiger companion",
-   "halo glow"
-  ],
-  "avoid": [
-   "western armour",
-   "ten arms",
-   "blue skin",
-   "modern clothes"
-  ],
-  "pose": "Standing tall, sword lifted to one side, tiger at her feet.",
-  "setting": "A stone temple stair with flames in the background.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Devi_(comics)"
-  ]
- },
- {
-  "slug": "doga",
-  "gender": "m",
-  "adult": true,
-  "subject": "Doga, the masked vigilante in a dog-head mask, crouched in the shadows.",
-  "look": "A broad, muscular man with a full dog-head mask, with pointed ears, a short snout and eye holes, in dark grey and black. He wears a dark sleeveless top or vest with leather straps, dark trousers and heavy boots. His arms are bare and powerful with wrapped wrists. He is menacing and street-hard, not heroic-bright.",
-  "must": [
-   "dog-head mask with pointed ears",
-   "muscular bare arms",
-   "dark vest with straps",
-   "heavy boots",
-   "grey and black palette",
-   "no cape"
-  ],
-  "avoid": [
-   "wolf head",
-   "bright colours",
-   "cape",
-   "superhero logo",
-   "full dog body"
-  ],
-  "pose": "Crouching on a ledge with a clenched fist on the knee, head lowered.",
-  "setting": "A rainy alley or sewer mouth in a dark city.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Raj_Comics"
-  ]
- },
- {
-  "slug": "grand-master-robo",
-  "gender": "m",
-  "adult": true,
-  "subject": "Grand Master Robo, the half-machine crime lord, looming with a cold stare.",
-  "look": "A tall, heavy villain with a face that is half human and half metal, a glowing red eye lens and a hard steel jaw. His body is covered in dark grey and silver armour plates with a broad cape or high collar in black. One arm is a mechanical limb with fingers of steel. He looks cruel and commanding.",
-  "must": [
-   "half-metal face",
-   "glowing red eye",
-   "dark armour plates",
-   "black high collar or cape",
-   "mechanical arm",
-   "imposing height"
-  ],
-  "avoid": [
-   "friendly smile",
-   "bright colours",
-   "small size",
-   "full robot face"
-  ],
-  "pose": "Standing with arms folded and chin lowered, looking down coldly.",
-  "setting": "A control room with banks of red-lit screens.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Raj_Comics"
-  ]
- },
- {
-  "slug": "inspector-steel",
-  "gender": "m",
-  "adult": true,
-  "subject": "Inspector Steel, the steel-bodied cyborg cop, aiming his big gun.",
-  "look": "A seven-foot cyborg with a polished silver-steel body of armour plates, a humanoid face with a visor-like eye strip and a broad chest. He carries a large automatic gun and wears a police-style belt and badge. He stands taller and wider than any human, with piston-like joints. Blue lights glow at the visor and chest.",
-  "must": [
-   "silver steel body",
-   "visor eye strip",
-   "huge gun",
-   "police badge",
-   "blue glow lights",
-   "very tall frame"
-  ],
-  "avoid": [
-   "human skin",
-   "leather clothes",
-   "cape",
-   "small build"
-  ],
-  "pose": "Planted wide with his big gun levelled at the viewer.",
-  "setting": "A night street in a big city with police lights.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Inspector_Steel"
-  ]
- },
- {
-  "slug": "karima-shapandar",
-  "gender": "f",
-  "adult": true,
-  "subject": "Karima Shapandar as Omega Sentinel, armoured and weapon-ready.",
-  "look": "A tall woman with South Asian features, dark skin and dark hair, partly encased in sleek metal Sentinel armour. Her suit is purple and silver with sharp, shaped plates and glowing joints. Electrostatic poles show on her forearms. Her eyes may glow faintly.",
-  "must": [
-   "South Asian features",
-   "purple and silver armour",
-   "glowing joints",
-   "forearm electrostatic poles",
-   "dark hair",
-   "tall frame"
-  ],
-  "avoid": [
-   "white skin",
-   "bulky robot face",
-   "cape",
-   "gun"
-  ],
-  "pose": "Arms out with forearm poles crackling, body angled forward.",
-  "setting": "A ruined city street at night.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Karima_Shapandar"
-  ]
- },
- {
-  "slug": "kilvish",
-  "gender": "m",
-  "adult": true,
-  "subject": "Tamraj Kilvish, the ancient dark lord, laughing in front of his throne.",
-  "look": "A tall menacing figure with a pale, hard-featured face, dark swept-back hair and a pointed beard, cold black eyes and a wicked grin. He wears long black robes with a high collar, dark metal jewellery and a heavy medallion. His hands are clawed and his stare is cruel. In later scenes his face turns wolf-like.",
-  "must": [
-   "black robes",
-   "high collar",
-   "pointed beard",
-   "cold black eyes",
-   "wicked grin",
-   "heavy medallion"
-  ],
-  "avoid": [
-   "friendly smile",
-   "bright colours",
-   "armour",
-   "modern suit"
-  ],
-  "pose": "Arms spread wide in a booming laugh, head tilted back.",
-  "setting": "A dark cave throne room lit with green flames.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Shaktimaan"
-  ]
- },
- {
-  "slug": "nagraj",
-  "gender": "m",
-  "adult": true,
-  "subject": "Nagraj, the snake king, bare-chested and hissing with fangs bared.",
-  "look": "A tall, heavily muscled man with bright green skin, short black hair and slit snake-like eyes. His chest shows a raised cobra or scale motif, and he wears dark trunks with a cobra buckle, bracers and boots. Small snakes coil around his arms. His fangs show when he grins.",
-  "must": [
-   "green skin",
-   "snake eyes",
-   "cobra motif",
-   "cobra buckle belt",
-   "coiling snakes",
-   "muscular build"
-  ],
-  "avoid": [
-   "blue skin",
-   "cape",
-   "full-face mask",
-   "reptile head"
-  ],
-  "pose": "One arm raised with a cobra coiled around it, fangs bared.",
-  "setting": "A moonlit jungle with ancient temple ruins.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Nagraj"
-  ]
- },
- {
-  "slug": "parmanu",
-  "gender": "m",
-  "adult": true,
-  "subject": "Parmanu, the atomic hero, flying with fists glowing.",
-  "look": "A strong young man in a bright yellow full-body suit with red trim, a head-covering cowl with eye openings and an atom emblem on the chest. His belt holds a control button and gadgets. He wears red gloves and boots. His mouth and jaw show below the cowl.",
-  "must": [
-   "bright yellow suit",
-   "atom emblem on chest",
-   "belt with gadget button",
-   "red gloves and boots",
-   "cowl with eye openings",
-   "glowing fists"
-  ],
-  "avoid": [
-   "cape",
-   "dark suit",
-   "goggles",
-   "gun"
-  ],
-  "pose": "Flying forward with one fist outstretched and a glowing atomic aura.",
-  "setting": "A sky over a skyscraper skyline.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Parmanu_(comics)"
-  ]
- },
- {
-  "slug": "pavitr-prabhakar",
-  "gender": "m",
-  "adult": false,
-  "subject": "Pavitr Prabhakar as Indian Spider-Man, crouching on a ledge.",
-  "look": "A slim, agile teen in a red-and-blue web-patterned Spider-Man suit with a full mask and large white eye lenses. Over the suit he wears a dhoti-style wrap at the waist, a nod to his village background. Web lines run across the red parts, and a spider emblem sits on the chest. He wears boots or bare lower legs wrapped in cloth.",
-  "must": [
-   "full red mask with white lenses",
-   "web-line pattern",
-   "dhoti-style waist wrap",
-   "spider emblem",
-   "blue and red palette",
-   "teen build"
-  ],
-  "avoid": [
-   "adult bulky body",
-   "black suit",
-   "western baggy jeans",
-   "no mask"
-  ],
-  "pose": "Crouched low on a ledge with one hand shooting a web.",
-  "setting": "Mumbai rooftops with a hazy sunset.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Pavitr_Prabhakar"
-  ]
- },
- {
-  "slug": "shakti-raj-comics",
-  "gender": "f",
-  "adult": true,
-  "subject": "Shakti, the blue-skinned heroine, glowing with divine power.",
-  "look": "A tall, strong woman with blue skin, long black flowing hair, sharp eyes and a fierce expression. She wears a red and gold warrior outfit with jewellery and bracers. A mystic glow surrounds her. Her bearing is regal and powerful.",
-  "must": [
-   "blue skin",
-   "long black hair",
-   "red and gold outfit",
-   "golden jewellery",
-   "fierce eyes",
-   "mystic glow"
-  ],
-  "avoid": [
-   "green skin",
-   "western armour",
-   "cape",
-   "many arms"
-  ],
-  "pose": "Standing with one palm forward, energy gathering.",
-  "setting": "A temple courtyard lit by fire.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Raj_Comics"
-  ]
- },
- {
-  "slug": "shaktimaan",
-  "gender": "m",
-  "adult": true,
-  "subject": "Shaktimaan from the Doordarshan series, one arm raised in the spin-to-fly pose.",
-  "look": "A well-built man with shoulder-length black hair, a calm face and a strong jaw. He wears a red superhero suit with gold trim, a gold sunburst emblem on the chest, gold wristbands and boots. His outfit is bright and simple, with no mask. His hair is loose and wavy.",
-  "must": [
-   "red suit",
-   "gold trim",
-   "gold sunburst chest emblem",
-   "shoulder-length hair",
-   "gold wristbands",
-   "no mask"
-  ],
-  "avoid": [
-   "cape",
-   "mask",
-   "blue suit",
-   "spiky hair"
-  ],
-  "pose": "One arm stretched upward and one fist at the hip, as if about to fly.",
-  "setting": "A sunny city with blue sky.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Shaktimaan",
-   "https://www.india.com/entertainment/mukesh-khannas-iconic-shaktimaan-costume-copied-from-this-wwe-wrestler-shocking-truth-you-need-to-know-7781373/"
-  ]
- },
- {
-  "slug": "solstice",
-  "gender": "f",
-  "adult": false,
-  "subject": "Solstice, the teen light-wielder, radiant in a golden costume of light.",
-  "look": "A teenage girl with long dark hair, brown skin and bright eyes. Her costume is made of solid golden light, a snug top and trousers glowing at the edges. Soft light spills around her hands. Her face is cheerful and curious.",
-  "must": [
-   "golden light costume",
-   "long dark hair",
-   "glowing hands",
-   "teenage build",
-   "bright eyes",
-   "warm cheerful face"
-  ],
-  "avoid": [
-   "black smoky look",
-   "armour",
-   "adult proportions",
-   "cape"
-  ],
-  "pose": "Both hands open, golden light streaming out.",
-  "setting": "A museum hall with a golden glow.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Solstice_(comics)"
-  ]
- },
- {
-  "slug": "super-commando-dhruva",
-  "gender": "m",
-  "adult": true,
-  "subject": "Super Commando Dhruva, hero in yellow over blue, hands on hips.",
-  "look": "A fit man with black hair that sits like a neat helmet, dark eyes and a determined face. He wears a yellow leotard-style top over a sky-blue full bodysuit, a collar with buttons and a belt with a star-shaped buckle. Brown boots and metallic wrist bracelets complete the look. He has no mask or cape.",
-  "must": [
-   "yellow top over sky-blue suit",
-   "star belt buckle",
-   "brown boots",
-   "metal wrist bracelets",
-   "helmet-like black hair",
-   "no mask or cape"
-  ],
-  "avoid": [
-   "cape",
-   "mask",
-   "gloves",
-   "dark suit"
-  ],
-  "pose": "Hands on hips and chin up, a confident stance.",
-  "setting": "A city rooftop with a motorcycle behind.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Super_Commando_Dhruva"
-  ]
- },
- {
-  "slug": "super-indian",
-  "gender": "m",
-  "adult": true,
-  "subject": "Super Indian, the cloned hero, tricolour trim, striding forward.",
-  "look": "A tall athletic man with short black hair and stern eyes. He wears a close-fitting suit with saffron, white and green panels across the chest and arms. He has dark gloves and boots. The look is clean and patriotic with simple lines.",
-  "must": [
-   "saffron white and green panels",
-   "short black hair",
-   "close-fitting suit",
-   "dark gloves and boots",
-   "stern face",
-   "athletic build"
-  ],
-  "avoid": [
-   "cape",
-   "US flag colours",
-   "helmet",
-   "bulky armour"
-  ],
-  "pose": "Striding forward with a clenched fist.",
-  "setting": "A future city with a flag over it.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Raj_Comics"
-  ]
- },
- {
-  "slug": "supremo",
-  "gender": "m",
-  "adult": true,
-  "subject": "Supremo, the gadget-wielding hero in goggles and a wrap, hands ready.",
-  "look": "A muscular man in a skin-tight costume with a waist wrap like those worn by western-coast fishermen. He wears large welding-style goggles and a chakra pendant around his neck. His build is strong, with bare hands and boots. The costume is plain with no cape.",
-  "must": [
-   "welding-style goggles",
-   "skin-tight costume",
-   "fisherman-style waist wrap",
-   "chakra pendant",
-   "muscular build",
-   "no cape"
-  ],
-  "avoid": [
-   "mask",
-   "cape",
-   "gun",
-   "armour"
-  ],
-  "pose": "Hands out in a wrestler-like ready stance.",
-  "setting": "A seaside cliff with fishing boats.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Supremo_(comics)"
-  ]
- },
- {
-  "slug": "the-sadhu",
-  "gender": "m",
-  "adult": true,
-  "subject": "The Sadhu, the ash-covered mystic warrior, gaze burning.",
-  "look": "A lean, muscular man with long matted hair, a beard and intense eyes. His bare chest is smeared with ash and marked with sacred paint. He wears a saffron loincloth with a sash and prayer beads. His hands are open and glowing with power.",
-  "must": [
-   "matted long hair",
-   "beard",
-   "ash-smeared chest",
-   "saffron loincloth",
-   "prayer beads",
-   "glowing hands"
-  ],
-  "avoid": [
-   "military uniform",
-   "gun",
-   "clean shave",
-   "cape"
-  ],
-  "pose": "Standing with open palms, power glowing between them.",
-  "setting": "A riverbank at dawn with smoke.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/The_Sadhu_(comics)"
-  ]
- },
- {
-  "slug": "thunderbird-neal-shaara",
-  "gender": "m",
-  "adult": true,
-  "subject": "Thunderbird, the solar-plasma mutant, glowing and rising into the air.",
-  "look": "A slim man with South Asian features, short black hair and dark eyes. He wears a dark X-Men-style uniform with orange-yellow accents. When he uses his power his body glows with bright orange-white plasma. He flies with plasma flaring from his hands.",
-  "must": [
-   "South Asian features",
-   "short black hair",
-   "dark uniform",
-   "orange-yellow accents",
-   "plasma glow",
-   "flying pose"
-  ],
-  "avoid": [
-   "blue skin",
-   "feather headdress",
-   "cape",
-   "heavy armour"
-  ],
-  "pose": "Rising upward with plasma bursting from both hands.",
-  "setting": "A bright sky above a city.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Thunderbird_(Neal_Shaara)"
-  ]
- },
- {
-  "slug": "timeslip",
-  "gender": "f",
-  "adult": false,
-  "subject": "Timeslip, the time-bending teen, with a watch-like pose.",
-  "look": "A teenage girl with dark brown skin, long dark hair and bright eyes. She wears a snug blue and white costume with clock-style details. A faint glow of time energy sparks around her hands. She looks eager and determined.",
-  "must": [
-   "South Asian features",
-   "long dark hair",
-   "blue and white costume",
-   "clock details",
-   "time-energy sparks",
-   "teen build"
-  ],
-  "avoid": [
-   "adult body",
-   "cape",
-   "heavy armour",
-   "helmet"
-  ],
-  "pose": "One hand outstretched with time sparks, other on hip.",
-  "setting": "A rooftop under a swirling sky.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Timeslip_(comics)"
-  ]
- },
- {
-  "slug": "tiranga",
-  "gender": "m",
-  "adult": true,
-  "subject": "Tiranga, the tricolour hero with a shield.",
-  "look": "A strong man with a mask over the eyes and a costume split in saffron, white and green. He carries a round tricolour shield. His boots and gloves are white or green. His look is clean and patriotic.",
-  "must": [
-   "saffron white green costume",
-   "round tricolour shield",
-   "eye mask",
-   "gloves and boots",
-   "strong build",
-   "clean lines"
-  ],
-  "avoid": [
-   "cape",
-   "US flag stars",
-   "helmet",
-   "gun"
-  ],
-  "pose": "Shield held forward and fist back.",
-  "setting": "A city square with a flag.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Raj_Comics"
-  ]
- },
- {
-  "slug": "trinary",
-  "gender": "f",
-  "adult": true,
-  "subject": "Trinary, the tech-hacking mutant, with glowing screens around her.",
-  "look": "A young South Asian woman with black hair and dark eyes. She wears a sleek tech-style outfit with a jacket. Digital light and screens float around her hands. Her expression is clever and determined.",
-  "must": [
-   "South Asian features",
-   "black hair",
-   "tech jacket",
-   "floating screens",
-   "glowing hands",
-   "determined face"
-  ],
-  "avoid": [
-   "armour",
-   "cape",
-   "western look",
-   "gun"
-  ],
-  "pose": "Arms spread with screens orbiting her.",
-  "setting": "A server room with blue light.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/Trinary_(comics)"
-  ]
- }
+  {
+    "slug": "anthony",
+    "gender": "m",
+    "adult": true,
+    "subject": "Anthony, the undead avenger in a long dark coat with a black crow on his shoulder, hand wreathed in cold blue fire.",
+    "look": "A lean, tall man with a pale, deathly face, dark swept-back hair and sunken shadowed eyes. He wears a long black duster coat over dark shirt and trousers with heavy black boots, a stormy gothic musician-turned-ghost look. A black crow named Prince perches on his shoulder. Pale blue-white flame flickers around one raised hand.",
+    "must": [
+      "long black coat",
+      "pale ghostly face",
+      "black crow on shoulder",
+      "cold blue-white fire in hand",
+      "dark swept-back hair",
+      "heavy black boots"
+    ],
+    "avoid": [
+      "bright colours",
+      "cape",
+      "spandex",
+      "gun",
+      "skeleton face"
+    ],
+    "pose": "Standing in a stiff wind with coat flaring, one hand raised and burning with pale blue fire, the crow on the other shoulder.",
+    "setting": "A moonlit graveyard under storm clouds with lightning.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raj_Comics"
+    ]
+  },
+  {
+    "slug": "ashwaraj",
+    "gender": "m",
+    "adult": true,
+    "subject": "Ashwaraj, the horse-bodied warrior prince, rearing with sword and shield raised.",
+    "look": "A centaur-like prince: a muscular human torso joins the shoulders of a powerful white horse body with four hooves and a flowing tail. He has long dark hair, a strong jaw and a golden-bronze armoured chest piece with arm guards and a headband or crown. In one hand he holds a straight sword and in the other a round shield. The horse half is clean white or pale with a gold-trimmed saddle cloth.",
+    "must": [
+      "human torso on horse body",
+      "four hooves",
+      "straight sword",
+      "round shield",
+      "golden armour and arm guards",
+      "long dark hair"
+    ],
+    "avoid": [
+      "two-legged human",
+      "unicorn horn",
+      "wings",
+      "modern clothes"
+    ],
+    "pose": "Rearing on hind legs with sword lifted high and shield forward.",
+    "setting": "A sunlit open plain with distant royal palace towers.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raj_Comics"
+    ]
+  },
+  {
+    "slug": "atharva",
+    "gender": "m",
+    "adult": true,
+    "subject": "Atharva, the armoured warrior of the Origin graphic novel, sword drawn in a wide fighting stance.",
+    "look": "A powerfully built warrior with long dark hair, a short beard and intense dark eyes. He wears dark leather and metal plate armour with a bare-forearm look, shoulder guards, a wrapped cloth sash in deep red and a heavy belt. He carries a broad sword with a curved edge and has battle scars on his skin. The palette is charcoal, steel grey and burnt red with touches of old gold.",
+    "must": [
+      "long dark hair",
+      "short beard",
+      "dark layered armour",
+      "red cloth sash",
+      "broad sword",
+      "battle scars"
+    ],
+    "avoid": [
+      "modern jersey",
+      "cricket bat",
+      "cartoon proportions",
+      "bright cape"
+    ],
+    "pose": "Low wide stance, sword pointed forward, other fist clenched at the hip.",
+    "setting": "A rocky ancient battlefield at dusk with smoke.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raj_Comics"
+    ]
+  },
+  {
+    "slug": "bahadur",
+    "gender": "m",
+    "adult": false,
+    "subject": "Bahadur, the teenage crime-fighter, standing with fists ready in a saffron kurta and jeans.",
+    "look": "A lean, athletic teenage boy with long black hair that reaches the neck, dark eyes and a determined, open face. He wears a saffron-orange kurta with rolled sleeves over blue jeans and simple sandals or sneakers. He is unmasked and wears no cape. The look is plain, everyday Indian youth wear rather than a hero suit.",
+    "must": [
+      "saffron kurta",
+      "blue jeans",
+      "long black hair",
+      "unmasked face",
+      "athletic teen build",
+      "bare simple footwear"
+    ],
+    "avoid": [
+      "cape",
+      "mask",
+      "muscle-bound adult body",
+      "pink t-shirt",
+      "weapons"
+    ],
+    "pose": "Feet apart, fists raised in a ready boxing guard, chin up.",
+    "setting": "A dusty village road edged with scrub hills.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bahadur_(comics)"
+    ]
+  },
+  {
+    "slug": "bheriya",
+    "gender": "m",
+    "adult": true,
+    "subject": "Bheriya, the wolf-man guardian, crouched with claws out and head raised in a howl.",
+    "look": "A tall, muscular wolf-headed man with thick grey-brown fur over his body, a long snout, sharp white fangs, pointed ears and bright amber eyes. He is human in stance and proportion, with clawed hands and feet. He wears little: a simple dark leather waist wrap, cloth wrist bands and perhaps a pendant. The fur is darker on the back and lighter on the chest.",
+    "must": [
+      "wolf head with long snout",
+      "grey-brown fur",
+      "amber eyes",
+      "sharp claws",
+      "leather waist wrap",
+      "upright human build"
+    ],
+    "avoid": [
+      "dog face",
+      "full costume",
+      "tail-less cartoon wolf",
+      "armour"
+    ],
+    "pose": "Leaning forward with claws spread, mouth open mid-howl.",
+    "setting": "A misty jungle clearing at night under a full moon.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raj_Comics"
+    ]
+  },
+  {
+    "slug": "bhokal",
+    "gender": "m",
+    "adult": true,
+    "subject": "Bhokal, the winged fairyland prince, hovering with sword and shield.",
+    "look": "A strong, handsome young warrior with long golden or light brown hair, a clean face and bright eyes. Large white feathered wings spread from his back. He wears a fantasy-style tunic or bare chest with golden shoulder guards, bracers and a short skirt-like kilt with sandals or boots. He carries a straight sword in one hand and a round shield in the other, both in gold and silver.",
+    "must": [
+      "large white feathered wings",
+      "long light hair",
+      "sword and shield",
+      "golden bracers and shoulder guards",
+      "fantasy kilt",
+      "clean-shaven face"
+    ],
+    "avoid": [
+      "bat wings",
+      "dark armour",
+      "modern clothes",
+      "gun"
+    ],
+    "pose": "Hovering mid-air with wings wide, sword thrust forward, shield held across the body.",
+    "setting": "Bright clouds above a fairyland of floating hills.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raj_Comics"
+    ]
+  },
+  {
+    "slug": "celsius",
+    "gender": "f",
+    "adult": true,
+    "subject": "Celsius, the fire-and-ice heroine, with flame in her left hand and frost in her right.",
+    "look": "A slim, athletic woman of South Asian look with dark brown skin, long black hair and dark eyes. Her costume is a snug, colourful superhero outfit with Indian touches such as a bare midriff or sash. Fire glows around her left hand and icy blue frost around her right. Her skin-toned form is modelled on Indian photographs, so keep her face and features clearly South Asian.",
+    "must": [
+      "fire in left hand",
+      "ice in right hand",
+      "long black hair",
+      "South Asian features",
+      "snug hero outfit with sash",
+      "orange and icy blue glows"
+    ],
+    "avoid": [
+      "white skin",
+      "western styling",
+      "cape",
+      "helmet"
+    ],
+    "pose": "Arms spread wide, left hand burning orange, right hand crackling with blue ice.",
+    "setting": "A mountain temple courtyard at sunrise.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Celsius_(comics)"
+    ]
+  },
+  {
+    "slug": "chacha-chaudhary",
+    "gender": "m",
+    "adult": true,
+    "subject": "Chacha Chaudhary, the wise elderly man with the red turban, tapping his head with a smile.",
+    "look": "A short, round-faced elderly man with a large red turban, a thick white drooping moustache and bushy white eyebrows. He wears a plain light kurta with a dark waistcoat, a dhoti, and slippers. He carries a long wooden walking stick and a pocket watch on a chain. His eyes are small and twinkling, his expression kindly and sharp.",
+    "must": [
+      "large red turban",
+      "big white moustache",
+      "dark waistcoat over kurta",
+      "wooden stick",
+      "pocket watch",
+      "kind twinkling eyes"
+    ],
+    "avoid": [
+      "muscles",
+      "mask",
+      "modern clothes",
+      "young face",
+      "beard instead of moustache"
+    ],
+    "pose": "Standing relaxed, one finger tapping his temple, the other hand on his stick.",
+    "setting": "A busy Indian neighbourhood lane with shopfronts.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chacha_Chaudhary"
+    ]
+  },
+  {
+    "slug": "chakra-the-invincible",
+    "gender": "m",
+    "adult": false,
+    "subject": "Chakra, the teenage hero in his glowing blue suit, fists radiant.",
+    "look": "A teenage boy in a sleek, armoured blue suit with a full helmet and visor. Small glowing rings in chakra colours run along the spine and torso, from red at the base to violet at the crown. The suit has panelled armour pieces at the shoulders, forearms and shins, and black gloves and boots. The glows light the surroundings softly.",
+    "must": [
+      "blue armoured suit",
+      "glowing chakra rings",
+      "full helmet with visor",
+      "panelled shoulder armour",
+      "rainbow glow along the spine",
+      "gloves and boots"
+    ],
+    "avoid": [
+      "cape",
+      "red suit",
+      "bare face",
+      "adult proportions"
+    ],
+    "pose": "Fists glowing, knees slightly bent, ready to leap.",
+    "setting": "A rooftop in a night-time Mumbai skyline.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chakra_the_Invincible"
+    ]
+  },
+  {
+    "slug": "devi-virgin-comics",
+    "gender": "f",
+    "adult": true,
+    "subject": "Devi, the warrior goddess, with sword in hand and a tiger by her side.",
+    "look": "A tall, athletic woman with long dark hair, strong features and a calm, fierce stare. She wears a warrior outfit in rich red and gold with ornate jewellery, arm bands and a decorated top and skirt. She carries a curved sword and is often shown with a tiger. A faint glow or halo shows her divine power.",
+    "must": [
+      "long dark hair",
+      "red and gold outfit",
+      "ornate arm bands",
+      "curved sword",
+      "tiger companion",
+      "halo glow"
+    ],
+    "avoid": [
+      "western armour",
+      "ten arms",
+      "blue skin",
+      "modern clothes"
+    ],
+    "pose": "Standing tall, sword lifted to one side, tiger at her feet.",
+    "setting": "A stone temple stair with flames in the background.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Devi_(comics)"
+    ]
+  },
+  {
+    "slug": "doga",
+    "gender": "m",
+    "adult": true,
+    "subject": "Doga, the masked vigilante in a dog-head mask, crouched in the shadows.",
+    "look": "A broad, muscular man with a full dog-head mask, with pointed ears, a short snout and eye holes, in dark grey and black. He wears a dark sleeveless top or vest with leather straps, dark trousers and heavy boots. His arms are bare and powerful with wrapped wrists. He is menacing and street-hard, not heroic-bright.",
+    "must": [
+      "dog-head mask with pointed ears",
+      "muscular bare arms",
+      "dark vest with straps",
+      "heavy boots",
+      "grey and black palette",
+      "no cape"
+    ],
+    "avoid": [
+      "wolf head",
+      "bright colours",
+      "cape",
+      "superhero logo",
+      "full dog body"
+    ],
+    "pose": "Standing tall and upright, arms relaxed at his sides, broad-shouldered, menacing calm.",
+    "setting": "A rainy alley or sewer mouth in a dark city.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raj_Comics"
+    ]
+  },
+  {
+    "slug": "grand-master-robo",
+    "gender": "m",
+    "adult": true,
+    "subject": "Grand Master Robo, the half-machine crime lord, looming with a cold stare.",
+    "look": "A tall, heavy villain with a face that is half human and half metal, a glowing red eye lens and a hard steel jaw. His body is covered in dark grey and silver armour plates with a broad cape or high collar in black. One arm is a mechanical limb with fingers of steel. He looks cruel and commanding.",
+    "must": [
+      "half-metal face",
+      "glowing red eye",
+      "dark armour plates",
+      "black high collar or cape",
+      "mechanical arm",
+      "imposing height"
+    ],
+    "avoid": [
+      "friendly smile",
+      "bright colours",
+      "small size",
+      "full robot face"
+    ],
+    "pose": "Standing with arms folded and chin lowered, looking down coldly.",
+    "setting": "A control room with banks of red-lit screens.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raj_Comics"
+    ]
+  },
+  {
+    "slug": "inspector-steel",
+    "gender": "m",
+    "adult": true,
+    "subject": "Inspector Steel, the steel-bodied cyborg cop, aiming his big gun.",
+    "look": "A seven-foot cyborg with a polished silver-steel body of armour plates, a humanoid face with a visor-like eye strip and a broad chest. He carries a large automatic gun and wears a police-style belt and badge. He stands taller and wider than any human, with piston-like joints. Blue lights glow at the visor and chest.",
+    "must": [
+      "silver steel body",
+      "visor eye strip",
+      "huge gun",
+      "police badge",
+      "blue glow lights",
+      "very tall frame"
+    ],
+    "avoid": [
+      "human skin",
+      "leather clothes",
+      "cape",
+      "small build"
+    ],
+    "pose": "Planted wide with his big gun levelled at the viewer.",
+    "setting": "A night street in a big city with police lights.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Inspector_Steel"
+    ]
+  },
+  {
+    "slug": "karima-shapandar",
+    "gender": "f",
+    "adult": true,
+    "subject": "Karima Shapandar as Omega Sentinel, armoured and weapon-ready.",
+    "look": "A tall woman with South Asian features, dark skin and dark hair, partly encased in sleek metal Sentinel armour. Her suit is purple and silver with sharp, shaped plates and glowing joints. Electrostatic poles show on her forearms. Her eyes may glow faintly.",
+    "must": [
+      "South Asian features",
+      "purple and silver armour",
+      "glowing joints",
+      "forearm electrostatic poles",
+      "dark hair",
+      "tall frame"
+    ],
+    "avoid": [
+      "white skin",
+      "bulky robot face",
+      "cape",
+      "gun"
+    ],
+    "pose": "Arms out with forearm poles crackling, body angled forward.",
+    "setting": "A ruined city street at night.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Karima_Shapandar"
+    ]
+  },
+  {
+    "slug": "kilvish",
+    "gender": "m",
+    "adult": true,
+    "subject": "Tamraj Kilvish, the ancient dark lord, laughing in front of his throne.",
+    "look": "A tall menacing figure with a pale, hard-featured face, dark swept-back hair and a pointed beard, cold black eyes and a wicked grin. He wears long black robes with a high collar, dark metal jewellery and a heavy medallion. His hands are clawed and his stare is cruel. In later scenes his face turns wolf-like.",
+    "must": [
+      "black robes",
+      "high collar",
+      "pointed beard",
+      "cold black eyes",
+      "wicked grin",
+      "heavy medallion"
+    ],
+    "avoid": [
+      "friendly smile",
+      "bright colours",
+      "armour",
+      "modern suit"
+    ],
+    "pose": "Arms spread wide in a booming laugh, head tilted back.",
+    "setting": "A dark cave throne room lit with green flames.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shaktimaan"
+    ]
+  },
+  {
+    "slug": "nagraj",
+    "gender": "m",
+    "adult": true,
+    "subject": "Nagraj, the snake king, bare-chested and hissing with fangs bared.",
+    "look": "A tall, heavily muscled Indian man with warm tan brown skin all over his face, arms and torso, short black hair and dark eyes. He wears dark trunks with a gold cobra buckle, bracers and boots. A few small cobras coil around his arms. His fangs show when he grins.",
+    "must": [
+      "warm tan brown skin",
+      "gold cobra buckle",
+      "small cobras on his arms",
+      "dark trunks",
+      "bracers"
+    ],
+    "avoid": [
+      "blue skin",
+      "cape",
+      "full-face mask",
+      "reptile head"
+    ],
+    "pose": "Standing tall and upright, a cobra coiled around one arm, calm commanding look.",
+    "setting": "A moonlit jungle with ancient temple ruins.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nagraj"
+    ]
+  },
+  {
+    "slug": "parmanu",
+    "gender": "m",
+    "adult": true,
+    "subject": "Parmanu, the atomic hero, flying with fists glowing.",
+    "look": "A strong young man in a bright yellow full-body suit with red trim, a head-covering cowl with eye openings and an atom emblem on the chest. His belt holds a control button and gadgets. He wears red gloves and boots. His mouth and jaw show below the cowl.",
+    "must": [
+      "bright yellow suit",
+      "atom emblem on chest",
+      "belt with gadget button",
+      "red gloves and boots",
+      "cowl with eye openings",
+      "glowing fists"
+    ],
+    "avoid": [
+      "cape",
+      "dark suit",
+      "goggles",
+      "gun"
+    ],
+    "pose": "Flying forward with one fist outstretched and a glowing atomic aura.",
+    "setting": "A sky over a skyscraper skyline.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Parmanu_(comics)"
+    ]
+  },
+  {
+    "slug": "pavitr-prabhakar",
+    "gender": "m",
+    "adult": false,
+    "subject": "Pavitr Prabhakar as Indian Spider-Man, crouching on a ledge.",
+    "look": "A slim, agile teen in a red-and-blue web-patterned Spider-Man suit with a full mask and large white eye lenses. Over the suit he wears a dhoti-style wrap at the waist, a nod to his village background. Web lines run across the red parts, and a spider emblem sits on the chest. He wears boots or bare lower legs wrapped in cloth.",
+    "must": [
+      "full red mask with white lenses",
+      "web-line pattern",
+      "dhoti-style waist wrap",
+      "spider emblem",
+      "blue and red palette",
+      "teen build"
+    ],
+    "avoid": [
+      "adult bulky body",
+      "black suit",
+      "western baggy jeans",
+      "no mask"
+    ],
+    "pose": "Crouched low on a ledge with one hand shooting a web.",
+    "setting": "Mumbai rooftops with a hazy sunset.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pavitr_Prabhakar"
+    ]
+  },
+  {
+    "slug": "shakti-raj-comics",
+    "gender": "f",
+    "adult": true,
+    "subject": "Shakti, the blue-skinned heroine, glowing with divine power.",
+    "look": "A tall, strong woman with blue skin, long black flowing hair, sharp eyes and a fierce expression. She wears a red and gold warrior outfit with jewellery and bracers. A mystic glow surrounds her. Her bearing is regal and powerful.",
+    "must": [
+      "blue skin",
+      "long black hair",
+      "red and gold outfit",
+      "golden jewellery",
+      "fierce eyes",
+      "mystic glow"
+    ],
+    "avoid": [
+      "green skin",
+      "western armour",
+      "cape",
+      "many arms"
+    ],
+    "pose": "Standing with one palm forward, energy gathering.",
+    "setting": "A temple courtyard lit by fire.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raj_Comics"
+    ]
+  },
+  {
+    "slug": "shaktimaan",
+    "gender": "m",
+    "adult": true,
+    "subject": "Shaktimaan from the Doordarshan series, one arm raised in the spin-to-fly pose.",
+    "look": "A well-built man with shoulder-length black hair, a calm face and a strong jaw. He wears a red superhero suit with gold trim, a gold sunburst emblem on the chest, gold wristbands and boots. His outfit is bright and simple, with no mask. His hair is loose and wavy.",
+    "must": [
+      "red suit",
+      "gold trim",
+      "gold sunburst chest emblem",
+      "shoulder-length hair",
+      "gold wristbands",
+      "no mask"
+    ],
+    "avoid": [
+      "cape",
+      "mask",
+      "blue suit",
+      "spiky hair"
+    ],
+    "pose": "One arm stretched upward and one fist at the hip, as if about to fly.",
+    "setting": "A sunny city with blue sky.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shaktimaan",
+      "https://www.india.com/entertainment/mukesh-khannas-iconic-shaktimaan-costume-copied-from-this-wwe-wrestler-shocking-truth-you-need-to-know-7781373/"
+    ]
+  },
+  {
+    "slug": "solstice",
+    "gender": "f",
+    "adult": false,
+    "subject": "Solstice, the teen light-wielder, radiant in a golden costume of light.",
+    "look": "A teenage girl with long dark hair, brown skin and bright eyes. Her costume is made of solid golden light, a snug top and trousers glowing at the edges. Soft light spills around her hands. Her face is cheerful and curious.",
+    "must": [
+      "golden light costume",
+      "long dark hair",
+      "glowing hands",
+      "teenage build",
+      "bright eyes",
+      "warm cheerful face"
+    ],
+    "avoid": [
+      "black smoky look",
+      "armour",
+      "adult proportions",
+      "cape"
+    ],
+    "pose": "Both hands open, golden light streaming out.",
+    "setting": "A museum hall with a golden glow.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Solstice_(comics)"
+    ]
+  },
+  {
+    "slug": "super-commando-dhruva",
+    "gender": "m",
+    "adult": true,
+    "subject": "Super Commando Dhruva, hero in yellow over blue, hands on hips.",
+    "look": "A fit man with black hair that sits like a neat helmet, dark eyes and a determined face. He wears a yellow leotard-style top over a sky-blue full bodysuit, a collar with buttons and a belt with a star-shaped buckle. Brown boots and metallic wrist bracelets complete the look. He has no mask or cape.",
+    "must": [
+      "yellow top over sky-blue suit",
+      "star belt buckle",
+      "brown boots",
+      "metal wrist bracelets",
+      "helmet-like black hair",
+      "no mask or cape"
+    ],
+    "avoid": [
+      "cape",
+      "mask",
+      "gloves",
+      "dark suit"
+    ],
+    "pose": "Hands on hips and chin up, a confident stance.",
+    "setting": "A city rooftop with a motorcycle behind.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Super_Commando_Dhruva"
+    ]
+  },
+  {
+    "slug": "super-indian",
+    "gender": "m",
+    "adult": true,
+    "subject": "Super Indian, the cloned hero, tricolour trim, striding forward.",
+    "look": "A tall athletic man with short black hair and stern eyes. He wears a close-fitting suit with saffron, white and green panels across the chest and arms. He has dark gloves and boots. The look is clean and patriotic with simple lines.",
+    "must": [
+      "saffron white and green panels",
+      "short black hair",
+      "close-fitting suit",
+      "dark gloves and boots",
+      "stern face",
+      "athletic build"
+    ],
+    "avoid": [
+      "cape",
+      "US flag colours",
+      "helmet",
+      "bulky armour"
+    ],
+    "pose": "Striding forward with a clenched fist.",
+    "setting": "A future city with a flag over it.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raj_Comics"
+    ]
+  },
+  {
+    "slug": "supremo",
+    "gender": "m",
+    "adult": true,
+    "subject": "Supremo, the gadget-wielding hero in goggles and a wrap, hands ready.",
+    "look": "A muscular man in a skin-tight costume with a waist wrap like those worn by western-coast fishermen. He wears large welding-style goggles and a chakra pendant around his neck. His build is strong, with bare hands and boots. The costume is plain with no cape.",
+    "must": [
+      "welding-style goggles",
+      "skin-tight costume",
+      "fisherman-style waist wrap",
+      "chakra pendant",
+      "muscular build",
+      "no cape"
+    ],
+    "avoid": [
+      "mask",
+      "cape",
+      "gun",
+      "armour"
+    ],
+    "pose": "Hands out in a wrestler-like ready stance.",
+    "setting": "A seaside cliff with fishing boats.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Supremo_(comics)"
+    ]
+  },
+  {
+    "slug": "the-sadhu",
+    "gender": "m",
+    "adult": true,
+    "subject": "The Sadhu, the ash-covered mystic warrior, gaze burning.",
+    "look": "A lean, muscular man with long matted hair, a beard and intense eyes. His bare chest is smeared with ash and marked with sacred paint. He wears a saffron loincloth with a sash and prayer beads. His hands are open and glowing with power.",
+    "must": [
+      "matted long hair",
+      "beard",
+      "ash-smeared chest",
+      "saffron loincloth",
+      "prayer beads",
+      "glowing hands"
+    ],
+    "avoid": [
+      "military uniform",
+      "gun",
+      "clean shave",
+      "cape"
+    ],
+    "pose": "Standing with open palms, power glowing between them.",
+    "setting": "A riverbank at dawn with smoke.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Sadhu_(comics)"
+    ]
+  },
+  {
+    "slug": "thunderbird-neal-shaara",
+    "gender": "m",
+    "adult": true,
+    "subject": "Thunderbird, the solar-plasma mutant, glowing and rising into the air.",
+    "look": "A slim man with South Asian features, short black hair and dark eyes. He wears a dark X-Men-style uniform with orange-yellow accents. When he uses his power his body glows with bright orange-white plasma. He flies with plasma flaring from his hands.",
+    "must": [
+      "South Asian features",
+      "short black hair",
+      "dark uniform",
+      "orange-yellow accents",
+      "plasma glow",
+      "flying pose"
+    ],
+    "avoid": [
+      "blue skin",
+      "feather headdress",
+      "cape",
+      "heavy armour"
+    ],
+    "pose": "Rising upward with plasma bursting from both hands.",
+    "setting": "A bright sky above a city.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thunderbird_(Neal_Shaara)"
+    ]
+  },
+  {
+    "slug": "timeslip",
+    "gender": "f",
+    "adult": false,
+    "subject": "Timeslip, the time-bending teen, with a watch-like pose.",
+    "look": "A teenage girl with dark brown skin, long dark hair and bright eyes. She wears a snug blue and white costume with clock-style details. A faint glow of time energy sparks around her hands. She looks eager and determined.",
+    "must": [
+      "South Asian features",
+      "long dark hair",
+      "blue and white costume",
+      "clock details",
+      "time-energy sparks",
+      "teen build"
+    ],
+    "avoid": [
+      "adult body",
+      "cape",
+      "heavy armour",
+      "helmet"
+    ],
+    "pose": "One hand outstretched with time sparks, other on hip.",
+    "setting": "A rooftop under a swirling sky.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Timeslip_(comics)"
+    ]
+  },
+  {
+    "slug": "tiranga",
+    "gender": "m",
+    "adult": true,
+    "subject": "Tiranga, the tricolour hero with a shield.",
+    "look": "A strong man with a mask over the eyes and a costume split in saffron, white and green. He carries a round tricolour shield. His boots and gloves are white or green. His look is clean and patriotic.",
+    "must": [
+      "saffron white green costume",
+      "round tricolour shield",
+      "eye mask",
+      "gloves and boots",
+      "strong build",
+      "clean lines"
+    ],
+    "avoid": [
+      "cape",
+      "US flag stars",
+      "helmet",
+      "gun"
+    ],
+    "pose": "Shield held forward and fist back.",
+    "setting": "A city square with a flag.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raj_Comics"
+    ]
+  },
+  {
+    "slug": "trinary",
+    "gender": "f",
+    "adult": true,
+    "subject": "Trinary, the tech-hacking mutant, with glowing screens around her.",
+    "look": "A young South Asian woman with black hair and dark eyes. She wears a sleek tech-style outfit with a jacket. Digital light and screens float around her hands. Her expression is clever and determined.",
+    "must": [
+      "South Asian features",
+      "black hair",
+      "tech jacket",
+      "floating screens",
+      "glowing hands",
+      "determined face"
+    ],
+    "avoid": [
+      "armour",
+      "cape",
+      "western look",
+      "gun"
+    ],
+    "pose": "Arms spread with screens orbiting her.",
+    "setting": "A server room with blue light.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trinary_(comics)"
+    ]
+  }
 ]

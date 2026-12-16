@@ -46,7 +46,7 @@
       "short hair",
       "wheelchair"
     ],
-    "pose": "Crouching on a ledge with the cape billowing behind her, one fist forward.",
+    "pose": "Standing tall and upright on a rooftop, one hand on hip, cape flowing behind her, poised and elegant.",
     "setting": "Gotham rooftop at night with a pale moon.",
     "sources": [
       "https://dc.fandom.com/wiki/Barbara_Gordon_(New_Earth)"
@@ -136,7 +136,7 @@
     "gender": "f",
     "adult": true,
     "subject": "Black Canary (Dinah Lance) in a fighting stance, mouth open for her cry.",
-    "look": "Fit, athletic build with a long blonde mane, bright blue eyes and red lips. The costume is a black leotard with a deep neckline, black fishnet tights, tall black boots, long black gloves with a small gold trim and a black leather jacket in many versions. Her blonde hair is wavy and loose or in a ponytail.",
+    "look": "Fit, athletic build with a long blonde mane, bright blue eyes and red lips. The costume is a black leotard with a deep neckline, black fishnet tights, tall black boots, long black gloves with a small gold trim and a black leather jacket in many versions. Her blonde hair is wavy and loose, her lips closed in a calm, sultry smile.",
     "must": [
       "blonde wavy hair",
       "black leotard",
@@ -151,7 +151,7 @@
       "cape",
       "mask"
     ],
-    "pose": "Fighting stance with one fist raised and mouth open in her sonic scream.",
+    "pose": "Standing tall, weight on one hip, one hand on hip, calm confident smile, poised and elegant.",
     "setting": "Gritty city alley with a neon sign.",
     "sources": [
       "https://dc.fandom.com/wiki/Dinah_Laurel_Lance_(New_Earth)"
@@ -697,7 +697,7 @@
       "wings",
       "short hair"
     ],
-    "pose": "Flying with both hands glowing green and hair streaming behind her.",
+    "pose": "Floating upright in the air, long hair flowing, green glow in both hands, poised and elegant.",
     "setting": "Starry sky above a city.",
     "sources": [
       "https://dc.fandom.com/wiki/Koriand%27r_(New_Earth)"
@@ -749,7 +749,7 @@
       "trousers",
       "helmet"
     ],
-    "pose": "Flying forward with the cape flowing and a fist ahead.",
+    "pose": "Flying upward with one fist forward, cape streaming behind her, radiant smile, poised and elegant.",
     "setting": "Sunny sky above a city.",
     "sources": [
       "https://dc.fandom.com/wiki/Kara_Zor-El_(New_Earth)"
@@ -787,14 +787,14 @@
     "gender": "f",
     "adult": true,
     "subject": "Wonder Woman (Diana), Amazon warrior, shield and sword ready.",
-    "look": "Tall and powerfully built with long black hair, blue eyes and a golden tiara with a red star. Costume is a red armoured bodice with a gold eagle on the chest, blue star-spangled bottoms, red-and-gold boots and silver bracelets. She carries the glowing golden lasso, a round shield and a sword.",
+    "look": "Tall and powerfully built with long black hair, blue eyes and a golden tiara with a red star. Costume is a red armoured bodice with a gold eagle on the chest, blue star-spangled bottoms, red-and-gold boots and silver bracelets. The glowing golden lasso hangs coiled at her hip and a sword is sheathed on her back.",
     "must": [
       "gold tiara with red star",
       "red bodice with gold eagle",
       "blue star-spangled bottoms",
       "silver bracelets",
-      "golden lasso",
-      "red boots"
+      "red boots",
+      "coiled golden lasso at hip"
     ],
     "avoid": [
       "blonde hair",
@@ -802,7 +802,7 @@
       "trousers",
       "helmet"
     ],
-    "pose": "Standing proudly with the shield raised and sword out.",
+    "pose": "Standing proudly, left hand holding a round shield, right hand raised in a fist.",
     "setting": "Greek temple.",
     "sources": [
       "https://dc.fandom.com/wiki/Diana_of_Themyscira_(New_Earth)"
