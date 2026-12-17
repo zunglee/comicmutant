@@ -1,0 +1,167 @@
+{
+  "slug": "batwoman-kate-kane",
+  "name": "Batwoman",
+  "universe": "dc",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "realName": "Katherine Rebecca Kane",
+  "summary": "A former soldier turned Gotham crime-fighter. Kate Kane is Batman's cousin, an openly gay hero with a striking red-and-black costume.",
+  "origin": "Kate Kane is a former military cadet forced out of West Point after refusing to deny her orientation. She later turned vigilante in Gotham in the red-and-black Batwoman costume. The modern Kate was introduced in 52 #7 in 2006 by Greg Rucka, Geoff Johns, Grant Morrison and Mark Waid. Her backstory includes a family tragedy, a villainous twin sister named Beth, and a code of honour that reflects her military days. She is Bruce Wayne's cousin and the best-known openly gay lead superhero at DC.",
+  "creators": [
+    "Geoff Johns, Greg Rucka, Grant Morrison and Mark Waid (writers)",
+    "Keith Giffen (layouts)"
+  ],
+  "firstAppearance": {
+    "title": "52",
+    "issue": "7",
+    "year": 2006
+  },
+  "powers": [
+    "Expert hand-to-hand fighter",
+    "Military and tactical training",
+    "Skilled detective",
+    "Gadgets and grappling gear"
+  ],
+  "affiliations": [
+    "Batman Family",
+    "Bat-family",
+    "Gotham City Sirens"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "2006",
+      "title": "52 #7",
+      "beat": "Kate Kane debuts in 52 #7 as a new Batwoman in Gotham."
+    },
+    {
+      "era": "Elegy",
+      "years": "2009",
+      "title": "Detective Comics",
+      "beat": "Greg Rucka and J. H. Williams III make her the star of Detective Comics, with Batwoman: Elegy introducing her villainous sister."
+    },
+    {
+      "era": "Batwoman solo",
+      "years": "2011",
+      "title": "Her own series",
+      "beat": "J. H. Williams III and W. Haden Blackman launch a Batwoman monthly series."
+    },
+    {
+      "era": "Gotham",
+      "years": "2013",
+      "title": "A new direction",
+      "beat": "The series continues under a new creative team and expands her place in the Bat-family."
+    },
+    {
+      "era": "Batwoman",
+      "years": "2017",
+      "title": "Rebirth",
+      "beat": "A new Batwoman series by Marguerite Bennett and Marc Andreyko revisits her origins."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "DC announced her as openly gay when she debuted, a major step for mainstream comics.",
+      "spice": 3
+    },
+    {
+      "type": "fact",
+      "text": "Her pale makeup and red hair were drawn from a bold, theatrical design by J. H. Williams III.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "A wedding storyline in 2013 was reportedly blocked by DC editors, which led her writers to leave the book.",
+      "spice": 3
+    },
+    {
+      "type": "fact",
+      "text": "She is the cousin of Bruce Wayne.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In which publication did Kate Kane debut?",
+      "options": [
+        "Batman Annual",
+        "Action Comics",
+        "52",
+        "Detective Comics"
+      ],
+      "answer": 2,
+      "why": "She debuted in 52 #7."
+    },
+    {
+      "q": "How is Kate Kane related to Bruce Wayne?",
+      "options": [
+        "Sister",
+        "Aunt",
+        "Ex-wife",
+        "Cousin"
+      ],
+      "answer": 3,
+      "why": "They are cousins."
+    },
+    {
+      "q": "Which artist redefined Batwoman's look in 2009?",
+      "options": [
+        "J. H. Williams III",
+        "Jim Lee",
+        "Todd McFarlane",
+        "Neal Adams"
+      ],
+      "answer": 0,
+      "why": "J. H. Williams III."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "batman",
+    "batgirl",
+    "nightwing",
+    "robin-tim-drake"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#c1121f",
+      "c2": "#1a1a1a",
+      "c3": "#f4f4f4"
+    },
+    "motif": "shadow",
+    "mood": "dark",
+    "tagline": "Red hair, black cowl, no apologies."
+  },
+  "timeline": [
+    {
+      "year": 2006,
+      "kind": "debut",
+      "title": "Batwoman returns",
+      "note": "52 #7 introduces Kate Kane as the new Batwoman."
+    },
+    {
+      "year": 2009,
+      "kind": "comic",
+      "title": "Elegy",
+      "note": "Greg Rucka and J. H. Williams III lead Detective Comics with Batwoman as the star."
+    },
+    {
+      "year": 2011,
+      "kind": "comic",
+      "title": "Her own series",
+      "note": "A Batwoman ongoing series launches with J. H. Williams III and W. Haden Blackman."
+    },
+    {
+      "year": 2017,
+      "kind": "legacy",
+      "title": "Rebirth",
+      "note": "A new Batwoman series by Marguerite Bennett and Marc Andreyko launches."
+    }
+  ],
+  "heat": 60,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Batwoman"
+  }
+}

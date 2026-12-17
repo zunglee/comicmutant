@@ -1,0 +1,176 @@
+{
+  "slug": "catwoman",
+  "name": "Catwoman",
+  "universe": "dc",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "realName": "Selina Kyle",
+  "summary": "Gotham's cat burglar, Batman's best-known flame. Selina Kyle bounces between thief, anti-hero and ally, with a whip, claws and a wink.",
+  "origin": "Selina Kyle is a master thief who prowls Gotham's rooftops in a cat-eared cowl. Bill Finger and Bob Kane introduced her in Batman #1 in 1940, billed as the Cat. She has been Batman's rival, ally and love interest for decades, and her moral line shifts from caper to caper. She steals for thrills, protects the vulnerable in Gotham's East End, and has starred in her own solo books since 1993.",
+  "creators": [
+    "Bill Finger (writer)",
+    "Bob Kane (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Batman",
+    "issue": "1",
+    "year": 1940
+  },
+  "powers": [
+    "Master thief and acrobat",
+    "Expert martial artist",
+    "Skilled with a whip",
+    "Stealth and lock-picking",
+    "Animal-loving with a gift for cats"
+  ],
+  "affiliations": [
+    "Gotham City Sirens",
+    "Batman Family",
+    "Birds of Prey"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1940",
+      "title": "The Cat",
+      "beat": "Selina debuts in Batman #1, billed as the Cat, a jewel thief who charms the Dark Knight."
+    },
+    {
+      "era": "Silver Age",
+      "years": "1969",
+      "title": "The cat-eared look",
+      "beat": "A new generation of writers brings back the classic Catwoman look in Batman #210."
+    },
+    {
+      "era": "Year One",
+      "years": "1987",
+      "title": "A grittier Gotham",
+      "beat": "Frank Miller and David Mazzucchelli rework her origin in Batman: Year One."
+    },
+    {
+      "era": "Ongoing series",
+      "years": "1993",
+      "title": "Her own title",
+      "beat": "Catwoman gets her first ongoing monthly series, written by Jo Duffy."
+    },
+    {
+      "era": "New spin",
+      "years": "2001",
+      "title": "Darwyn Cooke",
+      "beat": "Ed Brubaker and Darwyn Cooke relaunch Catwoman with a fresh noir feel."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "She debuted as the Cat, and the Catwoman name arrived shortly after.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Eartha Kitt played her on the 1967 Batman television series.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Her romance with Batman has been written as a long-running will-they-won't-they across eight decades.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "She and Batman nearly married in 2018, but the storyline ended with her leaving him at the altar.",
+      "spice": 3
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What was Catwoman originally billed as?",
+      "options": [
+        "The Panther",
+        "The Lioness",
+        "The Prowler",
+        "The Cat"
+      ],
+      "answer": 3,
+      "why": "She was called the Cat."
+    },
+    {
+      "q": "Which comic issue introduced Catwoman?",
+      "options": [
+        "Batman #1",
+        "Detective Comics #27",
+        "Action Comics #1",
+        "Batman #100"
+      ],
+      "answer": 0,
+      "why": "Batman #1."
+    },
+    {
+      "q": "Who played Catwoman in season three of the 1960s Batman TV show?",
+      "options": [
+        "Halle Berry",
+        "Eartha Kitt",
+        "Julie Newmar",
+        "Lee Meriwether"
+      ],
+      "answer": 1,
+      "why": "Eartha Kitt took over in the third season."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "batman",
+    "batgirl",
+    "nightwing",
+    "black-canary"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#2b1b3d",
+      "c2": "#111111",
+      "c3": "#f0c419"
+    },
+    "motif": "claw",
+    "mood": "dark",
+    "tagline": "Nine lives, one very good heist."
+  },
+  "timeline": [
+    {
+      "year": 1940,
+      "kind": "debut",
+      "title": "The Cat",
+      "note": "Batman #1 introduces the cat burglar who becomes Catwoman."
+    },
+    {
+      "year": 1967,
+      "kind": "screen",
+      "title": "Eartha Kitt",
+      "note": "Eartha Kitt plays Catwoman on the Batman television series."
+    },
+    {
+      "year": 1987,
+      "kind": "turn",
+      "title": "Year One",
+      "note": "Frank Miller reworks her origin in Batman: Year One.",
+      "with": "batman"
+    },
+    {
+      "year": 1993,
+      "kind": "comic",
+      "title": "Solo series",
+      "note": "Catwoman gets her first ongoing comic book series."
+    },
+    {
+      "year": 2018,
+      "kind": "turn",
+      "title": "Wedding day",
+      "note": "Selina leaves Bruce at the altar in Batman #50.",
+      "with": "batman"
+    }
+  ],
+  "heat": 84,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Catwoman"
+  }
+}

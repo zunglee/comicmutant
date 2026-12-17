@@ -1,0 +1,176 @@
+{
+  "slug": "ghost-rider-johnny-blaze",
+  "name": "Ghost Rider (Johnny Blaze)",
+  "realName": "Johnny Blaze",
+  "universe": "marvel",
+  "kind": "antihero",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A stunt rider who bargained away his soul. Johnny Blaze burns into the Ghost Rider, a flaming skull on a hellfire motorcycle who hunts the guilty.",
+  "origin": "Johnny Blaze debuted in Marvel Spotlight #5 in 1972, created by Gary Friedrich, Mike Ploog and Roy Thomas. A daredevil motorcycle stunt rider, he sells his soul to Mephisto to save his adoptive father. The demon tricks him, and from then on Johnny transforms at night into the Ghost Rider, a flaming-skulled spirit of vengeance riding a blazing bike. He uses a hellfire chain and a gaze that burns the guilt of sinners. Dan Ketch later took up the Rider mantle in 1990.",
+  "creators": [
+    "Gary Friedrich (writer)",
+    "Mike Ploog (artist)",
+    "Roy Thomas (writer)"
+  ],
+  "firstAppearance": {
+    "title": "Marvel Spotlight",
+    "issue": "5",
+    "year": 1972
+  },
+  "powers": [
+    "Hellfire flames",
+    "Penance Stare",
+    "Supernatural strength and durability",
+    "Hellfire chain and blazing motorcycle"
+  ],
+  "affiliations": [
+    "Champions",
+    "Midnight Sons"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1972",
+      "title": "The deal",
+      "beat": "Stunt rider Johnny Blaze sells his soul to the devil Mephisto and becomes the Ghost Rider."
+    },
+    {
+      "era": "Own series",
+      "years": "1973",
+      "title": "Ghost Rider #1",
+      "beat": "Ghost Rider gets his own series in 1973, with Johnny struggling against the demon within."
+    },
+    {
+      "era": "Champions",
+      "years": "1975",
+      "title": "A team of heroes",
+      "beat": "Johnny joins the Champions, a team that includes Black Widow, Angel, Iceman and Hercules."
+    },
+    {
+      "era": "New Rider",
+      "years": "1990",
+      "title": "Dan Ketch",
+      "beat": "A new Ghost Rider, Dan Ketch, takes the spotlight in a new ongoing series."
+    },
+    {
+      "era": "Return",
+      "years": "2006",
+      "title": "Johnny rides again",
+      "beat": "A new Ghost Rider series, with Johnny Blaze back in the saddle, launches."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Marvel had an earlier cowboy hero called Ghost Rider in the 1960s before the flaming skull version.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Gary Friedrich, Mike Ploog and Roy Thomas created his flaming-skull look in the early 1970s horror boom.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "In the story, his bike bursts into hellfire as Johnny transforms.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Mephisto is the demon who cheated Johnny out of his soul.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who tricks Johnny Blaze into his deal?",
+      "options": [
+        "Mephisto",
+        "Doctor Doom",
+        "Loki",
+        "Thanos"
+      ],
+      "answer": 0,
+      "why": "Mephisto."
+    },
+    {
+      "q": "What does Johnny Blaze do for a living before becoming the Ghost Rider?",
+      "options": [
+        "Pilot",
+        "Stunt rider",
+        "Scientist",
+        "Police officer"
+      ],
+      "answer": 1,
+      "why": "He is a motorcycle stunt rider."
+    },
+    {
+      "q": "In which year did Dan Ketch's Ghost Rider debut?",
+      "options": [
+        "2005",
+        "2012",
+        "1972",
+        "1990"
+      ],
+      "answer": 3,
+      "why": "Dan Ketch's series started in 1990."
+    },
+    {
+      "q": "Which team did Johnny Blaze join in 1975?",
+      "options": [
+        "Avengers",
+        "X-Men",
+        "Defenders",
+        "Champions"
+      ],
+      "answer": 3,
+      "why": "The Champions."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "black-widow"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#ff6a00",
+      "c2": "#111111",
+      "c3": "#ffd23f"
+    },
+    "motif": "flame",
+    "mood": "dark",
+    "tagline": "Vengeance rides with a burning skull."
+  },
+  "timeline": [
+    {
+      "year": 1972,
+      "kind": "debut",
+      "title": "Marvel Spotlight #5",
+      "note": "Johnny Blaze debuts as the Ghost Rider."
+    },
+    {
+      "year": 1973,
+      "kind": "comic",
+      "title": "Own series",
+      "note": "Ghost Rider gets his own ongoing series."
+    },
+    {
+      "year": 1975,
+      "kind": "turn",
+      "title": "Champions",
+      "note": "Johnny joins the Champions team.",
+      "with": "black-widow"
+    },
+    {
+      "year": 1990,
+      "kind": "legacy",
+      "title": "New Rider",
+      "note": "Dan Ketch becomes the Ghost Rider in a new series."
+    }
+  ],
+  "heat": 80,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Ghost_Rider"
+  }
+}

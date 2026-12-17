@@ -1,0 +1,184 @@
+{
+  "slug": "beast",
+  "name": "Beast",
+  "realName": "Henry Philip McCoy",
+  "universe": "marvel",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A brilliant scientist with the body of a blue-furred beast. Hank McCoy is a founding X-Man who combines acrobatics, super-strength and a love for big words.",
+  "origin": "Beast debuted in X-Men #1 in 1963, from Stan Lee and Jack Kirby, as one of the five original students of Professor Xavier. Hank McCoy has large hands and feet, enormous strength and agility, and a genius intellect. In the 1970s he takes a formula that covers him in fur, and later he is drawn blue and cat-like. He leaves the X-Men for the Avengers, then returns, and across all of it he is the group's warm, wisecracking scientist. His polite manners and love of literature hide a wild, acrobatic fighter.",
+  "creators": [
+    "Stan Lee (writer)",
+    "Jack Kirby (artist)"
+  ],
+  "firstAppearance": {
+    "title": "The X-Men",
+    "issue": "1",
+    "year": 1963
+  },
+  "powers": [
+    "Superhuman strength and agility",
+    "Genius-level intellect in biochemistry",
+    "Enhanced senses and reflexes",
+    "Acrobatic fighter"
+  ],
+  "affiliations": [
+    "X-Men",
+    "Avengers",
+    "Defenders",
+    "X-Factor"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1963",
+      "title": "Original five",
+      "beat": "Hank McCoy is one of the original five X-Men students."
+    },
+    {
+      "era": "Furry",
+      "years": "1972",
+      "title": "A new look",
+      "beat": "In Amazing Adventures, a formula leaves Hank covered in fur."
+    },
+    {
+      "era": "Avengers",
+      "years": "1975",
+      "title": "New team",
+      "beat": "Beast joins the Avengers, where his wit stands out."
+    },
+    {
+      "era": "Return to X-Men",
+      "years": "1980s",
+      "title": "Back to the school",
+      "beat": "He returns to Xavier's school and its team."
+    },
+    {
+      "era": "Wolverine and the X-Men",
+      "years": "2011",
+      "title": "School teacher",
+      "beat": "Hank serves as a science teacher at the Jean Grey School in Wolverine and the X-Men."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He is one of the original five X-Men.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "In his first version he looked human except for huge hands and feet.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Hank McCoy is known for quoting literature while fighting.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Hank's brains are as notable as his strength, and he is a world-class scientist.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is Beast's real name?",
+      "options": [
+        "Hank McCoy",
+        "Bobby Drake",
+        "Scott Summers",
+        "Warren Worthington"
+      ],
+      "answer": 0,
+      "why": "Hank McCoy."
+    },
+    {
+      "q": "Which team did Beast join in the 1970s?",
+      "options": [
+        "Guardians",
+        "Avengers",
+        "Fantastic Four",
+        "Defenders only"
+      ],
+      "answer": 1,
+      "why": "The Avengers."
+    },
+    {
+      "q": "What colour is Beast's fur?",
+      "options": [
+        "Green",
+        "White",
+        "Blue",
+        "Red"
+      ],
+      "answer": 2,
+      "why": "Blue."
+    },
+    {
+      "q": "In which issue did Beast first appear?",
+      "options": [
+        "Avengers #1",
+        "Fantastic Four #1",
+        "Hulk #1",
+        "X-Men #1"
+      ],
+      "answer": 3,
+      "why": "X-Men #1."
+    }
+  ],
+  "rivals": [
+    "magneto"
+  ],
+  "allies": [
+    "cyclops",
+    "iceman",
+    "jean-grey",
+    "professor-x"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#2c4ca0",
+      "c2": "#f0c040",
+      "c3": "#ffffff"
+    },
+    "motif": "strength",
+    "mood": "light",
+    "tagline": "Brains and brawn with a big vocabulary."
+  },
+  "timeline": [
+    {
+      "year": 1963,
+      "kind": "debut",
+      "title": "X-Men #1",
+      "note": "Beast debuts as one of the original five X-Men.",
+      "with": "cyclops"
+    },
+    {
+      "year": 1972,
+      "kind": "turn",
+      "title": "Fur and fangs",
+      "note": "A formula turns him furry in Amazing Adventures."
+    },
+    {
+      "year": 1975,
+      "kind": "turn",
+      "title": "Avengers",
+      "note": "Beast joins the Avengers.",
+      "with": "captain-america"
+    },
+    {
+      "year": 1986,
+      "kind": "turn",
+      "title": "X-Factor",
+      "note": "The original five X-Men, including Beast, reunite as X-Factor.",
+      "with": "iceman"
+    }
+  ],
+  "heat": 77,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Beast_(Marvel_Comics)"
+  }
+}

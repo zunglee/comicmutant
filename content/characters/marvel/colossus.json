@@ -1,0 +1,180 @@
+{
+  "slug": "colossus",
+  "name": "Colossus",
+  "realName": "Piotr Nikolaievitch Rasputin",
+  "universe": "marvel",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A gentle Russian farm boy who turns his body into living steel. Colossus is one of the X-Men's strongest members and a painter at heart.",
+  "origin": "Colossus debuted in Giant-Size X-Men #1 in 1975, created by Len Wein and Dave Cockrum. Piotr Rasputin grew up on a Siberian collective farm, and when his mutation emerges he can transform his entire body into organic steel. He is huge, strong and sweet-natured, and a skilled painter who dislikes violence. His family includes his sister Illyana, who becomes Magik, and his brother Mikhail. He often says he fights for others, and he is among the X-Men's most reliable heroes.",
+  "creators": [
+    "Len Wein (writer)",
+    "Dave Cockrum (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Giant-Size X-Men",
+    "issue": "1",
+    "year": 1975
+  },
+  "powers": [
+    "Organic steel transformation",
+    "Superhuman strength",
+    "Near-invulnerability",
+    "Skilled artist"
+  ],
+  "affiliations": [
+    "X-Men",
+    "Acolytes"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1975",
+      "title": "Steel giant",
+      "beat": "Colossus debuts as one of the new X-Men from around the world."
+    },
+    {
+      "era": "Uncanny",
+      "years": "1975–1980",
+      "title": "Core member",
+      "beat": "He fights beside Wolverine, Storm and Nightcrawler."
+    },
+    {
+      "era": "Kitty Pryde",
+      "years": "1980s",
+      "title": "A romance",
+      "beat": "His relationship with Kitty Pryde is an X-Men touchstone."
+    },
+    {
+      "era": "Joins Magneto",
+      "years": "1990s",
+      "title": "Different path",
+      "beat": "He briefly sides with Magneto."
+    },
+    {
+      "era": "Return",
+      "years": "Later",
+      "title": "Back on the team",
+      "beat": "He rejoins the X-Men and remains one of the team's most dependable members."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Colossus is a painter and cares about art as much as fighting.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His sister is Magik, Illyana Rasputina.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "He often appears as the X-Men's gentle giant.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His steel form is organic metal that covers his body.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is Colossus's real first name?",
+      "options": [
+        "Piotr",
+        "Boris",
+        "Ivan",
+        "Nikolai"
+      ],
+      "answer": 0,
+      "why": "Piotr."
+    },
+    {
+      "q": "What does Colossus turn into?",
+      "options": [
+        "Stone",
+        "Steel",
+        "Ice",
+        "Fire"
+      ],
+      "answer": 1,
+      "why": "Steel."
+    },
+    {
+      "q": "What art does Colossus practise?",
+      "options": [
+        "Dance",
+        "Writing",
+        "Painting",
+        "Music"
+      ],
+      "answer": 2,
+      "why": "Painting."
+    },
+    {
+      "q": "Who is his sister?",
+      "options": [
+        "Storm",
+        "Jean Grey",
+        "Rogue",
+        "Magik"
+      ],
+      "answer": 3,
+      "why": "Magik."
+    }
+  ],
+  "rivals": [
+    "magneto"
+  ],
+  "allies": [
+    "wolverine",
+    "storm",
+    "nightcrawler",
+    "cyclops"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#b5bcc7",
+      "c2": "#c8102e",
+      "c3": "#ffd23f"
+    },
+    "motif": "strength",
+    "mood": "dark",
+    "tagline": "A heart of gold in a body of steel."
+  },
+  "timeline": [
+    {
+      "year": 1975,
+      "kind": "debut",
+      "title": "Giant-Size X-Men #1",
+      "note": "Colossus debuts as part of the new X-Men."
+    },
+    {
+      "year": 1975,
+      "kind": "comic",
+      "title": "Uncanny X-Men #94",
+      "note": "The new X-Men begin their regular series.",
+      "with": "wolverine"
+    },
+    {
+      "year": 1983,
+      "kind": "turn",
+      "title": "Kitty Pryde",
+      "note": "His relationship with Kitty Pryde develops."
+    },
+    {
+      "year": 2000,
+      "kind": "legacy",
+      "title": "Modern X-Men",
+      "note": "He remains a staple of X-Men teams."
+    }
+  ],
+  "heat": 72,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Colossus_(comics)"
+  }
+}

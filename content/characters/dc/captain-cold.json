@@ -1,0 +1,177 @@
+{
+  "slug": "captain-cold",
+  "name": "Captain Cold",
+  "realName": "Leonard Snart",
+  "universe": "dc",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "summary": "A thief with a freeze gun and a code of honour. Captain Cold leads the Rogues, the Flash's most professional foes.",
+  "origin": "Leonard Snart is a career thief who used a cold gun to rob banks and became the Flash's pointed antagonist. John Broome and Carmine Infantino introduced him in Showcase #8 in 1957. He leads the Rogues, who have a code about killing and civilians. He is a blue-collar crook who treats crime as a job and Flash as a coworker he doesn't like.",
+  "creators": [
+    "John Broome (writer)",
+    "Carmine Infantino (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Showcase",
+    "issue": "8",
+    "year": 1957
+  },
+  "powers": [
+    "Cold gun",
+    "Tactical planner",
+    "Gang leader",
+    "Skilled thief"
+  ],
+  "affiliations": [
+    "Rogues",
+    "Legion of Doom",
+    "Secret Society"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1957",
+      "title": "Cold gun",
+      "beat": "Showcase #8 introduces Leonard Snart."
+    },
+    {
+      "era": "Legion of Doom",
+      "years": "1978",
+      "title": "Super Friends",
+      "beat": "He joins the cartoon Legion of Doom."
+    },
+    {
+      "era": "Rogues' Revenge",
+      "years": "2000",
+      "title": "Rogues",
+      "beat": "Geoff Johns deepens the Rogues."
+    },
+    {
+      "era": "Unlimited",
+      "years": "2005",
+      "title": "Justice League",
+      "beat": "He appears in an animated League story."
+    },
+    {
+      "era": "Anti-hero",
+      "years": "2010s",
+      "title": "Code of honour",
+      "beat": "Stories treat him with respect."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He debuted in 1957.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He leads the Rogues.",
+      "spice": 1
+    },
+    {
+      "type": "myth",
+      "text": "He is a killer.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "His code is among the Flash's most beloved traits.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is his weapon?",
+      "options": [
+        "Boomerang",
+        "Mirror",
+        "Cold gun",
+        "Whip"
+      ],
+      "answer": 2,
+      "why": "A cold gun."
+    },
+    {
+      "q": "Who does he lead?",
+      "options": [
+        "The Legion",
+        "The Titans",
+        "The Outsiders",
+        "The Rogues"
+      ],
+      "answer": 3,
+      "why": "The Rogues."
+    },
+    {
+      "q": "Which year did he debut?",
+      "options": [
+        "1957",
+        "1940",
+        "1980",
+        "2000"
+      ],
+      "answer": 0,
+      "why": "1957."
+    },
+    {
+      "q": "Who is his main foe?",
+      "options": [
+        "Batman",
+        "Flash",
+        "Aquaman",
+        "Superman"
+      ],
+      "answer": 1,
+      "why": "The Flash."
+    }
+  ],
+  "rivals": [
+    "flash-barry-allen"
+  ],
+  "allies": [
+    "reverse-flash"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#5ab0e8",
+      "c2": "#1d3a5a",
+      "c3": "#ffffff"
+    },
+    "motif": "ice",
+    "mood": "dark",
+    "tagline": "Cold hands. Colder deals."
+  },
+  "timeline": [
+    {
+      "year": 1957,
+      "kind": "debut",
+      "title": "The cold gun",
+      "note": "Showcase #8 introduces Captain Cold."
+    },
+    {
+      "year": 1978,
+      "kind": "screen",
+      "title": "Legion of Doom",
+      "note": "He joins the cartoon villain team."
+    },
+    {
+      "year": 2000,
+      "kind": "comic",
+      "title": "Rogues",
+      "note": "Geoff Johns builds out the Rogues."
+    },
+    {
+      "year": 2005,
+      "kind": "screen",
+      "title": "Justice League Unlimited",
+      "note": "He appears in the animated League series."
+    }
+  ],
+  "heat": 64,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Captain_Cold"
+  }
+}

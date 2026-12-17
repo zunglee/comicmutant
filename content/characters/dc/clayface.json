@@ -1,0 +1,174 @@
+{
+  "slug": "clayface",
+  "name": "Clayface",
+  "realName": "Basil Karlo",
+  "universe": "dc",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "summary": "A shape-shifting mud-man. Several people have worn the name, and all of them can become anything they touch.",
+  "origin": "The first Clayface was Basil Karlo, a horror actor who snapped when a film he loved was remade. Bill Finger and Bob Kane introduced him in Detective Comics #40 in 1940. Later villains took the name, including Matt Hagen in 1961, who gained shape-shifting powers from a pool of protoplasm, and Preston Payne in 1978. Clayface can melt into clay, mimic a person's face and shape fists into blades.",
+  "creators": [
+    "Bill Finger (writer)",
+    "Bob Kane (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Detective Comics",
+    "issue": "40",
+    "year": 1940
+  },
+  "powers": [
+    "Shape-shifting",
+    "Super strength",
+    "Mimicry",
+    "Malleable body"
+  ],
+  "affiliations": [
+    "Rogues' gallery",
+    "Arkham Asylum"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1940",
+      "title": "Horror actor",
+      "beat": "Basil Karlo debuts in Detective Comics #40."
+    },
+    {
+      "era": "Matt Hagen",
+      "years": "1961",
+      "title": "New Clayface",
+      "beat": "A second Clayface gains powers from a mysterious pool."
+    },
+    {
+      "era": "Preston Payne",
+      "years": "1978",
+      "title": "Touch of death",
+      "beat": "A tragic third Clayface appears in Detective Comics."
+    },
+    {
+      "era": "Feat of Clay",
+      "years": "1992",
+      "title": "Animated",
+      "beat": "The animated series blends Karlo and Hagen."
+    },
+    {
+      "era": "Many faces",
+      "years": "2010s",
+      "title": "Legacy",
+      "beat": "Writers return to the idea of Clayface as a performer."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Basil Karlo is the first Clayface.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "There have been several Clayfaces.",
+      "spice": 1
+    },
+    {
+      "type": "myth",
+      "text": "There was only one Clayface.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "The name nods to classic horror films.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who was the first Clayface?",
+      "options": [
+        "Basil Karlo",
+        "Matt Hagen",
+        "Preston Payne",
+        "Todd Russell"
+      ],
+      "answer": 0,
+      "why": "Basil Karlo."
+    },
+    {
+      "q": "Which year did he debut?",
+      "options": [
+        "1960",
+        "1940",
+        "1980",
+        "2000"
+      ],
+      "answer": 1,
+      "why": "1940."
+    },
+    {
+      "q": "What is his main power?",
+      "options": [
+        "Flight",
+        "Telepathy",
+        "Shape-shifting",
+        "Speed"
+      ],
+      "answer": 2,
+      "why": "Shape-shifting."
+    },
+    {
+      "q": "Which issue first showed him?",
+      "options": [
+        "Batman #1",
+        "Action #1",
+        "Batman #181",
+        "Detective Comics #40"
+      ],
+      "answer": 3,
+      "why": "Detective Comics #40."
+    }
+  ],
+  "rivals": [
+    "batman"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#8a6a4a",
+      "c2": "#2b2118",
+      "c3": "#c9a46a"
+    },
+    "motif": "chaos",
+    "mood": "dark",
+    "tagline": "Every face is a costume."
+  },
+  "timeline": [
+    {
+      "year": 1940,
+      "kind": "debut",
+      "title": "Horror star",
+      "note": "Detective Comics #40 introduces the first Clayface."
+    },
+    {
+      "year": 1961,
+      "kind": "comic",
+      "title": "Matt Hagen",
+      "note": "A new Clayface with shape-shifting powers arrives."
+    },
+    {
+      "year": 1978,
+      "kind": "comic",
+      "title": "Preston Payne",
+      "note": "A tragic third Clayface appears."
+    },
+    {
+      "year": 1992,
+      "kind": "screen",
+      "title": "Feat of Clay",
+      "note": "The animated series gives him a major two-parter."
+    }
+  ],
+  "heat": 60,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Clayface"
+  }
+}

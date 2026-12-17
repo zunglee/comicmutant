@@ -1,0 +1,168 @@
+{
+  "slug": "mera",
+  "name": "Mera",
+  "universe": "dc",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "realName": "Mera",
+  "summary": "Queen of Atlantis and Aquaman's wife. Mera commands water itself, shaping it into shields, spears and walls.",
+  "origin": "Mera is a warrior from Xebel, a hidden dimension, who becomes Aquaman's queen. Jack Miller and Nick Cardy introduced her in Aquaman #11 in 1963. She controls water to form hard-water constructs and is a fierce fighter in her own right. She has served as Atlantis's queen and as a member of the Justice League, and she is often more than a partner to Aquaman.",
+  "creators": [
+    "Jack Miller (writer)",
+    "Nick Cardy (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Aquaman",
+    "issue": "11",
+    "year": 1963
+  },
+  "powers": [
+    "Hydrokinesis",
+    "Hard-water constructs",
+    "Enhanced strength",
+    "Skilled warrior"
+  ],
+  "affiliations": [
+    "Justice League",
+    "Atlantis",
+    "Aquaman Family"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1963",
+      "title": "Aquaman #11",
+      "beat": "Mera debuts in Aquaman #11 and soon becomes Aquaman's partner."
+    },
+    {
+      "era": "Marriage",
+      "years": "1964",
+      "title": "Queen of Atlantis",
+      "beat": "Aquaman and Mera marry in Aquaman #18."
+    },
+    {
+      "era": "New 52",
+      "years": "2011",
+      "title": "Redesign",
+      "beat": "The New 52 reboots her with a fresh look and a stronger role."
+    },
+    {
+      "era": "Rebirth",
+      "years": "2016",
+      "title": "Back with Aquaman",
+      "beat": "Aquaman: Rebirth returns Mera to a central role beside Aquaman."
+    },
+    {
+      "era": "Queen of Atlantis",
+      "years": "2018",
+      "title": "Her own miniseries",
+      "beat": "A miniseries by Dan Abnett and Lan Medina explores her life."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "She was one of the first heroines to wield water as a weapon.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "She and Aquaman have a son, Arthur Jr.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Her early comics cast her as a fighting partner to Aquaman rather than a damsel.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "She comes from a hidden dimension called Xebel.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What element does Mera control?",
+      "options": [
+        "Earth",
+        "Air",
+        "Water",
+        "Fire"
+      ],
+      "answer": 2,
+      "why": "Water."
+    },
+    {
+      "q": "Which dimension is Mera from?",
+      "options": [
+        "Atlantis",
+        "Thanagar",
+        "Apokolips",
+        "Xebel"
+      ],
+      "answer": 3,
+      "why": "Xebel."
+    },
+    {
+      "q": "Who is Mera's husband?",
+      "options": [
+        "Aquaman",
+        "Batman",
+        "Hawkman",
+        "Namor"
+      ],
+      "answer": 0,
+      "why": "Aquaman."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "aquaman",
+    "batman",
+    "wonder-woman",
+    "superman"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#1a7a5a",
+      "c2": "#f2c91f",
+      "c3": "#e4572e"
+    },
+    "motif": "water",
+    "mood": "dark",
+    "tagline": "The tide answers to her."
+  },
+  "timeline": [
+    {
+      "year": 1963,
+      "kind": "debut",
+      "title": "Mera",
+      "note": "Aquaman #11 introduces Mera."
+    },
+    {
+      "year": 1964,
+      "kind": "turn",
+      "title": "Married",
+      "note": "Aquaman and Mera marry in Aquaman #18."
+    },
+    {
+      "year": 2011,
+      "kind": "comic",
+      "title": "New 52",
+      "note": "Mera is redesigned in the New 52.",
+      "with": "aquaman"
+    },
+    {
+      "year": 2018,
+      "kind": "comic",
+      "title": "Queen of Atlantis",
+      "note": "Mera headlines a miniseries."
+    }
+  ],
+  "heat": 63,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Mera_(character)"
+  }
+}

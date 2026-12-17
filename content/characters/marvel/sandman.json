@@ -1,0 +1,172 @@
+{
+  "slug": "sandman",
+  "name": "Sandman",
+  "realName": "Flint Marko",
+  "universe": "marvel",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A small-time crook turned into a living sandstorm, Flint Marko can reshape his body into anything from fists to giant waves.",
+  "origin": "Flint Marko was a convict who escaped prison and wandered into a nuclear testing site, where radiation and desert sand fused with his body. Stan Lee and Steve Ditko introduced him in The Amazing Spider-Man #4 in 1963. As the Sandman he can turn any part of his body into sand, grow to giant size or harden his fists into stone-like clubs. He is a member of the original Sinister Six, but unlike many of his teammates he often wants to go straight and has swung between villainy and heroism for years.",
+  "creators": [
+    "Stan Lee (writer)",
+    "Steve Ditko (artist)"
+  ],
+  "firstAppearance": {
+    "title": "The Amazing Spider-Man",
+    "issue": "4",
+    "year": 1963
+  },
+  "powers": [
+    "Sand body shapeshifting",
+    "Size growth",
+    "Hardened sand fists",
+    "Near-immunity to physical attacks"
+  ],
+  "affiliations": [
+    "Sinister Six",
+    "Frightful Four"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1963",
+      "title": "The sandstorm",
+      "beat": "Sandman debuts in ASM #4, a new Spider-Man foe whose body slips through every attack."
+    },
+    {
+      "era": "Sinister Six",
+      "years": "1964",
+      "title": "The six",
+      "beat": "He joins the original Sinister Six."
+    },
+    {
+      "era": "Reformation",
+      "years": "1980s",
+      "title": "Trying to go straight",
+      "beat": "Marko tries several times to leave crime behind, turning into a reluctant hero."
+    },
+    {
+      "era": "Avengers",
+      "years": "1990s",
+      "title": "A sandy hero",
+      "beat": "He joins hero teams, though his past keeps catching up with him."
+    },
+    {
+      "era": "Tangled",
+      "years": "2000s",
+      "title": "Sandman's choices",
+      "beat": "His story often swings back to crime, though he is more sympathetic than most Spider-Man foes."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He is one of the six original Sinister Six members.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His body was fused with sand after a nuclear test.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Fans like Sandman because he often wants to go straight.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "His striped shirt is easy to spot in the comics.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is Sandman's real name?",
+      "options": [
+        "Flint Marko",
+        "Max Dillon",
+        "Adrian Toomes",
+        "Curt Connors"
+      ],
+      "answer": 0,
+      "why": "Flint Marko."
+    },
+    {
+      "q": "How did Marko gain his powers?",
+      "options": [
+        "Magic ring",
+        "Nuclear test mishap",
+        "Alien suit",
+        "Lab serum"
+      ],
+      "answer": 1,
+      "why": "A nuclear test mishap."
+    },
+    {
+      "q": "Which Spider-Man issue introduced Sandman?",
+      "options": [
+        "ASM #1",
+        "ASM #4",
+        "ASM #20",
+        "ASM #100"
+      ],
+      "answer": 1,
+      "why": "ASM #4."
+    }
+  ],
+  "rivals": [
+    "spider-man"
+  ],
+  "allies": [
+    "doctor-octopus",
+    "electro"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#c7a56a",
+      "c2": "#6b4a2a",
+      "c3": "#2e5a2e"
+    },
+    "motif": "nature",
+    "mood": "dark",
+    "tagline": "A man made of every beach he never saw."
+  },
+  "timeline": [
+    {
+      "year": 1963,
+      "kind": "debut",
+      "title": "ASM #4",
+      "note": "Sandman debuts in Amazing Spider-Man."
+    },
+    {
+      "year": 1964,
+      "kind": "comic",
+      "title": "Sinister Six",
+      "note": "He joins the first Sinister Six."
+    },
+    {
+      "year": 1990,
+      "kind": "turn",
+      "title": "Going straight",
+      "note": "He tries to reform and sometimes joins hero teams."
+    },
+    {
+      "year": 1994,
+      "kind": "screen",
+      "title": "Animated Spider-Man",
+      "note": "Spider-Man: The Animated Series features Sandman as a villain."
+    },
+    {
+      "year": 2010,
+      "kind": "legacy",
+      "title": "Still sandy",
+      "note": "He remains one of the iconic Spider-Man foes."
+    }
+  ],
+  "heat": 50,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Sandman_(Marvel_Comics)"
+  }
+}

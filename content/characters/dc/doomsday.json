@@ -1,0 +1,174 @@
+{
+  "slug": "doomsday",
+  "name": "Doomsday",
+  "realName": "Unknown",
+  "universe": "dc",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "summary": "A monster bred to kill, the creature who ended Superman's life in 1993.",
+  "origin": "Doomsday is a creature created on ancient Krypton through repeated cycles of death and rebirth, each time stronger. He arrived in Superman: The Man of Steel #17 in 1992, created by Dan Jurgens, Louise Simonson and Jon Bogdanove. In Superman #75 in 1993 he fought Superman to the death, and both fell. The Death of Superman became one of the best-selling stories in comic history.",
+  "creators": [
+    "Dan Jurgens (writer, artist)",
+    "Louise Simonson (writer)",
+    "Jon Bogdanove (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Superman: The Man of Steel",
+    "issue": "17",
+    "year": 1992
+  },
+  "powers": [
+    "Adapts to what hurt him before",
+    "Superhuman strength",
+    "Bone spikes",
+    "Regeneration"
+  ],
+  "affiliations": [
+    "Solo monster"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1992",
+      "title": "The monster",
+      "beat": "Doomsday appears in Superman: The Man of Steel #17."
+    },
+    {
+      "era": "Death of Superman",
+      "years": "1993",
+      "title": "The fight",
+      "beat": "Superman #75 shows the battle that kills Superman."
+    },
+    {
+      "era": "Return",
+      "years": "1993",
+      "title": "Reign of the Supermen",
+      "beat": "Superman comes back to life after the battle that killed him."
+    },
+    {
+      "era": "Hunter",
+      "years": "1994",
+      "title": "Prey",
+      "beat": "A miniseries explores Doomsday."
+    },
+    {
+      "era": "Modern",
+      "years": "2010s",
+      "title": "Legacy",
+      "beat": "He remains the ultimate brute."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He debuted in 1992.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "The Death of Superman was a 1993 event.",
+      "spice": 1
+    },
+    {
+      "type": "myth",
+      "text": "He only appears in the Death story.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "The story sold millions of copies.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who did Doomsday kill?",
+      "options": [
+        "Batman",
+        "Superman",
+        "Flash",
+        "Aquaman"
+      ],
+      "answer": 1,
+      "why": "Superman, for a time."
+    },
+    {
+      "q": "Which year did he debut?",
+      "options": [
+        "1940",
+        "1980",
+        "1992",
+        "2000"
+      ],
+      "answer": 2,
+      "why": "1992."
+    },
+    {
+      "q": "Who created him?",
+      "options": [
+        "Frank Miller",
+        "Alan Moore",
+        "Jack Kirby",
+        "Dan Jurgens"
+      ],
+      "answer": 3,
+      "why": "Dan Jurgens and others."
+    },
+    {
+      "q": "Which issue showed the death?",
+      "options": [
+        "Superman #75",
+        "Action #1",
+        "Batman #1",
+        "Flash #1"
+      ],
+      "answer": 0,
+      "why": "Superman #75."
+    }
+  ],
+  "rivals": [
+    "superman"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#c9c9c9",
+      "c2": "#1a1a1a",
+      "c3": "#e03030"
+    },
+    "motif": "strength",
+    "mood": "dark",
+    "tagline": "Built to end things."
+  },
+  "timeline": [
+    {
+      "year": 1992,
+      "kind": "debut",
+      "title": "The monster arrives",
+      "note": "Doomsday appears in Man of Steel #17."
+    },
+    {
+      "year": 1993,
+      "kind": "death",
+      "title": "The Death of Superman",
+      "note": "Superman #75 shows the final battle."
+    },
+    {
+      "year": 1993,
+      "kind": "return",
+      "title": "Return of Superman",
+      "note": "Superman returns after his death."
+    },
+    {
+      "year": 1994,
+      "kind": "comic",
+      "title": "Hunter/Prey",
+      "note": "A miniseries explores the monster."
+    }
+  ],
+  "heat": 72,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Doomsday_(comics)"
+  }
+}

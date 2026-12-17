@@ -1,0 +1,177 @@
+{
+  "slug": "cheetah",
+  "name": "Cheetah",
+  "realName": "Barbara Ann Minerva",
+  "universe": "dc",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "summary": "Wonder Woman's oldest enemy, a woman with a feline curse and a hunter's speed.",
+  "origin": "Cheetah is Wonder Woman's longest-running foe. The first version, Priscilla Rich, debuted in Wonder Woman #6 in 1943, created by William Moulton Marston and H.G. Peter. Barbara Ann Minerva, an archaeologist, became the best-known Cheetah in the 1980s, bound to a jungle deity. She has superhuman speed, claws and a hunter's strength.",
+  "creators": [
+    "William Moulton Marston (writer)",
+    "H.G. Peter (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Wonder Woman",
+    "issue": "6",
+    "year": 1943
+  },
+  "powers": [
+    "Superhuman speed",
+    "Claws",
+    "Enhanced strength",
+    "Enhanced senses"
+  ],
+  "affiliations": [
+    "Legion of Doom",
+    "Secret Society",
+    "Injustice Society"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1943",
+      "title": "Priscilla Rich",
+      "beat": "Wonder Woman #6 introduces the first Cheetah."
+    },
+    {
+      "era": "Legion of Doom",
+      "years": "1978",
+      "title": "Super Friends",
+      "beat": "She joins the cartoon Legion."
+    },
+    {
+      "era": "Barbara Minerva",
+      "years": "1980s",
+      "title": "New Cheetah",
+      "beat": "A new Cheetah takes over the role."
+    },
+    {
+      "era": "Rivalry",
+      "years": "1987",
+      "title": "Perez era",
+      "beat": "The rivalry with Diana deepens."
+    },
+    {
+      "era": "Modern",
+      "years": "2010s",
+      "title": "Hunter",
+      "beat": "She hunts Wonder Woman."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "She debuted in 1943.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "She is Wonder Woman's longest-running foe.",
+      "spice": 1
+    },
+    {
+      "type": "myth",
+      "text": "There was only one Cheetah.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Her rivalry with Diana is a classic.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who is she a foe of?",
+      "options": [
+        "Wonder Woman",
+        "Batman",
+        "Flash",
+        "Aquaman"
+      ],
+      "answer": 0,
+      "why": "Wonder Woman."
+    },
+    {
+      "q": "Which year did she debut?",
+      "options": [
+        "1960",
+        "1943",
+        "1980",
+        "2000"
+      ],
+      "answer": 1,
+      "why": "1943."
+    },
+    {
+      "q": "What is her power?",
+      "options": [
+        "Ice",
+        "Magic",
+        "Speed",
+        "Flight"
+      ],
+      "answer": 2,
+      "why": "Speed."
+    },
+    {
+      "q": "What is Barbara Minerva's job?",
+      "options": [
+        "Doctor",
+        "Lawyer",
+        "Actor",
+        "Archaeologist"
+      ],
+      "answer": 3,
+      "why": "Archaeologist."
+    }
+  ],
+  "rivals": [
+    "wonder-woman"
+  ],
+  "allies": [
+    "lex-luthor"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#d4a017",
+      "c2": "#2b1a0a",
+      "c3": "#3a2a1a"
+    },
+    "motif": "claw",
+    "mood": "dark",
+    "tagline": "The hunt is the only truth."
+  },
+  "timeline": [
+    {
+      "year": 1943,
+      "kind": "debut",
+      "title": "The first Cheetah",
+      "note": "Wonder Woman #6 introduces Priscilla Rich."
+    },
+    {
+      "year": 1978,
+      "kind": "screen",
+      "title": "Legion of Doom",
+      "note": "She joins the cartoon villain team."
+    },
+    {
+      "year": 1987,
+      "kind": "comic",
+      "title": "Perez relaunch",
+      "note": "The Perez relaunch features Barbara Minerva."
+    },
+    {
+      "year": 2010,
+      "kind": "legacy",
+      "title": "Modern Cheetah",
+      "note": "Modern comics keep her a top Wonder Woman foe."
+    }
+  ],
+  "heat": 63,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Cheetah_(DC_Comics)"
+  }
+}

@@ -1,0 +1,469 @@
+[
+  {
+    "slug": "mystique",
+    "gender": "f",
+    "adult": true,
+    "subject": "Mystique, the blue-skinned shapeshifter in her white dress.",
+    "look": "Slim, tall woman with bright blue skin, vivid red hair worn long and straight, and glowing yellow eyes. Canon costume is a sleek white sleeveless gown with a deep neckline and a plunging front, a silver skull-shaped belt buckle at the waist and long white gloves and boots. Smooth blue skin on her face and arms.",
+    "must": [
+      "blue skin",
+      "red hair",
+      "yellow eyes",
+      "white dress",
+      "skull belt buckle",
+      "white gloves"
+    ],
+    "avoid": [
+      "green skin",
+      "black suit"
+    ],
+    "pose": "Standing tall and upright, one hand lightly on her hip, a cool knowing smile.",
+    "setting": "A dim rooftop at night with pale moonlight.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mystique_(comics)"
+    ]
+  },
+  {
+    "slug": "sabretooth",
+    "gender": "m",
+    "adult": true,
+    "subject": "Sabretooth, the feral clawed killer, in his fur-collared costume.",
+    "look": "Massive, hunched-shoulder predator with a shaggy blond mane, long fangs and thick pointed claws. Classic costume is a tawny orange-brown bodysuit with a thick shaggy brown fur collar around his neck and shoulders, black belt and boots. Wide muscular frame.",
+    "must": [
+      "shaggy blond mane",
+      "long fangs",
+      "long claws",
+      "fur collar",
+      "tawny orange-brown suit",
+      "muscular build"
+    ],
+    "avoid": [
+      "green skin",
+      "helmet"
+    ],
+    "pose": "Standing tall and upright with claws extended at his sides, a fierce stare.",
+    "setting": "A moonlit forest clearing.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sabretooth_(character)"
+    ]
+  },
+  {
+    "slug": "apocalypse",
+    "gender": "m",
+    "adult": true,
+    "subject": "Apocalypse, the ancient blue-skinned mutant warlord.",
+    "look": "Towering, hugely muscular figure with steel-blue skin and a stern, narrow, ageless face with a black marking around the eyes. Wears dark armour with silver and red trim, gold-plated shoulder plates and a dark cape; a short ridged helmet crowns his head. He carries a tall staff in one hand.",
+    "must": [
+      "steel-blue skin",
+      "towering muscular build",
+      "dark armour with silver trim",
+      "black markings around eyes",
+      "stern face",
+      "tall staff"
+    ],
+    "avoid": [
+      "green skin",
+      "wings"
+    ],
+    "pose": "Standing tall and upright with one hand on a tall staff, arms steady, calm menace.",
+    "setting": "An ancient temple hall lit by blue light.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Apocalypse_(character)"
+    ]
+  },
+  {
+    "slug": "mysterio",
+    "gender": "m",
+    "adult": true,
+    "subject": "Mysterio, the illusionist in the fishbowl helmet.",
+    "look": "Slim man whose head is a tall glass fishbowl helmet filled with swirling smoke. He wears a bright green bodysuit, a flowing green cape and a gold collar, with gold gloves and boots and a wide gold belt. Silhouette is the round glass dome above a long cape.",
+    "must": [
+      "glass fishbowl helmet with swirling smoke",
+      "green cape",
+      "green bodysuit",
+      "gold collar",
+      "gold gloves and boots"
+    ],
+    "avoid": [
+      "mask",
+      "red suit"
+    ],
+    "pose": "Standing tall and upright, cape hanging behind him, one arm raised in a grand showman's gesture.",
+    "setting": "A theatre-like rooftop at night with drifting green smoke.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mysterio"
+    ]
+  },
+  {
+    "slug": "doctor-octopus",
+    "gender": "m",
+    "adult": true,
+    "subject": "Doctor Octopus, the scientist with four mechanical arms.",
+    "look": "Stocky, middle-aged man with a mushroom-shaped brown bowl haircut and round, tinted glasses. He wears an olive green jumpsuit with a yellow-gold collar, belt and boots. Four long, segmented steel tentacle arms with clawed pincers rise from a harness on his back, silhouetted above his head.",
+    "must": [
+      "four steel tentacle arms from his back",
+      "bowl haircut",
+      "round tinted glasses",
+      "olive green jumpsuit",
+      "yellow-gold collar and belt"
+    ],
+    "avoid": [
+      "mask",
+      "long hair"
+    ],
+    "pose": "Standing tall and upright, the four metal tentacles arched elegantly above him.",
+    "setting": "A gleaming science laboratory.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Doctor_Octopus"
+    ]
+  },
+  {
+    "slug": "sandman",
+    "gender": "m",
+    "adult": true,
+    "subject": "Sandman, the sand-bodied criminal in his striped shirt.",
+    "look": "Broad, heavy-set man with short sandy hair and a craggy face, his skin textured like sand. He wears a green and tan striped long-sleeved shirt, brown trousers and boots. A hint of drifting sand trails off his shoulders and arms.",
+    "must": [
+      "sandy craggy face",
+      "green and tan striped shirt",
+      "brown trousers",
+      "drifting sand trails",
+      "broad heavy build"
+    ],
+    "avoid": [
+      "mask",
+      "cape"
+    ],
+    "pose": "Standing tall and upright, fists at his sides, sand swirling at his feet.",
+    "setting": "A desert dune under a bright sky.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandman_(Marvel_Comics)"
+    ]
+  },
+  {
+    "slug": "vulture",
+    "gender": "m",
+    "adult": true,
+    "subject": "Vulture, the winged elderly thief in a green suit.",
+    "look": "Gaunt, elderly man with a bald head fringed with white hair, a beaky nose and sharp eyes. He wears a green bodysuit with a bright yellow ruff collar and a pair of large green feathered wings extending from his back. Yellow gloves and boots.",
+    "must": [
+      "large green wings from the back",
+      "bald head with white fringe",
+      "yellow ruff collar",
+      "green bodysuit",
+      "gaunt hawk-nosed face"
+    ],
+    "avoid": [
+      "mask",
+      "red costume"
+    ],
+    "pose": "Standing tall and upright with the wings spread wide behind him, chin high.",
+    "setting": "A rooftop at dusk with a pale sky.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vulture_(Marvel_Comics)"
+    ]
+  },
+  {
+    "slug": "lizard",
+    "gender": "m",
+    "adult": true,
+    "subject": "The Lizard, the reptilian monster in a torn white lab coat.",
+    "look": "Huge, hulking reptilian humanoid with bright green scaly skin, a long snout with sharp teeth, a heavy tail and clawed hands. He wears a tattered white lab coat over purple trousers, with no shirt visible. Yellow slit-pupil eyes.",
+    "must": [
+      "green scaly skin",
+      "reptilian snout with teeth",
+      "long tail",
+      "torn white lab coat",
+      "purple trousers",
+      "yellow eyes"
+    ],
+    "avoid": [
+      "mask",
+      "wings"
+    ],
+    "pose": "Standing tall and upright with the tail curling behind, claws loose at his sides.",
+    "setting": "A damp stone sewer chamber.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lizard_(Marvel_Comics)"
+    ]
+  },
+  {
+    "slug": "kraven-the-hunter",
+    "gender": "m",
+    "adult": true,
+    "subject": "Kraven the Hunter in his lion-mane vest.",
+    "look": "Powerfully built, broad-chested man with a thick dark beard and a lean, hard face, bare muscular arms. He wears a sleeveless vest of tawny lion-mane fur, tan trousers and brown boots with a wide hunting belt. A hunting knife hangs at his belt.",
+    "must": [
+      "lion-mane fur vest",
+      "bare muscular arms",
+      "dark beard",
+      "tan trousers and boots",
+      "hunting knife on belt"
+    ],
+    "avoid": [
+      "mask",
+      "cape"
+    ],
+    "pose": "Standing tall and upright, chest forward, one hand resting at his belt, a keen hunter's stare.",
+    "setting": "A jungle clearing at dusk.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kraven_the_Hunter"
+    ]
+  },
+  {
+    "slug": "electro",
+    "gender": "m",
+    "adult": true,
+    "subject": "Electro, the lightning villain in green and yellow.",
+    "look": "Lean man whose face is hidden behind a bright yellow star-shaped mask with bolt-shaped cutouts around the eyes. He wears a green bodysuit with a yellow lightning-bolt collar, yellow gloves and boots. Crackling blue-white electricity wraps his arms.",
+    "must": [
+      "yellow star-shaped mask",
+      "green bodysuit",
+      "yellow lightning-bolt collar",
+      "yellow gloves and boots",
+      "crackling electricity"
+    ],
+    "avoid": [
+      "cape",
+      "red suit"
+    ],
+    "pose": "Standing tall and upright, arms slightly out and lit by crackling blue electricity.",
+    "setting": "A rooftop at night during a storm.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Electro_(Marvel_Comics)"
+    ]
+  },
+  {
+    "slug": "carnage",
+    "gender": "m",
+    "adult": true,
+    "subject": "Carnage, the crimson symbiote.",
+    "look": "Hulking figure covered in a glossy crimson symbiote with black swirling veins, a wide white-eyed snarling face with a huge toothy grin, and sharp red tendrils snaking from his arms. Silhouette of long writhing tendrils on a muscular frame.",
+    "must": [
+      "crimson symbiote body",
+      "black veins",
+      "white eyes",
+      "toothy grin",
+      "red tendrils"
+    ],
+    "avoid": [
+      "mask",
+      "cape"
+    ],
+    "pose": "Standing tall and upright, two red tendrils curling calmly from his shoulders.",
+    "setting": "A dark ruin with red light.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carnage_(character)"
+    ]
+  },
+  {
+    "slug": "bullseye",
+    "gender": "m",
+    "adult": true,
+    "subject": "Bullseye, the assassin with the target on his forehead.",
+    "look": "Lean, athletic man in a dark navy bodysuit with a full cowl topped with short pointed horn-like ears, and a bold white-and-black bullseye target on his forehead and chest. He wears a white belt, white gloves and dark boots. A small handful of playing cards in his raised hand.",
+    "must": [
+      "navy bodysuit",
+      "cowl with pointed ears",
+      "bullseye target on forehead",
+      "bullseye on chest",
+      "white belt",
+      "playing cards in hand"
+    ],
+    "avoid": [
+      "red suit",
+      "cape"
+    ],
+    "pose": "Standing tall and upright, one hand holding playing cards, a confident smirk behind the cowl.",
+    "setting": "A rooftop at night.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bullseye_(comics)"
+    ]
+  },
+  {
+    "slug": "taskmaster",
+    "gender": "m",
+    "adult": true,
+    "subject": "Taskmaster, the skull-masked mercenary.",
+    "look": "Tall, athletic man with a white skull-like face mask beneath a deep blue hood and long blue cape, dark blue bodysuit and belt. He holds a round shield on one arm and a straight sword in his other hand.",
+    "must": [
+      "white skull mask",
+      "blue hood and cape",
+      "dark blue bodysuit",
+      "round shield",
+      "straight sword"
+    ],
+    "avoid": [
+      "red suit",
+      "wings"
+    ],
+    "pose": "Standing tall and upright, shield on one arm and sword in the other hand, a poised fighter's stance.",
+    "setting": "A dim training hall.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Taskmaster_(comics)"
+    ]
+  },
+  {
+    "slug": "mandarin",
+    "gender": "m",
+    "adult": true,
+    "subject": "The Mandarin, master of ten rings.",
+    "look": "Tall, regal man with a stern face, a thin curved moustache and a pointed black beard. He wears a long deep green robe with gold trim and a high collar, and a golden crown-like headpiece. A ring glows on each of his ten fingers, with different colours.",
+    "must": [
+      "ten glowing rings on fingers",
+      "deep green robe with gold trim",
+      "high collar",
+      "thin curved moustache",
+      "pointed beard"
+    ],
+    "avoid": [
+      "armour",
+      "mask"
+    ],
+    "pose": "Standing tall and upright with both hands raised before him showing glowing rings.",
+    "setting": "A grand palace hall lit by torches.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mandarin_(comics)"
+    ]
+  },
+  {
+    "slug": "abomination",
+    "gender": "m",
+    "adult": true,
+    "subject": "Abomination, the scaly gamma monster.",
+    "look": "Huge hulking humanoid with scaly green skin, pointed ears, a ridged brow, heavy fins along the arms and a wide mouth with fangs. He wears torn dark trunks and wrist bands. Muscular, towering build.",
+    "must": [
+      "scaly green skin",
+      "pointed fin ears",
+      "ridged brow",
+      "fangs",
+      "torn dark trunks",
+      "towering muscles"
+    ],
+    "avoid": [
+      "armour",
+      "cape"
+    ],
+    "pose": "Standing tall and upright with arms at his sides, a heavy stare.",
+    "setting": "A rocky desert canyon.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abomination_(character)"
+    ]
+  },
+  {
+    "slug": "hela",
+    "gender": "f",
+    "adult": true,
+    "subject": "Hela, the Asgardian goddess of death.",
+    "look": "Tall, slender, pale-skinned woman with long jet-black hair and a tall black antler-like crown. She wears a green and black bodysuit with a high collar, a flowing black cape and green gloves and boots. Cold green eyes with a stern face.",
+    "must": [
+      "tall black antler-like crown",
+      "green and black costume",
+      "flowing black cape",
+      "pale skin",
+      "long black hair",
+      "green eyes"
+    ],
+    "avoid": [
+      "armour",
+      "wings"
+    ],
+    "pose": "Standing tall and upright, cape drifting, head high with a cold gaze.",
+    "setting": "A gloomy stone hall with green mist.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hela_(comics)"
+    ]
+  },
+  {
+    "slug": "kang-the-conqueror",
+    "gender": "m",
+    "adult": true,
+    "subject": "Kang the Conqueror, the time-travelling tyrant.",
+    "look": "Imposing man in purple armour with a green tunic, a tall purple helmet with a central ridge that hides his face except for his stern eyes, a green cape and gold trim. Wide shoulders and metal gauntlets.",
+    "must": [
+      "purple armour",
+      "tall purple helmet with a ridge",
+      "green tunic and cape",
+      "gold trim",
+      "metal gauntlets"
+    ],
+    "avoid": [
+      "mask",
+      "wings"
+    ],
+    "pose": "Standing tall and upright, chin high, one hand resting on his belt.",
+    "setting": "A futuristic chamber with glowing machines.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kang_the_Conqueror"
+    ]
+  },
+  {
+    "slug": "modok",
+    "gender": "m",
+    "adult": true,
+    "subject": "MODOK, the giant-headed scientist in a hovering chair.",
+    "look": "Tiny pale body strapped into a hovering golden chair, topped by a gigantic bald pale head with a heavy brow, large pointed ears and a permanent scowl. He wears a bright yellow and red jumpsuit with a wide collar. The chair has glowing jets below.",
+    "must": [
+      "gigantic bald pale head",
+      "tiny body",
+      "hovering golden chair",
+      "scowling face",
+      "yellow and red jumpsuit"
+    ],
+    "avoid": [
+      "mask",
+      "wings"
+    ],
+    "pose": "Floating upright and poised in his chair with a smug glare.",
+    "setting": "A bright laboratory.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/M.O.D.O.K."
+    ]
+  },
+  {
+    "slug": "juggernaut",
+    "gender": "m",
+    "adult": true,
+    "subject": "Juggernaut, the unstoppable armoured giant.",
+    "look": "Colossal, barrel-chested man in a crimson and orange armoured suit with a conical helmet covering his head and face except the eyes and mouth. He wears a wide gold belt, thick gauntlets and heavy boots. Huge shoulders and a broad silhouette.",
+    "must": [
+      "crimson armoured suit",
+      "conical helmet",
+      "wide gold belt",
+      "thick gauntlets",
+      "colossal build"
+    ],
+    "avoid": [
+      "cape",
+      "wings"
+    ],
+    "pose": "Standing tall and upright, fists clenched at his sides, a calm threatening stare.",
+    "setting": "A ruined stone temple.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juggernaut_(comics)"
+    ]
+  },
+  {
+    "slug": "dormammu",
+    "gender": "m",
+    "adult": true,
+    "subject": "Dormammu, the flame-headed ruler of the Dark Dimension.",
+    "look": "Tall, imposing sorcerer whose head is a roaring white and blue flame with glowing eyes. He wears a dark blue robe with a high collar, a long cape and gold trim at the shoulders and belt. Silhouette of a flaming head above broad shoulders.",
+    "must": [
+      "flaming head",
+      "dark blue robe",
+      "high collar",
+      "long cape",
+      "gold trim"
+    ],
+    "avoid": [
+      "mask",
+      "wings"
+    ],
+    "pose": "Standing tall and upright, arms lowered, flames rising calmly from his head.",
+    "setting": "A dark dimension of swirling purple clouds.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dormammu"
+    ]
+  }
+]

@@ -1,0 +1,171 @@
+{
+  "slug": "red-hood-jason-todd",
+  "name": "Red Hood",
+  "universe": "dc",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "realName": "Jason Peter Todd",
+  "summary": "Batman's second Robin, killed by the Joker and brought back as a hard-edged vigilante. Jason Todd's Red Hood works outside Batman's no-kill code.",
+  "origin": "Jason Todd debuted as a Robin in Batman #357 in 1983, created by Gerry Conway and Don Newton, and was reintroduced as a street kid who tried to steal the Batmobile's tyres in 1987. Fans voted by phone in 1988, and the result left him dead at the Joker's hands in A Death in the Family. Years later he returned, was revealed as the masked Red Hood, and clashed with Batman over lethal methods. He now acts as an anti-hero in the Bat-family orbit.",
+  "creators": [
+    "Gerry Conway (writer)",
+    "Don Newton (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Batman",
+    "issue": "357",
+    "year": 1983
+  },
+  "powers": [
+    "Expert marksman and gunfighter",
+    "Master of martial arts",
+    "Skilled detective",
+    "Peak human conditioning",
+    "Gadget and weapons expert"
+  ],
+  "affiliations": [
+    "Batman Family",
+    "Outlaws",
+    "Red Hood and the Outlaws"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1983",
+      "title": "Enter Jason Todd",
+      "beat": "Jason first appears in Batman #357 in 1983 before his Robin role is reworked a few years later."
+    },
+    {
+      "era": "A Death in the Family",
+      "years": "1988",
+      "title": "The fan vote",
+      "beat": "Readers vote by phone and Jason is killed by the Joker."
+    },
+    {
+      "era": "Hush",
+      "years": "2002",
+      "title": "The return",
+      "beat": "Jason's return is hinted at in the Hush storyline, and he is later revealed as the Red Hood."
+    },
+    {
+      "era": "Under the Hood",
+      "years": "2005",
+      "title": "Red Hood unmasked",
+      "beat": "Judd Winick writes the Under the Hood storyline, revealing Jason as the Red Hood."
+    },
+    {
+      "era": "Outlaws",
+      "years": "2011",
+      "title": "Red Hood and the Outlaws",
+      "beat": "Scott Lobdell launches a monthly series about Jason running with other outcasts."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "DC let fans decide his fate with a phone vote in 1988, and the margin was razor-thin.",
+      "spice": 3
+    },
+    {
+      "type": "fact",
+      "text": "The Red Hood name echoes the Joker's old Red Hood persona.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Many readers disliked Jason's early Robin run, which is why the 1988 vote went the way it did.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "His return in Batman: Under the Hood was a major comic book event.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How was Jason Todd's 1988 fate decided?",
+      "options": [
+        "A contest",
+        "A fan phone vote",
+        "A coin toss",
+        "A writer's draw"
+      ],
+      "answer": 1,
+      "why": "Readers voted by phone."
+    },
+    {
+      "q": "Which villain killed Jason Todd in the comics?",
+      "options": [
+        "Two-Face",
+        "Bane",
+        "Joker",
+        "Penguin"
+      ],
+      "answer": 2,
+      "why": "The Joker."
+    },
+    {
+      "q": "Which writer revealed Jason as the Red Hood in 2005?",
+      "options": [
+        "Frank Miller",
+        "Alan Moore",
+        "Grant Morrison",
+        "Judd Winick"
+      ],
+      "answer": 3,
+      "why": "Judd Winick wrote the Red Hood reveal."
+    }
+  ],
+  "rivals": [
+    "joker"
+  ],
+  "allies": [
+    "batman",
+    "nightwing",
+    "robin-tim-drake",
+    "batgirl"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#b3141a",
+      "c2": "#1a1a1a",
+      "c3": "#e8e8e8"
+    },
+    "motif": "shadow",
+    "mood": "dark",
+    "tagline": "Back from the grave, still angry."
+  },
+  "timeline": [
+    {
+      "year": 1983,
+      "kind": "debut",
+      "title": "Jason Todd debuts",
+      "note": "Batman #357 introduces Jason Todd."
+    },
+    {
+      "year": 1988,
+      "kind": "death",
+      "title": "A Death in the Family",
+      "note": "Jason dies after a fan phone vote."
+    },
+    {
+      "year": 2005,
+      "kind": "return",
+      "title": "Red Hood revealed",
+      "note": "Under the Hood reveals Jason as the Red Hood.",
+      "with": "joker"
+    },
+    {
+      "year": 2011,
+      "kind": "comic",
+      "title": "Red Hood and the Outlaws",
+      "note": "Jason headlines a monthly series with a team of outcasts."
+    }
+  ],
+  "heat": 74,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Jason_Todd"
+  }
+}

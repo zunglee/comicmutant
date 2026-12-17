@@ -1,0 +1,179 @@
+{
+  "slug": "mystique",
+  "name": "Mystique",
+  "realName": "Raven Darkholme",
+  "universe": "marvel",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A blue-skinned shapeshifter who can become anyone, Raven Darkholme has led the Brotherhood of Evil Mutants and raised Rogue and Nightcrawler on her own twisted terms.",
+  "origin": "Raven Darkholme can copy any person's face, voice and body, and she has spent decades using that gift for spying, theft and terrorism. Chris Claremont and Dave Cockrum created her, and she debuted in Ms. Marvel #16 in 1978 as a master of disguise working in plain sight. Later stories made her the leader of the Brotherhood of Evil Mutants, the long-time partner of the precognitive Destiny and the mother of the X-Man Nightcrawler. She also took in a young Rogue and trained her as an agent, though that bond ended badly for both of them.",
+  "creators": [
+    "Chris Claremont (writer)",
+    "Dave Cockrum (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Ms. Marvel",
+    "issue": "16",
+    "year": 1978
+  },
+  "powers": [
+    "Perfect shapeshifting",
+    "Master of disguise and infiltration",
+    "Superb hand-to-hand fighter",
+    "Slowed ageing"
+  ],
+  "affiliations": [
+    "Brotherhood of Evil Mutants",
+    "Freedom Force"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1978",
+      "title": "A master of disguise",
+      "beat": "Ms. Marvel #16 introduces Raven Darkholme, a shapeshifting agent who infiltrates the hero's circle in a series of false identities."
+    },
+    {
+      "era": "Brotherhood",
+      "years": "1981",
+      "title": "Leading the Brotherhood",
+      "beat": "The Days of Future Past story in Uncanny X-Men shows Mystique at the head of a Brotherhood of Evil Mutants that sets a grim future in motion."
+    },
+    {
+      "era": "Rogue",
+      "years": "1983",
+      "title": "The protege walks",
+      "beat": "Her adopted daughter Rogue leaves her side and joins the X-Men, a betrayal that shapes Mystique's feud with the team for years."
+    },
+    {
+      "era": "Freedom Force",
+      "years": "1985",
+      "title": "Working for the government",
+      "beat": "Mystique leads Freedom Force, a team of reformed villains who are sent out on official missions and often end up in clashes with the X-Men."
+    },
+    {
+      "era": "Solo series",
+      "years": "2003",
+      "title": "Her own book",
+      "beat": "Marvel gives Mystique an ongoing series of her own, casting her as a spy and fixer who plays several sides against each other."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Mystique is Nightcrawler's mother, a link that later drives some of the X-Men's family drama.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "Her partner Destiny is a precognitive who sees visions of the future.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Her skull-buckled white dress has been one of the most copied Marvel villain costumes in animation.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Mystique is a mutant, but her power is physical transformation rather than blasts or energy.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is Mystique's main power?",
+      "options": [
+        "Flight",
+        "Shapeshifting",
+        "Telepathy",
+        "Super strength"
+      ],
+      "answer": 1,
+      "why": "She can copy anyone's body."
+    },
+    {
+      "q": "Which X-Man is Mystique's son?",
+      "options": [
+        "Cyclops",
+        "Nightcrawler",
+        "Beast",
+        "Gambit"
+      ],
+      "answer": 1,
+      "why": "Kurt Wagner, Nightcrawler."
+    },
+    {
+      "q": "In which comic did Mystique debut?",
+      "options": [
+        "X-Men #1",
+        "Ms. Marvel #16",
+        "Avengers #8",
+        "Iron Fist #14"
+      ],
+      "answer": 1,
+      "why": "Ms. Marvel #16 in 1978."
+    }
+  ],
+  "rivals": [
+    "professor-x",
+    "wolverine"
+  ],
+  "allies": [
+    "sabretooth",
+    "magneto"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#1f4fb3",
+      "c2": "#f2f2f2",
+      "c3": "#d1202a"
+    },
+    "motif": "shadow",
+    "mood": "dark",
+    "tagline": "Every face is a costume she has not tried yet."
+  },
+  "timeline": [
+    {
+      "year": 1978,
+      "kind": "debut",
+      "title": "Ms. Marvel #16",
+      "note": "Mystique debuts as a shapeshifting spy by Chris Claremont and Dave Cockrum."
+    },
+    {
+      "year": 1981,
+      "kind": "comic",
+      "title": "Days of Future Past",
+      "note": "Uncanny X-Men puts Mystique in charge of the Brotherhood in a bleak future timeline."
+    },
+    {
+      "year": 1983,
+      "kind": "turn",
+      "title": "Rogue defects",
+      "note": "Rogue leaves Mystique and joins the X-Men."
+    },
+    {
+      "year": 1985,
+      "kind": "turn",
+      "title": "Freedom Force",
+      "note": "Mystique leads Freedom Force, a government-backed team of former villains."
+    },
+    {
+      "year": 1992,
+      "kind": "screen",
+      "title": "Animated X-Men",
+      "note": "X-Men: The Animated Series brings Mystique to a wider audience."
+    },
+    {
+      "year": 2003,
+      "kind": "comic",
+      "title": "Her own series",
+      "note": "Mystique gets a solo ongoing series about a spy for hire."
+    }
+  ],
+  "heat": 60,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Mystique_(comics)"
+  }
+}

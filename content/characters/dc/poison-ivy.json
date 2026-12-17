@@ -1,0 +1,178 @@
+{
+  "slug": "poison-ivy",
+  "name": "Poison Ivy",
+  "realName": "Pamela Lillian Isley",
+  "universe": "dc",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "summary": "A botanist who can control plants and shrug off any poison. Poison Ivy fights for the green world, and sometimes the green world fights back.",
+  "origin": "Pamela Isley was a brilliant, shy botanist in Gotham before a mad scientist's experiments made her immune to poison and gave her command over plants. She became Poison Ivy, a eco-radical who thinks people have done too much harm to nature. Robert Kanigher and Carmine Infantino introduced her in Batman #181 in 1966. Over time she moved from simple femme fatale to a complicated figure, sometimes a villain, sometimes an ally of Batman's circle, and a close friend of Harley Quinn.",
+  "creators": [
+    "Robert Kanigher (writer)",
+    "Carmine Infantino (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Batman",
+    "issue": "181",
+    "year": 1966
+  },
+  "powers": [
+    "Plant control",
+    "Pheromones that sway the will",
+    "Immune to toxins",
+    "Expert botanist"
+  ],
+  "affiliations": [
+    "Gotham City Sirens",
+    "Birds of Prey",
+    "Suicide Squad",
+    "Secret Six"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1966",
+      "title": "Femme fatale",
+      "beat": "Poison Ivy debuts in Batman #181 as a seductive thief with plant-based tricks."
+    },
+    {
+      "era": "Eco-radical",
+      "years": "1980s",
+      "title": "Green cause",
+      "beat": "Over the 1980s she becomes more of a fierce defender of plants against human harm."
+    },
+    {
+      "era": "Best friends",
+      "years": "1992",
+      "title": "Pretty Poison",
+      "beat": "The animated series gives her a tragic origin and a lasting friendship with Harley Quinn."
+    },
+    {
+      "era": "Sirens",
+      "years": "2009",
+      "title": "Gotham City Sirens",
+      "beat": "Ivy teams with Catwoman and Harley as an uneasy trio sharing a hideout."
+    },
+    {
+      "era": "Solo",
+      "years": "2022",
+      "title": "Her own book",
+      "beat": "A solo series written by G. Willow Wilson puts her at the centre as a planet-minded antihero."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "She first appeared in Batman #181 in 1966.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Her friendship with Harley Quinn started in the animated series and carried into the comics.",
+      "spice": 1
+    },
+    {
+      "type": "myth",
+      "text": "Poison Ivy's powers come only from her kiss.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "She was meant to be a one-off glamour villain, yet became one of Batman's most lasting foes.",
+      "spice": 2
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who is Poison Ivy's closest friend among Gotham villains?",
+      "options": [
+        "Joker",
+        "Harley Quinn",
+        "Penguin",
+        "Catwoman"
+      ],
+      "answer": 1,
+      "why": "Harley Quinn."
+    },
+    {
+      "q": "What is Poison Ivy's real name?",
+      "options": [
+        "Selina Kyle",
+        "Barbara Gordon",
+        "Pamela Isley",
+        "Harleen Quinzel"
+      ],
+      "answer": 2,
+      "why": "Pamela Isley."
+    },
+    {
+      "q": "What was her job before she turned villain?",
+      "options": [
+        "Chemist",
+        "Physician",
+        "Police officer",
+        "Botanist"
+      ],
+      "answer": 3,
+      "why": "She was a botanist."
+    },
+    {
+      "q": "In which year did she debut?",
+      "options": [
+        "1966",
+        "1940",
+        "1952",
+        "1978"
+      ],
+      "answer": 0,
+      "why": "Batman #181, 1966."
+    }
+  ],
+  "rivals": [
+    "batman"
+  ],
+  "allies": [
+    "harley-quinn"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#1f7a3a",
+      "c2": "#0a2e1a",
+      "c3": "#c0392b"
+    },
+    "motif": "nature",
+    "mood": "dark",
+    "tagline": "Roots deeper than any city."
+  },
+  "timeline": [
+    {
+      "year": 1966,
+      "kind": "debut",
+      "title": "Gotham's green menace",
+      "note": "Batman #181 introduces Pamela Isley as Poison Ivy."
+    },
+    {
+      "year": 1992,
+      "kind": "screen",
+      "title": "Pretty Poison",
+      "note": "Batman: The Animated Series reshapes her as a tragic eco-villain and Harley's friend."
+    },
+    {
+      "year": 2009,
+      "kind": "comic",
+      "title": "Gotham City Sirens",
+      "note": "Ivy, Harley and Catwoman share a home in the Sirens series."
+    },
+    {
+      "year": 2022,
+      "kind": "comic",
+      "title": "Poison Ivy solo",
+      "note": "A series by G. Willow Wilson makes her the lead."
+    }
+  ],
+  "heat": 82,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Poison_Ivy_(character)"
+  }
+}

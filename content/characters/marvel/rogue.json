@@ -1,0 +1,183 @@
+{
+  "slug": "rogue",
+  "name": "Rogue",
+  "realName": "Anna Marie",
+  "universe": "marvel",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A mutant who absorbs powers and memories by touch. Rogue is a Southern X-Man with super-strength and flight, and her skin contact is both her curse and her power.",
+  "origin": "Rogue debuted in Avengers Annual #10 in 1981, created by Chris Claremont and Michael Golden, as a villain in Mystique's Brotherhood. Anna Marie touches someone and takes their strength, abilities and memories, and a fateful touch of Carol Danvers gave her flight and super-strength. She later turns to the X-Men and becomes a hero. Her story is about wanting contact she cannot have, and her Southern charm and fierce loyalty make her popular. She is often paired with Gambit.",
+  "creators": [
+    "Chris Claremont (writer)",
+    "Michael Golden (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Avengers Annual",
+    "issue": "10",
+    "year": 1981
+  },
+  "powers": [
+    "Absorbs powers and memories by touch",
+    "Super-strength and flight",
+    "Near-invulnerability",
+    "Skilled brawler"
+  ],
+  "affiliations": [
+    "X-Men",
+    "Brotherhood of Mutants",
+    "Avengers",
+    "Uncanny Avengers"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1981",
+      "title": "Villain",
+      "beat": "Rogue debuts in Avengers Annual #10 as a member of Mystique's Brotherhood."
+    },
+    {
+      "era": "Carol Danvers",
+      "years": "1981",
+      "title": "Stolen powers",
+      "beat": "She absorbs Carol Danvers' powers and memories, leaving Carol in trouble."
+    },
+    {
+      "era": "Joining the X-Men",
+      "years": "1983",
+      "title": "A new hero",
+      "beat": "Rogue joins the X-Men in Uncanny X-Men #171, shocking everyone."
+    },
+    {
+      "era": "Gambit",
+      "years": "1990s",
+      "title": "A long romance",
+      "beat": "Her relationship with Gambit becomes a defining X-Men love story."
+    },
+    {
+      "era": "Avengers",
+      "years": "2010s",
+      "title": "Team player",
+      "beat": "Rogue works with the Avengers in the Uncanny Avengers and other series."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Rogue is one of the few X-Men to have started as a villain.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Her white hair streak is one of her signature looks.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "She is a fan favourite who has appeared in cartoons, games and many comics.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "She cannot touch anyone without absorbing their powers, which shapes her whole life.",
+      "spice": 2
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What happens when Rogue touches someone?",
+      "options": [
+        "She absorbs their powers and memories",
+        "She heals them",
+        "She freezes them",
+        "She teleports them"
+      ],
+      "answer": 0,
+      "why": "She absorbs their powers and memories."
+    },
+    {
+      "q": "Which hero's powers did Rogue permanently take?",
+      "options": [
+        "Wasp",
+        "Carol Danvers",
+        "Storm",
+        "Jean Grey"
+      ],
+      "answer": 1,
+      "why": "Carol Danvers."
+    },
+    {
+      "q": "What accent does Rogue have?",
+      "options": [
+        "French",
+        "German",
+        "Southern American",
+        "British"
+      ],
+      "answer": 2,
+      "why": "Southern American."
+    },
+    {
+      "q": "Who is her longtime love interest?",
+      "options": [
+        "Cyclops",
+        "Wolverine",
+        "Nightcrawler",
+        "Gambit"
+      ],
+      "answer": 3,
+      "why": "Gambit."
+    }
+  ],
+  "rivals": [
+    "magneto"
+  ],
+  "allies": [
+    "gambit",
+    "wolverine",
+    "storm",
+    "captain-marvel"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#2e7d32",
+      "c2": "#f4c542",
+      "c3": "#6b4423"
+    },
+    "motif": "strength",
+    "mood": "light",
+    "tagline": "A touch that costs her everything."
+  },
+  "timeline": [
+    {
+      "year": 1981,
+      "kind": "debut",
+      "title": "Avengers Annual #10",
+      "note": "Rogue debuts as a villain."
+    },
+    {
+      "year": 1981,
+      "kind": "turn",
+      "title": "Carol Danvers",
+      "note": "She takes Carol Danvers' powers and memories.",
+      "with": "captain-marvel"
+    },
+    {
+      "year": 1983,
+      "kind": "turn",
+      "title": "Joining the X-Men",
+      "note": "Rogue joins the X-Men in Uncanny X-Men #171."
+    },
+    {
+      "year": 1990,
+      "kind": "legacy",
+      "title": "Gambit romance",
+      "note": "Her romance with Gambit becomes central to X-Men comics.",
+      "with": "gambit"
+    }
+  ],
+  "heat": 85,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Rogue_(Marvel_Comics)"
+  }
+}

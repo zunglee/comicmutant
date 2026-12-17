@@ -1,0 +1,194 @@
+{
+  "slug": "nick-fury",
+  "name": "Nick Fury",
+  "realName": "Nicholas Joseph Fury",
+  "universe": "marvel",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A one-eyed super-spy and the long-time director of S.H.I.E.L.D. Nick Fury began as a World War II sergeant and became Marvel's master of secrets, strategy and tough decisions.",
+  "origin": "Nick Fury first showed up leading a rough-and-ready army squad in Sgt. Fury and His Howling Commandos #1 in 1963, from Stan Lee and Jack Kirby. The same team later reimagined him as a modern spy in Fantastic Four #21, and from 1965 he ran the spy agency S.H.I.E.L.D. A wartime blast cost him an eye, and a special serum, the Infinity Formula, keeps him fit decades past his years. He is a brawler, marksman and schemer who sends heroes into danger and carries the weight of it.",
+  "creators": [
+    "Stan Lee (writer)",
+    "Jack Kirby (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Sgt. Fury and His Howling Commandos",
+    "issue": "1",
+    "year": 1963
+  },
+  "powers": [
+    "Master spy and strategist",
+    "Expert marksman and hand-to-hand fighter",
+    "Infinity Formula slows his aging",
+    "Command of S.H.I.E.L.D. resources"
+  ],
+  "affiliations": [
+    "S.H.I.E.L.D.",
+    "Howling Commandos",
+    "Avengers",
+    "Secret Warriors"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1963",
+      "title": "The sergeant",
+      "beat": "Nick Fury leads the Howling Commandos, a mixed squad of misfits fighting behind enemy lines in World War II."
+    },
+    {
+      "era": "Spy era",
+      "years": "1963–1965",
+      "title": "From soldier to spymaster",
+      "beat": "Fantastic Four #21 shows an older Fury working for the CIA, and in 1965 he becomes director of the new agency S.H.I.E.L.D."
+    },
+    {
+      "era": "Steranko",
+      "years": "1966–1968",
+      "title": "Pop-art spy",
+      "beat": "Artist Jim Steranko turns Fury's spy adventures into bold, experimental comics that influence comic art for years."
+    },
+    {
+      "era": "Ultimate",
+      "years": "2002",
+      "title": "A different Fury",
+      "beat": "The Ultimates relaunches Fury as a harder, modern director, drawn with a famous actor's look."
+    },
+    {
+      "era": "Secret War",
+      "years": "2004",
+      "title": "Going rogue",
+      "beat": "In Secret War, Fury quietly organises a hit on a foreign dictator and the heroes who learn of it are furious."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "His eye patch comes from a wartime mortar blast, and in the comics he first wore it as a sergeant.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Fury debuted in a war comic, then returned as a spy only a few months later.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "The Ultimate version was drawn to look like actor Samuel L. Jackson, years before the actor took the role on screen.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "His Infinity Formula slows his aging but needs a fresh dose regularly.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What agency does Nick Fury lead?",
+      "options": [
+        "S.H.I.E.L.D.",
+        "H.A.M.M.E.R.",
+        "A.I.M.",
+        "Hydra"
+      ],
+      "answer": 0,
+      "why": "He directs S.H.I.E.L.D."
+    },
+    {
+      "q": "What is the name of his World War II squad?",
+      "options": [
+        "The Thunderbolts",
+        "The Invaders",
+        "The Howling Commandos",
+        "The Avengers"
+      ],
+      "answer": 2,
+      "why": "The Howling Commandos."
+    },
+    {
+      "q": "What serum slows Fury's aging?",
+      "options": [
+        "Infinity Formula",
+        "Gamma Serum",
+        "Super-Soldier Serum",
+        "Terrigen Mist"
+      ],
+      "answer": 0,
+      "why": "The Infinity Formula."
+    },
+    {
+      "q": "Which artist gave Fury's 1960s spy comics a bold pop-art look?",
+      "options": [
+        "Todd McFarlane",
+        "Rob Liefeld",
+        "John Byrne",
+        "Jim Steranko"
+      ],
+      "answer": 3,
+      "why": "Jim Steranko."
+    }
+  ],
+  "rivals": [
+    "red-skull"
+  ],
+  "allies": [
+    "captain-america",
+    "iron-man",
+    "black-widow",
+    "hawkeye"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#14233c",
+      "c2": "#e8e8e8",
+      "c3": "#c8102e"
+    },
+    "motif": "shadow",
+    "mood": "dark",
+    "tagline": "Always three moves ahead of the other side."
+  },
+  "timeline": [
+    {
+      "year": 1963,
+      "kind": "debut",
+      "title": "Sergeant Fury",
+      "note": "Sgt. Fury and His Howling Commandos #1 launches Nick Fury as a World War II squad leader."
+    },
+    {
+      "year": 1963,
+      "kind": "comic",
+      "title": "Spy rebrand",
+      "note": "Fantastic Four #21 shows an older Fury as a CIA agent, setting up his spy career."
+    },
+    {
+      "year": 1965,
+      "kind": "turn",
+      "title": "S.H.I.E.L.D. begins",
+      "note": "Strange Tales #135 puts Fury in charge of the spy agency S.H.I.E.L.D."
+    },
+    {
+      "year": 1968,
+      "kind": "comic",
+      "title": "Own series",
+      "note": "Nick Fury, Agent of S.H.I.E.L.D. gets its own series, famous for Jim Steranko's art."
+    },
+    {
+      "year": 2002,
+      "kind": "legacy",
+      "title": "Ultimate Fury",
+      "note": "The Ultimates introduces a modern Fury in a new continuity."
+    },
+    {
+      "year": 2004,
+      "kind": "turn",
+      "title": "Secret War",
+      "note": "Fury launches an unauthorised mission that splits the hero community.",
+      "with": "captain-america"
+    }
+  ],
+  "heat": 75,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Nick_Fury"
+  }
+}

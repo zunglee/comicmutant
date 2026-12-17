@@ -1,0 +1,171 @@
+{
+  "slug": "vulture",
+  "name": "Vulture",
+  "realName": "Adrian Toomes",
+  "universe": "marvel",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "An aging engineer with a flight harness, Adrian Toomes is the second villain Spider-Man ever fought and a grim reminder of how crime can fool anyone.",
+  "origin": "Adrian Toomes was an electronics engineer who built a flight harness with large wings, then turned to crime after his business partner cheated him. Stan Lee and Steve Ditko introduced him in The Amazing Spider-Man #2 in 1963, only the second issue of that series. The Vulture is old but sharp, and his wings give him speed and surprise in the air. He is a founding member of the Sinister Six and has led his own gangs, though Spider-Man tends to outlast him.",
+  "creators": [
+    "Stan Lee (writer)",
+    "Steve Ditko (artist)"
+  ],
+  "firstAppearance": {
+    "title": "The Amazing Spider-Man",
+    "issue": "2",
+    "year": 1963
+  },
+  "powers": [
+    "Electromagnetic flight harness",
+    "Enhanced strength from the harness",
+    "Sharp tactician",
+    "Expert engineer"
+  ],
+  "affiliations": [
+    "Sinister Six"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1963",
+      "title": "The sky thief",
+      "beat": "Vulture appears in ASM #2 as an elderly criminal who swoops in and steals valuables."
+    },
+    {
+      "era": "Sinister Six",
+      "years": "1964",
+      "title": "The first six",
+      "beat": "He joins the original Sinister Six."
+    },
+    {
+      "era": "Engineer",
+      "years": "1970s",
+      "title": "A new harness",
+      "beat": "He upgrades his wings, making them tougher and faster."
+    },
+    {
+      "era": "Crime boss",
+      "years": "1980s",
+      "title": "Leader",
+      "beat": "He leads a flying gang in the criminal world."
+    },
+    {
+      "era": "Modern",
+      "years": "2000s",
+      "title": "Still a threat",
+      "beat": "He returns again and again to harass Spider-Man."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Vulture was only the second foe Spider-Man faced in the comics.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He is a founding member of the Sinister Six.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Fans love that a gray-haired old man is such a tough foe.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "His wings are powered by an electromagnetic harness.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What does Vulture use to fly?",
+      "options": [
+        "Magic",
+        "A wing harness",
+        "Jet boots",
+        "A glider"
+      ],
+      "answer": 1,
+      "why": "A wing harness."
+    },
+    {
+      "q": "Which issue introduced Vulture?",
+      "options": [
+        "ASM #1",
+        "ASM #2",
+        "ASM #10",
+        "ASM #50"
+      ],
+      "answer": 1,
+      "why": "ASM #2."
+    },
+    {
+      "q": "What colour are the Vulture's wings?",
+      "options": [
+        "Green",
+        "Red",
+        "Blue",
+        "Black"
+      ],
+      "answer": 0,
+      "why": "Green."
+    }
+  ],
+  "rivals": [
+    "spider-man"
+  ],
+  "allies": [
+    "doctor-octopus",
+    "mysterio"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#3a8a3a",
+      "c2": "#d4c74a",
+      "c3": "#101018"
+    },
+    "motif": "speed",
+    "mood": "dark",
+    "tagline": "Old bird, sharp talons."
+  },
+  "timeline": [
+    {
+      "year": 1963,
+      "kind": "debut",
+      "title": "ASM #2",
+      "note": "Vulture debuts as Spider-Man's second foe."
+    },
+    {
+      "year": 1964,
+      "kind": "comic",
+      "title": "Sinister Six",
+      "note": "He joins the original Sinister Six."
+    },
+    {
+      "year": 1994,
+      "kind": "screen",
+      "title": "Animated Spider-Man",
+      "note": "Spider-Man: The Animated Series features Vulture."
+    },
+    {
+      "year": 2000,
+      "kind": "turn",
+      "title": "Modern returns",
+      "note": "He keeps returning with upgraded wings."
+    },
+    {
+      "year": 2012,
+      "kind": "legacy",
+      "title": "Still soaring",
+      "note": "Adrian Toomes remains a staple of Spider-Man's rogues' gallery."
+    }
+  ],
+  "heat": 48,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Vulture_(Marvel_Comics)"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "slug": "carnage",
+  "name": "Carnage",
+  "realName": "Cletus Kasady",
+  "universe": "marvel",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A red symbiote bonded to a serial killer, Carnage is chaos on legs and one of the most violent villains in Spider-Man's world.",
+  "origin": "Cletus Kasady was a serial killer who shared a prison cell with Eddie Brock, and when Venom's symbiote spawned an offspring it bonded to Kasady and became Carnage. The red monster is stronger and faster than Venom and delights in random slaughter. David Michelinie and Mark Bagley introduced Kasady in The Amazing Spider-Man #344 in 1991, and he appeared as Carnage the following year. Spider-Man and Venom have had to team up to stop him, and his story has grown into a huge crossover franchise.",
+  "creators": [
+    "David Michelinie (writer)",
+    "Mark Bagley (artist)"
+  ],
+  "firstAppearance": {
+    "title": "The Amazing Spider-Man",
+    "issue": "344",
+    "year": 1991
+  },
+  "powers": [
+    "Shapeshifting symbiote",
+    "Superhuman strength and speed",
+    "Blade and tendril weapons",
+    "Immunity to spider-sense"
+  ],
+  "affiliations": [
+    "Carnage Family",
+    "Symbiotes"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1991",
+      "title": "Kasady appears",
+      "beat": "Cletus Kasady first shows up in ASM #344 as a dangerous prisoner who becomes Eddie Brock's cellmate."
+    },
+    {
+      "era": "Carnage",
+      "years": "1992",
+      "title": "The red killer",
+      "beat": "The newborn symbiote bonds with Kasady and he becomes Carnage in the following year's Spider-Man stories."
+    },
+    {
+      "era": "Maximum Carnage",
+      "years": "1993",
+      "title": "Citywide chaos",
+      "beat": "The Maximum Carnage crossover spreads through the Spider-Man books over many issues."
+    },
+    {
+      "era": "Team-ups",
+      "years": "1990s",
+      "title": "Unlikely allies",
+      "beat": "Spider-Man and Venom team up repeatedly to stop him."
+    },
+    {
+      "era": "Absolute Carnage",
+      "years": "2019",
+      "title": "Carnage's big return",
+      "beat": "Absolute Carnage is a major event series that brings back the red symbiote."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Carnage is the offspring of the Venom symbiote.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Maximum Carnage was a fourteen-part crossover in 1993.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Fans often say Carnage is scarier than Venom because he does not care about anyone.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "Cletus Kasady shared a cell with Eddie Brock.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which symbiote is Carnage's parent?",
+      "options": [
+        "Venom",
+        "Toxin",
+        "Scream",
+        "Agony"
+      ],
+      "answer": 0,
+      "why": "Venom."
+    },
+    {
+      "q": "What is Cletus Kasady's colour as Carnage?",
+      "options": [
+        "Red",
+        "Blue",
+        "Black",
+        "Green"
+      ],
+      "answer": 0,
+      "why": "Red, like the symbiote."
+    },
+    {
+      "q": "Which 1993 crossover starred Carnage?",
+      "options": [
+        "Maximum Carnage",
+        "Secret Wars",
+        "Age of Ultron",
+        "Civil War"
+      ],
+      "answer": 0,
+      "why": "Maximum Carnage."
+    }
+  ],
+  "rivals": [
+    "spider-man",
+    "venom"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#c8202a",
+      "c2": "#0a0a0a",
+      "c3": "#e8e8e8"
+    },
+    "motif": "chaos",
+    "mood": "dark",
+    "tagline": "Pure chaos with a red grin."
+  },
+  "timeline": [
+    {
+      "year": 1991,
+      "kind": "debut",
+      "title": "ASM #344",
+      "note": "Cletus Kasady first appears in The Amazing Spider-Man."
+    },
+    {
+      "year": 1992,
+      "kind": "comic",
+      "title": "Carnage debuts",
+      "note": "The symbiote bonds with Kasady and becomes Carnage."
+    },
+    {
+      "year": 1993,
+      "kind": "comic",
+      "title": "Maximum Carnage",
+      "note": "A crossover epic spreads across Spider-Man's books."
+    },
+    {
+      "year": 1995,
+      "kind": "screen",
+      "title": "Animated Spider-Man",
+      "note": "Spider-Man: The Animated Series features Carnage."
+    },
+    {
+      "year": 2019,
+      "kind": "legacy",
+      "title": "Absolute Carnage",
+      "note": "A major event series returns the red symbiote."
+    }
+  ],
+  "heat": 65,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Carnage_(character)"
+  }
+}

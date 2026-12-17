@@ -1,0 +1,177 @@
+{
+  "slug": "scarecrow",
+  "name": "Scarecrow",
+  "realName": "Jonathan Crane",
+  "universe": "dc",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "summary": "A psychology professor turned terrorist who uses fear toxin to make people see their nightmares.",
+  "origin": "Jonathan Crane is a former professor of psychology who was once bullied for his thin frame and turned that into a scarecrow persona. He designs fear toxins that bring each victim's worst terror to life. Bill Finger and Bob Kane introduced him in World's Finest Comics #3 in 1941. The Scarecrow is one of the few Batman rogues who truly unnerves the hero, who is otherwise immune to fear-based tricks.",
+  "creators": [
+    "Bill Finger (writer)",
+    "Bob Kane (artist)"
+  ],
+  "firstAppearance": {
+    "title": "World's Finest Comics",
+    "issue": "3",
+    "year": 1941
+  },
+  "powers": [
+    "Fear toxin chemistry",
+    "Expert in psychology",
+    "Strategic planner",
+    "Burlap mask and straw look"
+  ],
+  "affiliations": [
+    "Rogues' gallery",
+    "Arkham Asylum",
+    "Legion of Doom"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1941",
+      "title": "Professor of fear",
+      "beat": "Crane debuts in World's Finest Comics #3."
+    },
+    {
+      "era": "Legion of Doom",
+      "years": "1978",
+      "title": "Super Friends",
+      "beat": "He is part of the animated Legion of Doom."
+    },
+    {
+      "era": "Animated fear",
+      "years": "1992",
+      "title": "Nothing to Fear",
+      "beat": "Batman: The Animated Series stages his fear gas as a major threat."
+    },
+    {
+      "era": "Knightfall",
+      "years": "1993",
+      "title": "The breakout",
+      "beat": "Scarecrow is among the inmates who escape Arkham in Bane's plan."
+    },
+    {
+      "era": "Fear State",
+      "years": "2021",
+      "title": "Citywide panic",
+      "beat": "A major Batman storyline sets him loose on all of Gotham."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He debuted in World's Finest Comics #3, in 1941.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His fear toxin is the heart of his stories.",
+      "spice": 1
+    },
+    {
+      "type": "myth",
+      "text": "Scarecrow has supernatural powers.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Batman's own fear of bats is what he uses against him.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What does Scarecrow's toxin do?",
+      "options": [
+        "Freezes",
+        "Causes fear",
+        "Makes you sleep",
+        "Causes laughter"
+      ],
+      "answer": 1,
+      "why": "It induces terror."
+    },
+    {
+      "q": "What was his job?",
+      "options": [
+        "Judge",
+        "Chef",
+        "Psychology professor",
+        "Banker"
+      ],
+      "answer": 2,
+      "why": "A professor."
+    },
+    {
+      "q": "Which event features him in 2021?",
+      "options": [
+        "Knightfall",
+        "Hush",
+        "Zero Year",
+        "Fear State"
+      ],
+      "answer": 3,
+      "why": "Fear State."
+    },
+    {
+      "q": "Which comic introduced him?",
+      "options": [
+        "World's Finest #3",
+        "Batman #1",
+        "Action #1",
+        "Detective #27"
+      ],
+      "answer": 0,
+      "why": "World's Finest Comics #3."
+    }
+  ],
+  "rivals": [
+    "batman"
+  ],
+  "allies": [
+    "the-riddler"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#8a6b2f",
+      "c2": "#2a2a1a",
+      "c3": "#7aa84a"
+    },
+    "motif": "mind",
+    "mood": "dark",
+    "tagline": "Fear is a chemical. He sells it."
+  },
+  "timeline": [
+    {
+      "year": 1941,
+      "kind": "debut",
+      "title": "The straw terror",
+      "note": "World's Finest Comics #3 introduces the Scarecrow."
+    },
+    {
+      "year": 1978,
+      "kind": "screen",
+      "title": "Legion of Doom",
+      "note": "He joins the villain team in the Super Friends cartoon."
+    },
+    {
+      "year": 1992,
+      "kind": "screen",
+      "title": "Nothing to Fear",
+      "note": "The animated series makes him a haunting threat."
+    },
+    {
+      "year": 2021,
+      "kind": "comic",
+      "title": "Fear State",
+      "note": "He turns Gotham into a city of panic."
+    }
+  ],
+  "heat": 70,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Scarecrow_(DC_Comics)"
+  }
+}

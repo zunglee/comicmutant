@@ -1,0 +1,177 @@
+{
+  "slug": "two-face",
+  "name": "Two-Face",
+  "realName": "Harvey Dent",
+  "universe": "dc",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "summary": "A district attorney whose face was ruined by acid. Two-Face lets a two-sided coin decide who lives and who doesn't.",
+  "origin": "Harvey Dent was Gotham's crusading district attorney and a friend of Batman, until a mobster threw acid in his face and scarred half of it. His mind split along with his looks: the damaged half became obsessed with duality and chance. Bill Finger and Bob Kane introduced the character in Detective Comics #66 in 1942, at first as Harvey Kent, a name soon changed to avoid a clash with Clark Kent. He flips a coin to decide his crimes, and he is a tragedy that Batman keeps trying to cure.",
+  "creators": [
+    "Bill Finger (writer)",
+    "Bob Kane (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Detective Comics",
+    "issue": "66",
+    "year": 1942
+  },
+  "powers": [
+    "Expert marksman",
+    "Brilliant legal mind",
+    "Gifted strategist",
+    "Skilled fighter"
+  ],
+  "affiliations": [
+    "Rogues' gallery",
+    "Gotham underworld",
+    "Arkham Asylum"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1942",
+      "title": "Scarred lawyer",
+      "beat": "Detective Comics #66 introduces Gotham's District Attorney and his transformation into Two-Face."
+    },
+    {
+      "era": "Reformed",
+      "years": "1950s",
+      "title": "Cured?",
+      "beat": "In several early stories surgery restores his face and Dent returns to normal, only for a shock to turn him back."
+    },
+    {
+      "era": "The Long Halloween",
+      "years": "1996–1997",
+      "title": "Falling",
+      "beat": "Jeph Loeb and Tim Sale tell how Dent's trust in Batman and Gordon unravels."
+    },
+    {
+      "era": "Face the Face",
+      "years": "2006",
+      "title": "Second chance",
+      "beat": "He appears reformed after surgery, but old habits pull him back."
+    },
+    {
+      "era": "Criminal boss",
+      "years": "2010s",
+      "title": "Gotham's underworld",
+      "beat": "He controls much of Gotham's criminal underworld through blackmail."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "His coin is double-headed, with one side scratched, so only a scarred outcome can ever count.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "The Animated Series gave him a two-part origin in 1992.",
+      "spice": 1
+    },
+    {
+      "type": "myth",
+      "text": "Two-Face's real name was always Harvey Dent.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "His split personality has long been compared to the Jekyll and Hyde tale.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What does Two-Face use to make decisions?",
+      "options": [
+        "Dice",
+        "Cards",
+        "A coin",
+        "A pendulum"
+      ],
+      "answer": 2,
+      "why": "A two-sided coin."
+    },
+    {
+      "q": "What is his job before scarring?",
+      "options": [
+        "Mayor",
+        "Doctor",
+        "Police captain",
+        "District attorney"
+      ],
+      "answer": 3,
+      "why": "He was Gotham's district attorney."
+    },
+    {
+      "q": "Which writers told The Long Halloween?",
+      "options": [
+        "Loeb and Sale",
+        "Moore and Gibbons",
+        "Miller and Mazzucchelli",
+        "Snyder and Capullo"
+      ],
+      "answer": 0,
+      "why": "Jeph Loeb and Tim Sale."
+    },
+    {
+      "q": "Which issue introduced him?",
+      "options": [
+        "Batman #1",
+        "Detective Comics #66",
+        "Action Comics #1",
+        "Detective Comics #27"
+      ],
+      "answer": 1,
+      "why": "Detective Comics #66, 1942."
+    }
+  ],
+  "rivals": [
+    "batman"
+  ],
+  "allies": [
+    "the-penguin"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#6b2f8a",
+      "c2": "#1b1b1b",
+      "c3": "#e8d8a0"
+    },
+    "motif": "chaos",
+    "mood": "dark",
+    "tagline": "Heads he wins. Tails he wins differently."
+  },
+  "timeline": [
+    {
+      "year": 1942,
+      "kind": "debut",
+      "title": "The scarred lawyer",
+      "note": "Detective Comics #66 introduces Two-Face."
+    },
+    {
+      "year": 1992,
+      "kind": "screen",
+      "title": "Two-Face on TV",
+      "note": "The animated series gives him a layered origin in a two-part episode."
+    },
+    {
+      "year": 1996,
+      "kind": "comic",
+      "title": "The Long Halloween",
+      "note": "Jeph Loeb and Tim Sale detail Dent's fall."
+    },
+    {
+      "year": 2006,
+      "kind": "comic",
+      "title": "Face the Face",
+      "note": "A reform storyline tests whether Dent can truly change."
+    }
+  ],
+  "heat": 80,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Two-Face"
+  }
+}

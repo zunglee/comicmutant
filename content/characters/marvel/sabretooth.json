@@ -1,0 +1,166 @@
+{
+  "slug": "sabretooth",
+  "name": "Sabretooth",
+  "realName": "Victor Creed",
+  "universe": "marvel",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A feral killer with claws, fangs and a healing factor, Victor Creed has hunted Wolverine for decades and may be the cruellest mutant in Marvel's world.",
+  "origin": "Victor Creed is a savage mutant with razor claws, fangs, enhanced senses and a healing factor that heals wounds in seconds. Chris Claremont and John Byrne introduced him in Iron Fist #14 in 1977 as an assassin, and he became a major foe of Wolverine after the two were tied together in the 1980s. Creed loves the hunt and shows no mercy, though he is also cunning and sometimes works as a hired killer for Mystique or other mutants. A longtime enemy of the X-Men, he keeps returning in each new era, tougher and more cruel than before.",
+  "creators": [
+    "Chris Claremont (writer)",
+    "John Byrne (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Iron Fist",
+    "issue": "14",
+    "year": 1977
+  },
+  "powers": [
+    "Superhuman strength and speed",
+    "Retractable claws",
+    "Healing factor",
+    "Heightened senses"
+  ],
+  "affiliations": [
+    "Freedom Force",
+    "Team X"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1977",
+      "title": "Hunting Iron Fist",
+      "beat": "Sabretooth bursts into Iron Fist #14 as a hired killer who attacks the martial artist and shows off his ferocity."
+    },
+    {
+      "era": "Wolverine feud",
+      "years": "1980s",
+      "title": "A rivalry takes shape",
+      "beat": "Marvel ties him to Wolverine's secret past, and the two become bitter personal enemies."
+    },
+    {
+      "era": "Freedom Force",
+      "years": "1985",
+      "title": "Government killer",
+      "beat": "He joins Mystique's Freedom Force and is sent after rogue mutants as an official operative."
+    },
+    {
+      "era": "Hunter",
+      "years": "1990s",
+      "title": "The predator returns",
+      "beat": "Through the 1990s Sabretooth stalks the X-Men in new storylines, always seeking a rematch with Wolverine."
+    },
+    {
+      "era": "Modern era",
+      "years": "2000s",
+      "title": "Back for more",
+      "beat": "He keeps returning in modern X-Men events, fighting heroes and sometimes uneasy allies alike."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "His cat-like fangs and claws give him the name Sabretooth.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He debuted fighting Iron Fist before he ever met the X-Men.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Many fans see him as Wolverine's dark mirror, a feral mutant with no moral limits.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "His healing factor makes him tough to kill, even after he is shot or stabbed.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which hero was Sabretooth's first big foe?",
+      "options": [
+        "Iron Fist",
+        "Spider-Man",
+        "Captain America",
+        "Daredevil"
+      ],
+      "answer": 0,
+      "why": "He debuted in Iron Fist #14."
+    },
+    {
+      "q": "What does Sabretooth's healing factor do?",
+      "options": [
+        "Makes him invisible",
+        "Heals wounds quickly",
+        "Gives him flight",
+        "Lets him teleport"
+      ],
+      "answer": 1,
+      "why": "It repairs injuries fast."
+    },
+    {
+      "q": "Which X-Man is Sabretooth's main rival?",
+      "options": [
+        "Cyclops",
+        "Wolverine",
+        "Storm",
+        "Beast"
+      ],
+      "answer": 1,
+      "why": "Wolverine."
+    }
+  ],
+  "rivals": [
+    "wolverine",
+    "professor-x"
+  ],
+  "allies": [
+    "mystique"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#c8782a",
+      "c2": "#2a1a10",
+      "c3": "#f2c230"
+    },
+    "motif": "claw",
+    "mood": "dark",
+    "tagline": "The nastiest predator in the mutant jungle."
+  },
+  "timeline": [
+    {
+      "year": 1977,
+      "kind": "debut",
+      "title": "Iron Fist #14",
+      "note": "Sabretooth debuts against Iron Fist in a story by Chris Claremont and John Byrne."
+    },
+    {
+      "year": 1985,
+      "kind": "turn",
+      "title": "Freedom Force",
+      "note": "He joins Mystique's government-backed team."
+    },
+    {
+      "year": 1992,
+      "kind": "screen",
+      "title": "Animated X-Men",
+      "note": "X-Men: The Animated Series makes him a recurring villain."
+    },
+    {
+      "year": 2010,
+      "kind": "legacy",
+      "title": "Still hunting",
+      "note": "He remains one of the X-Men's most dangerous recurring enemies."
+    }
+  ],
+  "heat": 58,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Sabretooth_(character)"
+  }
+}

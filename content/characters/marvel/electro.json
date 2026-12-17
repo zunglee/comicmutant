@@ -1,0 +1,171 @@
+{
+  "slug": "electro",
+  "name": "Electro",
+  "realName": "Max Dillon",
+  "universe": "marvel",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A lineman struck by lightning, Max Dillon can store and fire electricity, and he has long been one of Spider-Man's loudest foes.",
+  "origin": "Max Dillon was an electrical lineman struck by lightning during a storm, and the accident rewired his body to store, direct and release huge amounts of electricity. Stan Lee and Steve Ditko introduced him in The Amazing Spider-Man #9 in 1964. As Electro he can shoot bolts, fly on energy currents and drain power from machines. He is a founding member of the Sinister Six and is often portrayed as an unstable man who loves the thrill of power.",
+  "creators": [
+    "Stan Lee (writer)",
+    "Steve Ditko (artist)"
+  ],
+  "firstAppearance": {
+    "title": "The Amazing Spider-Man",
+    "issue": "9",
+    "year": 1964
+  },
+  "powers": [
+    "Electrical generation and control",
+    "Electromagnetic flight",
+    "Machine control",
+    "Electrical shielding"
+  ],
+  "affiliations": [
+    "Sinister Six"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1964",
+      "title": "Lightning man",
+      "beat": "Electro debuts in ASM #9 and proves that Spider-Man's rubber-soled boots can only protect him so far."
+    },
+    {
+      "era": "Sinister Six",
+      "years": "1964",
+      "title": "The six",
+      "beat": "He joins the original Sinister Six."
+    },
+    {
+      "era": "Upgrades",
+      "years": "1970s",
+      "title": "Bigger bolts",
+      "beat": "Electro gets stronger and more reckless over the years."
+    },
+    {
+      "era": "Rampage",
+      "years": "1990s",
+      "title": "Reckless power",
+      "beat": "He is often drawn into larger crossover storylines."
+    },
+    {
+      "era": "Modern",
+      "years": "2000s",
+      "title": "Still dangerous",
+      "beat": "His power grows over time, and writers use him as a major threat."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Max Dillon was a lineman before he was struck by lightning.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His yellow star mask is one of his signature looks.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Fans love the idea that he is a villain who wants to be famous.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He is a founding Sinister Six member.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What was Max Dillon's job?",
+      "options": [
+        "Electric lineman",
+        "Doctor",
+        "Pilot",
+        "Reporter"
+      ],
+      "answer": 0,
+      "why": "A lineman."
+    },
+    {
+      "q": "What colour is Electro's classic suit?",
+      "options": [
+        "Green and yellow",
+        "Red",
+        "Blue",
+        "Purple"
+      ],
+      "answer": 0,
+      "why": "Green and yellow."
+    },
+    {
+      "q": "Which team did Electro help found?",
+      "options": [
+        "Sinister Six",
+        "Avengers",
+        "X-Men",
+        "Inhumans"
+      ],
+      "answer": 0,
+      "why": "The Sinister Six."
+    }
+  ],
+  "rivals": [
+    "spider-man"
+  ],
+  "allies": [
+    "sandman",
+    "doctor-octopus"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#f2d02a",
+      "c2": "#1f7a3a",
+      "c3": "#4aa8ff"
+    },
+    "motif": "bolt",
+    "mood": "dark",
+    "tagline": "A man who turned a storm into a grudge."
+  },
+  "timeline": [
+    {
+      "year": 1964,
+      "kind": "debut",
+      "title": "ASM #9",
+      "note": "Electro debuts, created by Stan Lee and Steve Ditko."
+    },
+    {
+      "year": 1964,
+      "kind": "comic",
+      "title": "Sinister Six",
+      "note": "He joins the original Sinister Six."
+    },
+    {
+      "year": 1994,
+      "kind": "screen",
+      "title": "Animated Spider-Man",
+      "note": "Spider-Man: The Animated Series features Electro."
+    },
+    {
+      "year": 2000,
+      "kind": "turn",
+      "title": "Power surges",
+      "note": "He is written as a more powerful threat in modern comics."
+    },
+    {
+      "year": 2014,
+      "kind": "legacy",
+      "title": "Still shocking",
+      "note": "He stays a classic Spider-Man villain."
+    }
+  ],
+  "heat": 56,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Electro_(Marvel_Comics)"
+  }
+}

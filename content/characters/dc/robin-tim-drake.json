@@ -1,0 +1,175 @@
+{
+  "slug": "robin-tim-drake",
+  "name": "Robin",
+  "universe": "dc",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "realName": "Timothy Jackson Drake",
+  "summary": "The third Robin, a teenage detective who worked out Batman's secret identity on his own. Tim Drake is the brainiest of the Boy Wonders, later leading Young Justice and wearing the Red Robin name.",
+  "origin": "Tim Drake is a Gotham teen who deduced as a child that Batman and Robin were Bruce Wayne and Dick Grayson. After Jason Todd died, Tim tracked Batman down and argued that the Dark Knight needed a Robin to keep him balanced. Marv Wolfman and Pat Broderick created him in Batman #436 in 1989. Unlike the earlier Robins he was never an orphan sidekick by chance: he earned the role through sheer detective work, and he is often called the best investigator in the Bat-family.",
+  "creators": [
+    "Marv Wolfman (writer)",
+    "Pat Broderick (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Batman",
+    "issue": "436",
+    "year": 1989
+  },
+  "powers": [
+    "Genius-level detective and strategist",
+    "Expert martial artist and acrobat",
+    "Skilled with computers and hacking",
+    "Staff and gadget specialist"
+  ],
+  "affiliations": [
+    "Batman Family",
+    "Teen Titans",
+    "Young Justice",
+    "Bat-family"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1989",
+      "title": "Hunting for a mentor",
+      "beat": "Tim debuts in Batman #436 as a Gotham kid who has quietly figured out Batman's secret."
+    },
+    {
+      "era": "A Lonely Place of Dying",
+      "years": "1989",
+      "title": "Becoming Robin",
+      "beat": "In a crossover with the Titans, Tim persuades Batman to take him on as a new Robin after Jason Todd's death."
+    },
+    {
+      "era": "Solo series",
+      "years": "1991",
+      "title": "The first Robin miniseries",
+      "beat": "Chuck Dixon and Tom Lyle write the Robin miniseries, and an ongoing Robin series follows in 1993."
+    },
+    {
+      "era": "Young Justice",
+      "years": "1998",
+      "title": "Leader of the kid team",
+      "beat": "Tim leads Young Justice, a team of teen heroes, from its debut in 1998."
+    },
+    {
+      "era": "Red Robin",
+      "years": "2009",
+      "title": "Searching for Bruce",
+      "beat": "After Bruce is thought lost, Tim refuses to accept it and takes the Red Robin identity to find him."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He was created to bring a smarter, more cautious feel to the Robin role after readers voted Jason Todd out of the series.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "Tim's Robin costume was redesigned with long trousers and a cape, a shift away from the older Robin look.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "The 1989 introduction was a deliberate answer to a shocked fan base, and he went on to earn his own ongoing series quickly.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He is the only Robin to lead Young Justice.",
+      "spice": 2
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which identity did Tim Drake take in 2009?",
+      "options": [
+        "Red Robin",
+        "Nightwing",
+        "Red Hood",
+        "Orphan"
+      ],
+      "answer": 0,
+      "why": "He became Red Robin."
+    },
+    {
+      "q": "Who created Tim Drake?",
+      "options": [
+        "Geoff Johns and Jim Lee",
+        "Marv Wolfman and Pat Broderick",
+        "Bill Finger and Bob Kane",
+        "Frank Miller and Jim Lee"
+      ],
+      "answer": 1,
+      "why": "Marv Wolfman and Pat Broderick."
+    },
+    {
+      "q": "Which team did Tim lead from 1998?",
+      "options": [
+        "Doom Patrol",
+        "Suicide Squad",
+        "Young Justice",
+        "Outsiders"
+      ],
+      "answer": 2,
+      "why": "Young Justice."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "batman",
+    "nightwing",
+    "batgirl",
+    "red-hood-jason-todd"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#cc1f1f",
+      "c2": "#1a1a1a",
+      "c3": "#f2c91f"
+    },
+    "motif": "shadow",
+    "mood": "dark",
+    "tagline": "The detective who found Batman first."
+  },
+  "timeline": [
+    {
+      "year": 1989,
+      "kind": "debut",
+      "title": "The boy who knew",
+      "note": "Batman #436 introduces Tim Drake, who has deduced Batman's identity."
+    },
+    {
+      "year": 1991,
+      "kind": "comic",
+      "title": "His own miniseries",
+      "note": "Robin gets a first miniseries from Chuck Dixon and Tom Lyle."
+    },
+    {
+      "year": 1993,
+      "kind": "comic",
+      "title": "Ongoing Robin",
+      "note": "A monthly Robin series launches and runs for years."
+    },
+    {
+      "year": 1998,
+      "kind": "legacy",
+      "title": "Young Justice",
+      "note": "Tim leads the teen team Young Justice."
+    },
+    {
+      "year": 2009,
+      "kind": "turn",
+      "title": "Red Robin",
+      "note": "Tim takes the Red Robin identity while searching for Bruce.",
+      "with": "batman"
+    }
+  ],
+  "heat": 62,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Tim_Drake"
+  }
+}

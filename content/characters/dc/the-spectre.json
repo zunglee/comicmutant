@@ -1,0 +1,169 @@
+{
+  "slug": "the-spectre",
+  "name": "The Spectre",
+  "universe": "dc",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "realName": "Jim Corrigan",
+  "summary": "The wrath of God given a ghostly host. The Spectre is a near-omnipotent spirit bonded to a dead cop, here to punish the wicked.",
+  "origin": "Jim Corrigan was a police officer murdered by gangsters and returned as the Spectre, a spirit of divine vengeance. Jerry Siegel and Bernard Baily created him in More Fun Comics #52 in 1940. The Spectre can alter reality at will, but his power is limited by his human host and by his own judgment. He is a Justice Society member and a dark mystical figure in the DC universe.",
+  "creators": [
+    "Jerry Siegel (writer)",
+    "Bernard Baily (artist)"
+  ],
+  "firstAppearance": {
+    "title": "More Fun Comics",
+    "issue": "52",
+    "year": 1940
+  },
+  "powers": [
+    "Near-omnipotent reality warping",
+    "Invulnerability",
+    "Growth to giant size",
+    "Possession",
+    "Spirit judgment"
+  ],
+  "affiliations": [
+    "Justice Society of America",
+    "Justice League Dark",
+    "Sentinels of Magic"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1940",
+      "title": "More Fun Comics #52",
+      "beat": "The Spectre debuts in More Fun Comics #52 as a ghostly avenger."
+    },
+    {
+      "era": "Showcase",
+      "years": "1966",
+      "title": "Silver Age",
+      "beat": "Showcase #60 revives the Spectre, with Gardner Fox and Murphy Anderson."
+    },
+    {
+      "era": "Ostrander",
+      "years": "1992",
+      "title": "A darker Spectre",
+      "beat": "John Ostrander and Tom Mandrake relaunch the character as a dark fantasy."
+    },
+    {
+      "era": "Hal Jordan",
+      "years": "1996",
+      "title": "New host",
+      "beat": "Hal Jordan becomes the Spectre's host after his fall."
+    },
+    {
+      "era": "Blackest Night",
+      "years": "2009",
+      "title": "Return",
+      "beat": "The Spectre appears in the Blackest Night event."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "The Spectre is the Wrath of God.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Jerry Siegel co-created Superman.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "The Spectre is so powerful that writers often limit him.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "Jim Corrigan was the first host.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who co-created the Spectre?",
+      "options": [
+        "Bob Kane",
+        "Stan Lee",
+        "Jack Kirby",
+        "Jerry Siegel"
+      ],
+      "answer": 3,
+      "why": "Jerry Siegel."
+    },
+    {
+      "q": "What was Jim Corrigan's job?",
+      "options": [
+        "Police officer",
+        "Doctor",
+        "Pilot",
+        "Teacher"
+      ],
+      "answer": 0,
+      "why": "A police officer."
+    },
+    {
+      "q": "Which hero later hosted the Spectre?",
+      "options": [
+        "Oliver Queen",
+        "Hal Jordan",
+        "Barry Allen",
+        "Ray Palmer"
+      ],
+      "answer": 1,
+      "why": "Hal Jordan."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "doctor-fate-kent-nelson",
+    "zatanna",
+    "batman",
+    "superman"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#2d6a4f",
+      "c2": "#e8e8e8",
+      "c3": "#1a1a1a"
+    },
+    "motif": "magic",
+    "mood": "dark",
+    "tagline": "Judgment with a glow-in-the-dark face."
+  },
+  "timeline": [
+    {
+      "year": 1940,
+      "kind": "debut",
+      "title": "The Spectre",
+      "note": "More Fun Comics #52 introduces the Spectre."
+    },
+    {
+      "year": 1966,
+      "kind": "return",
+      "title": "Showcase revival",
+      "note": "Showcase #60 returns the Spectre to print."
+    },
+    {
+      "year": 1992,
+      "kind": "comic",
+      "title": "Ostrander",
+      "note": "John Ostrander launches a new Spectre series."
+    },
+    {
+      "year": 1996,
+      "kind": "turn",
+      "title": "Hal Jordan",
+      "note": "Hal Jordan becomes the Spectre's host.",
+      "with": "green-lantern-hal-jordan"
+    }
+  ],
+  "heat": 45,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Spectre_(character)"
+  }
+}

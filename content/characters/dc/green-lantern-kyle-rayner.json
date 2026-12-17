@@ -1,0 +1,171 @@
+{
+  "slug": "green-lantern-kyle-rayner",
+  "name": "Green Lantern (Kyle Rayner)",
+  "universe": "dc",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "realName": "Kyle Rayner",
+  "summary": "The artist who got the last ring. Kyle Rayner became Green Lantern after Hal Jordan fell, using imagination to power his constructs.",
+  "origin": "Kyle Rayner is a freelance artist who receives the last power ring from a dying Guardian. Ron Marz and Darryl Banks created him in Green Lantern vol. 3 #48 in 1994, in the wake of Hal Jordan's fall. His constructs are driven by an artist's imagination, and he became a major Green Lantern Corps hero. He later served as Ion, the avatar of willpower, and as a Lantern who wields every colour of the spectrum.",
+  "creators": [
+    "Ron Marz (writer)",
+    "Darryl Banks (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Green Lantern",
+    "issue": "48",
+    "year": 1994
+  },
+  "powers": [
+    "Power ring constructs",
+    "Flight",
+    "Force fields",
+    "Artist's imagination",
+    "Energy projection"
+  ],
+  "affiliations": [
+    "Green Lantern Corps",
+    "Justice League",
+    "Teen Titans"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1994",
+      "title": "Green Lantern #48",
+      "beat": "Kyle debuts in Green Lantern vol. 3 #48 and receives the last ring."
+    },
+    {
+      "era": "Own run",
+      "years": "1994",
+      "title": "A new Lantern",
+      "beat": "He becomes the central Green Lantern in the 1990s."
+    },
+    {
+      "era": "Ion",
+      "years": "2001",
+      "title": "Avatar of willpower",
+      "beat": "Kyle takes on a new power as Ion."
+    },
+    {
+      "era": "Rebirth",
+      "years": "2004",
+      "title": "Hal returns",
+      "beat": "Hal Jordan returns, and Kyle remains a key Lantern."
+    },
+    {
+      "era": "New Guardians",
+      "years": "2011",
+      "title": "Every colour",
+      "beat": "Kyle leads Green Lantern: New Guardians, a series about a hero who wields every colour of light."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "His girlfriend Alex's death in 1994 helped inspire the Women in Refrigerators list by Gail Simone in 1999.",
+      "spice": 3
+    },
+    {
+      "type": "fact",
+      "text": "Ron Marz and Darryl Banks created him.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Kyle was DC's lead Green Lantern for roughly ten years.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He is an artist by trade.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is Kyle Rayner's profession?",
+      "options": [
+        "Soldier",
+        "Artist",
+        "Pilot",
+        "Scientist"
+      ],
+      "answer": 1,
+      "why": "An artist."
+    },
+    {
+      "q": "Which issue introduced Kyle Rayner?",
+      "options": [
+        "Flash #1",
+        "Justice League #1",
+        "Green Lantern #48",
+        "Green Lantern #1"
+      ],
+      "answer": 2,
+      "why": "Green Lantern #48."
+    },
+    {
+      "q": "Which Green Lantern did Kyle replace as lead in 1994?",
+      "options": [
+        "John Stewart",
+        "Guy Gardner",
+        "Alan Scott",
+        "Hal Jordan"
+      ],
+      "answer": 3,
+      "why": "Hal Jordan."
+    }
+  ],
+  "rivals": [
+    "sinestro"
+  ],
+  "allies": [
+    "green-lantern-hal-jordan",
+    "green-lantern-john-stewart",
+    "batman",
+    "superman"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#1f9d55",
+      "c2": "#1a1a1a",
+      "c3": "#ffffff"
+    },
+    "motif": "cosmic",
+    "mood": "dark",
+    "tagline": "Willpower, plus a sketchbook."
+  },
+  "timeline": [
+    {
+      "year": 1994,
+      "kind": "debut",
+      "title": "Kyle Rayner",
+      "note": "Green Lantern #48 introduces Kyle Rayner."
+    },
+    {
+      "year": 1999,
+      "kind": "turn",
+      "title": "Women in Refrigerators",
+      "note": "Gail Simone's list calls out how comics treat women, citing Kyle's girlfriend's 1994 death."
+    },
+    {
+      "year": 2001,
+      "kind": "turn",
+      "title": "Ion",
+      "note": "Kyle becomes Ion."
+    },
+    {
+      "year": 2004,
+      "kind": "turn",
+      "title": "Hal returns",
+      "note": "Hal Jordan returns in Rebirth.",
+      "with": "green-lantern-hal-jordan"
+    }
+  ],
+  "heat": 64,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Kyle_Rayner"
+  }
+}

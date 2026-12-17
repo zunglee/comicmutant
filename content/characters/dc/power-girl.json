@@ -1,0 +1,169 @@
+{
+  "slug": "power-girl",
+  "name": "Power Girl",
+  "universe": "dc",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "realName": "Karen Starr",
+  "summary": "Superman's cousin from a parallel Earth. Power Girl has Kryptonian strength, a white-and-blue costume and a business empire to run.",
+  "origin": "Power Girl is the cousin of Superman from Earth-Two, who crossed to the main universe and took the name Karen Starr. Gerry Conway and Ric Estrada created her in All-Star Comics #58 in 1976. She is a founding member of the revived Justice Society and runs a tech company on the side. After Infinite Crisis in 2005 her origin was changed to make her Kara Zor-L, a Kryptonian from another world.",
+  "creators": [
+    "Gerry Conway (writer)",
+    "Ric Estrada (artist)"
+  ],
+  "firstAppearance": {
+    "title": "All Star Comics",
+    "issue": "58",
+    "year": 1976
+  },
+  "powers": [
+    "Super strength",
+    "Flight",
+    "Invulnerability",
+    "Heat vision",
+    "Super speed"
+  ],
+  "affiliations": [
+    "Justice Society of America",
+    "Justice League",
+    "Starr Enterprises"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1976",
+      "title": "All-Star Comics #58",
+      "beat": "Karen Starr debuts in All-Star Comics #58, a cousin of Superman from a parallel Earth."
+    },
+    {
+      "era": "JSA",
+      "years": "1976",
+      "title": "Justice Society",
+      "beat": "She becomes an important member of the revived Justice Society."
+    },
+    {
+      "era": "Crisis",
+      "years": "1985",
+      "title": "Crisis on Infinite Earths",
+      "beat": "The Crisis changes her place in the multiverse and her origin."
+    },
+    {
+      "era": "Infinite Crisis",
+      "years": "2005",
+      "title": "Kara Zor-L",
+      "beat": "Her origin is revised so she is a Kryptonian from another universe."
+    },
+    {
+      "era": "Solo series",
+      "years": "2009",
+      "title": "Power Girl",
+      "beat": "Judd Winick and Amanda Conner write a fun solo series."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Her first costume had a notable chest cutout that has been a talking point for decades.",
+      "spice": 3
+    },
+    {
+      "type": "fact",
+      "text": "She runs a tech company, Starr Enterprises.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Artist Amanda Conner's run made her a beloved comedic lead.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "She began as Superman's cousin from Earth-Two, the world of the 1940s heroes.",
+      "spice": 2
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who is Power Girl's cousin?",
+      "options": [
+        "Flash",
+        "Superman",
+        "Batman",
+        "Green Lantern"
+      ],
+      "answer": 1,
+      "why": "Superman."
+    },
+    {
+      "q": "Which Earth was Power Girl originally from?",
+      "options": [
+        "Earth-Three",
+        "Earth-Prime",
+        "Earth-Two",
+        "Earth-One"
+      ],
+      "answer": 2,
+      "why": "Earth-Two."
+    },
+    {
+      "q": "Which writer co-launched her 2009 solo series?",
+      "options": [
+        "Geoff Johns",
+        "Grant Morrison",
+        "Mark Waid",
+        "Judd Winick"
+      ],
+      "answer": 3,
+      "why": "Judd Winick."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "superman",
+    "supergirl",
+    "wonder-woman",
+    "batman"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#ffffff",
+      "c2": "#2f6fd1",
+      "c3": "#cc1f1f"
+    },
+    "motif": "strength",
+    "mood": "light",
+    "tagline": "Cousin in a cape, boss in a boardroom."
+  },
+  "timeline": [
+    {
+      "year": 1976,
+      "kind": "debut",
+      "title": "Power Girl",
+      "note": "All-Star Comics #58 introduces Power Girl."
+    },
+    {
+      "year": 1985,
+      "kind": "turn",
+      "title": "Crisis",
+      "note": "Crisis on Infinite Earths reshapes her backstory."
+    },
+    {
+      "year": 2005,
+      "kind": "turn",
+      "title": "Kara Zor-L",
+      "note": "Infinite Crisis revises her as a Kryptonian.",
+      "with": "supergirl"
+    },
+    {
+      "year": 2009,
+      "kind": "comic",
+      "title": "Solo series",
+      "note": "Judd Winick and Amanda Conner launch a new series."
+    }
+  ],
+  "heat": 68,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Power_Girl"
+  }
+}

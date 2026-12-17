@@ -1,0 +1,167 @@
+{
+  "slug": "huntress-helena-bertinelli",
+  "name": "Huntress",
+  "universe": "dc",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "realName": "Helena Rosa Bertinelli",
+  "summary": "A mob family's daughter turned vigilante. Helena Bertinelli became the Huntress to avenge her family and later joined Birds of Prey.",
+  "origin": "Helena Bertinelli was the daughter of a Gotham Mafia family who watched her parents be murdered. She trained for years and took the Huntress name to wage a one-woman war on organised crime with a crossbow. She debuted in The Huntress #1 in 1989, created by Joey Cavalieri and Joe Staton. Her relationship with Batman has been prickly, since her methods are more lethal than he approves of, but she later joined the Birds of Prey team.",
+  "creators": [
+    "Joey Cavalieri (writer)",
+    "Joe Staton (artist)"
+  ],
+  "firstAppearance": {
+    "title": "The Huntress",
+    "issue": "1",
+    "year": 1989
+  },
+  "powers": [
+    "Expert crossbow marksman",
+    "Skilled martial artist",
+    "Trained assassin skills",
+    "Master tactician"
+  ],
+  "affiliations": [
+    "Birds of Prey",
+    "Batman Family"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1989",
+      "title": "Revenge begins",
+      "beat": "Helena debuts in The Huntress #1 as a crossbow-wielding avenger of mob crimes."
+    },
+    {
+      "era": "No Man's Land",
+      "years": "1999",
+      "title": "Cut off from Gotham",
+      "beat": "In No Man's Land, Gotham is cut off and Huntress is cast as an ally and a problem for Batman."
+    },
+    {
+      "era": "Birds of Prey",
+      "years": "2000s",
+      "title": "Joining the Birds",
+      "beat": "Helena joins the Birds of Prey in the 2000s as a gun-for-hire teammate."
+    },
+    {
+      "era": "Year One",
+      "years": "2008",
+      "title": "Her own story",
+      "beat": "The Huntress: Year One miniseries retells her early days as a vigilante."
+    },
+    {
+      "era": "Rebirth",
+      "years": "2016",
+      "title": "Back with the Birds",
+      "beat": "Helena returns as a Birds of Prey teammate in the Rebirth era."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "She is not the first Huntress: Helena Wayne of Earth-Two also used the name.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "Her crossbow is her signature weapon.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "She was often used as a foil to Batman because she is willing to cross the lethal line he refuses.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "A television show in 2002 brought a different Huntress to screens, loosely linked to the Bat-family.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who created Helena Bertinelli's Huntress?",
+      "options": [
+        "Joey Cavalieri and Joe Staton",
+        "Bill Finger and Bob Kane",
+        "Frank Miller and Bill Sienkiewicz",
+        "Gail Simone and Ed Benes"
+      ],
+      "answer": 0,
+      "why": "Joey Cavalieri and Joe Staton."
+    },
+    {
+      "q": "What is Huntress's signature weapon?",
+      "options": [
+        "Boomerang",
+        "Crossbow",
+        "Katana",
+        "Whip"
+      ],
+      "answer": 1,
+      "why": "A crossbow."
+    },
+    {
+      "q": "Which team did Helena join in the 2000s?",
+      "options": [
+        "Teen Titans",
+        "Doom Patrol",
+        "Birds of Prey",
+        "Outsiders"
+      ],
+      "answer": 2,
+      "why": "Birds of Prey."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "batman",
+    "batgirl",
+    "black-canary",
+    "nightwing"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#5b2a86",
+      "c2": "#1a1a1a",
+      "c3": "#f2f2f2"
+    },
+    "motif": "shadow",
+    "mood": "dark",
+    "tagline": "Crossbow, cape, cold fury."
+  },
+  "timeline": [
+    {
+      "year": 1989,
+      "kind": "debut",
+      "title": "The Huntress",
+      "note": "The Huntress #1 introduces Helena Bertinelli."
+    },
+    {
+      "year": 1999,
+      "kind": "comic",
+      "title": "No Man's Land",
+      "note": "Huntress features in Batman: No Man's Land as an uneasy Gotham ally.",
+      "with": "batman"
+    },
+    {
+      "year": 2002,
+      "kind": "screen",
+      "title": "Birds of Prey TV",
+      "note": "A live-action Birds of Prey show features a different Huntress."
+    },
+    {
+      "year": 2008,
+      "kind": "comic",
+      "title": "Huntress: Year One",
+      "note": "A miniseries retells her first days as the Huntress."
+    }
+  ],
+  "heat": 50,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Huntress_(DC_Comics)"
+  }
+}

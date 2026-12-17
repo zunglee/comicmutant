@@ -1,0 +1,181 @@
+{
+  "slug": "psylocke",
+  "name": "Psylocke",
+  "realName": "Elizabeth Braddock",
+  "universe": "marvel",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A telepath and ninja with a glowing psychic knife. Psylocke combines mind powers, martial arts and a complicated body-swap history.",
+  "origin": "Betsy Braddock first appeared in Captain Britain #8 in 1976, created by Chris Claremont and Herb Trimpe, as the sister of Captain Britain. She later joined the X-Men as Psylocke in Uncanny X-Men #213 in 1987, a telepath who forms a glowing psychic blade. In 1989 she is changed into the body of the ninja Kwannon, which leaves her with martial arts skill, and her look changes. She is calm, skilled and carries a past of trauma. Her mix of mind powers and swordsmanship makes her one of the X-Men's deadliest fighters.",
+  "creators": [
+    "Chris Claremont (writer)",
+    "Herb Trimpe (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Captain Britain",
+    "issue": "8",
+    "year": 1976
+  },
+  "powers": [
+    "Telepathy",
+    "Psychic knife",
+    "Expert ninja and martial artist",
+    "Telekinesis"
+  ],
+  "affiliations": [
+    "X-Men",
+    "X-Force",
+    "Uncanny X-Force",
+    "Hand"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1976",
+      "title": "Betsy Braddock",
+      "beat": "Betsy debuts in Captain Britain as his sister and an aide."
+    },
+    {
+      "era": "X-Men",
+      "years": "1987",
+      "title": "Psylocke",
+      "beat": "Betsy joins the X-Men as the telepath Psylocke."
+    },
+    {
+      "era": "Body swap",
+      "years": "1989",
+      "title": "New body",
+      "beat": "A mind swap leaves Betsy in the body of Kwannon and trained as a ninja."
+    },
+    {
+      "era": "X-Force",
+      "years": "1990s",
+      "title": "New team",
+      "beat": "Psylocke joins X-Force and other fighting teams."
+    },
+    {
+      "era": "Uncanny X-Force",
+      "years": "2010s",
+      "title": "Dark ops",
+      "beat": "Rick Remender's run leads her into darker missions."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "She debuted as a minor Captain Britain character long before she was an X-Man.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Betsy Braddock is the twin sister of Brian Braddock, the hero Captain Britain.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Her body-swap story is one of the most discussed in X-Men history.",
+      "spice": 3
+    },
+    {
+      "type": "fact",
+      "text": "Her psychic knife is a glowing blade made from her mind.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is Psylocke's real first name?",
+      "options": [
+        "Betsy",
+        "Jean",
+        "Kitty",
+        "Emma"
+      ],
+      "answer": 0,
+      "why": "Betsy Braddock."
+    },
+    {
+      "q": "Which hero's sister was she?",
+      "options": [
+        "Thor",
+        "Captain Britain",
+        "Cyclops",
+        "Beast"
+      ],
+      "answer": 1,
+      "why": "Captain Britain."
+    },
+    {
+      "q": "What weapon does she form from her mind?",
+      "options": [
+        "Bow",
+        "Shield",
+        "Psychic knife",
+        "Whip"
+      ],
+      "answer": 2,
+      "why": "A psychic knife."
+    },
+    {
+      "q": "Which team did she join in the 1980s?",
+      "options": [
+        "Avengers",
+        "Defenders",
+        "Fantastic Four",
+        "X-Men"
+      ],
+      "answer": 3,
+      "why": "The X-Men."
+    }
+  ],
+  "rivals": [
+    "magneto"
+  ],
+  "allies": [
+    "wolverine",
+    "storm",
+    "cyclops",
+    "rogue"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#6a2c91",
+      "c2": "#d4a3ff",
+      "c3": "#111111"
+    },
+    "motif": "mind",
+    "mood": "dark",
+    "tagline": "A blade of the mind."
+  },
+  "timeline": [
+    {
+      "year": 1976,
+      "kind": "debut",
+      "title": "Captain Britain #8",
+      "note": "Betsy Braddock debuts in Captain Britain."
+    },
+    {
+      "year": 1987,
+      "kind": "turn",
+      "title": "Psylocke",
+      "note": "She joins the X-Men as Psylocke in Uncanny X-Men #213."
+    },
+    {
+      "year": 1989,
+      "kind": "turn",
+      "title": "New body",
+      "note": "A mind swap places her in the body of the ninja Kwannon."
+    },
+    {
+      "year": 2010,
+      "kind": "comic",
+      "title": "Uncanny X-Force",
+      "note": "Rick Remender's run takes her to dark missions."
+    }
+  ],
+  "heat": 75,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Psylocke"
+  }
+}

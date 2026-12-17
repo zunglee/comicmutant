@@ -1,0 +1,165 @@
+{
+  "slug": "plastic-man",
+  "name": "Plastic Man",
+  "universe": "dc",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "realName": "Patrick Edward O'Brian",
+  "summary": "A reformed crook who can stretch into anything. Plastic Man (Eel O'Brian) is DC's goofiest, most flexible hero.",
+  "origin": "Eel O'Brian was a small-time crook who got splashed with acid, escaped, and was nursed back to health by a monk. He took the name Plastic Man and began using his stretching powers for good. Jack Cole created him for Quality Comics in Police Comics #1 in 1941, and DC acquired the character later. He is known for comedy, shape-shifting and a wild sense of fun, and he has been a member of the Justice League.",
+  "creators": [
+    "Jack Cole (writer and artist)"
+  ],
+  "firstAppearance": {
+    "title": "Police Comics",
+    "issue": "1",
+    "year": 1941
+  },
+  "powers": [
+    "Elastic body and shapeshifting",
+    "Master of disguise",
+    "Skilled fighter",
+    "Wild comedic timing"
+  ],
+  "affiliations": [
+    "Justice League",
+    "Quality Comics heroes"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1941",
+      "title": "Police Comics #1",
+      "beat": "Eel O'Brian's origin is told in Police Comics #1."
+    },
+    {
+      "era": "Quality",
+      "years": "1941",
+      "title": "A comedy hit",
+      "beat": "Plastic Man becomes one of Quality Comics' most popular heroes."
+    },
+    {
+      "era": "DC era",
+      "years": "1956",
+      "title": "New home",
+      "beat": "DC acquires the Quality characters and later revives him."
+    },
+    {
+      "era": "Plastic Man #1",
+      "years": "1966",
+      "title": "Revival",
+      "beat": "DC launches Plastic Man #1 and revives the hero."
+    },
+    {
+      "era": "Kyle Baker",
+      "years": "2004",
+      "title": "Satire",
+      "beat": "Kyle Baker writes and draws a 20-issue Plastic Man series."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Creator Jack Cole drew Plastic Man in a rubbery, cartoon style.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Cole later created Playboy cartoons.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Plastic Man was one of the first comic heroes to focus on humour.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "He joined the Justice League in the 1990s.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who created Plastic Man?",
+      "options": [
+        "Joe Simon",
+        "Jack Cole",
+        "Bob Kane",
+        "Jerry Siegel"
+      ],
+      "answer": 1,
+      "why": "Jack Cole."
+    },
+    {
+      "q": "Which publisher originally published Plastic Man?",
+      "options": [
+        "Fawcett",
+        "Dark Horse",
+        "Quality Comics",
+        "Marvel"
+      ],
+      "answer": 2,
+      "why": "Quality Comics."
+    },
+    {
+      "q": "What accident gave Plastic Man his powers?",
+      "options": [
+        "Radiation",
+        "A meteor",
+        "A magic ring",
+        "Chemical acid"
+      ],
+      "answer": 3,
+      "why": "Chemicals."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "batman",
+    "superman",
+    "wonder-woman",
+    "flash-barry-allen"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#cc1f1f",
+      "c2": "#f2c91f",
+      "c3": "#1a1a1a"
+    },
+    "motif": "size",
+    "mood": "light",
+    "tagline": "Stretch first, ask questions later."
+  },
+  "timeline": [
+    {
+      "year": 1941,
+      "kind": "debut",
+      "title": "Plastic Man",
+      "note": "Police Comics #1 introduces Plastic Man."
+    },
+    {
+      "year": 1956,
+      "kind": "turn",
+      "title": "DC acquires him",
+      "note": "DC acquires Quality's characters including Plastic Man."
+    },
+    {
+      "year": 1979,
+      "kind": "screen",
+      "title": "Cartoon",
+      "note": "The Plastic Man Comedy/Adventure Show brings him to TV."
+    },
+    {
+      "year": 2004,
+      "kind": "comic",
+      "title": "Kyle Baker",
+      "note": "Kyle Baker relaunches Plastic Man."
+    }
+  ],
+  "heat": 46,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Plastic_Man"
+  }
+}

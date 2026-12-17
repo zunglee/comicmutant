@@ -1,0 +1,169 @@
+{
+  "slug": "swamp-thing",
+  "name": "Swamp Thing",
+  "universe": "dc",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "realName": "Alec Holland",
+  "summary": "A plant elemental guardian of the swamp. Swamp Thing is a hulking creature of moss and vines tied to a force called the Green.",
+  "origin": "Swamp Thing started as scientist Alec Holland, killed in a lab explosion, and rose from the swamp as a muck-monster. Len Wein and Bernie Wrightson introduced him in House of Secrets #92 in 1971, and the character got his own series in 1972. Alan Moore famously reworked him in 1984, revealing that Swamp Thing is a plant elemental who only thinks he is Alec Holland. He is the protector of the Green, a network of plant life.",
+  "creators": [
+    "Len Wein (writer)",
+    "Bernie Wrightson (artist)"
+  ],
+  "firstAppearance": {
+    "title": "House of Secrets",
+    "issue": "92",
+    "year": 1971
+  },
+  "powers": [
+    "Plant control",
+    "Regeneration",
+    "Super strength",
+    "Teleportation through the Green",
+    "Plant telepathy"
+  ],
+  "affiliations": [
+    "Parliament of Trees",
+    "Justice League Dark",
+    "The Green"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1971",
+      "title": "House of Secrets #92",
+      "beat": "Swamp Thing debuts in House of Secrets #92."
+    },
+    {
+      "era": "Own series",
+      "years": "1972",
+      "title": "Swamp Thing #1",
+      "beat": "A solo series follows in 1972."
+    },
+    {
+      "era": "Alan Moore",
+      "years": "1984",
+      "title": "Revelation",
+      "beat": "Alan Moore reveals Swamp Thing is a plant elemental, not Alec Holland."
+    },
+    {
+      "era": "Vertigo",
+      "years": "1993",
+      "title": "A new era",
+      "beat": "The series moves to the Vertigo imprint."
+    },
+    {
+      "era": "New 52",
+      "years": "2011",
+      "title": "Rebirth",
+      "beat": "Scott Snyder writes a revived Swamp Thing in the New 52."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Alan Moore's run is widely regarded as a landmark of horror comics.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "Bernie Wrightson, his co-creator artist, became famous for his moody horror art.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Alan Moore introduced John Constantine in his run.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "Swamp Thing has an animated series.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is Swamp Thing really?",
+      "options": [
+        "An alien",
+        "A robot",
+        "A plant elemental",
+        "A zombie"
+      ],
+      "answer": 2,
+      "why": "A plant elemental."
+    },
+    {
+      "q": "Which writer revamped Swamp Thing in 1984?",
+      "options": [
+        "Neil Gaiman",
+        "Frank Miller",
+        "Grant Morrison",
+        "Alan Moore"
+      ],
+      "answer": 3,
+      "why": "Alan Moore."
+    },
+    {
+      "q": "Which comic introduced Swamp Thing?",
+      "options": [
+        "House of Secrets #92",
+        "Detective Comics #27",
+        "Action Comics #1",
+        "Batman #1"
+      ],
+      "answer": 0,
+      "why": "House of Secrets #92."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "john-constantine",
+    "batman",
+    "zatanna",
+    "doctor-fate-kent-nelson"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#2d6a4f",
+      "c2": "#1b3a2a",
+      "c3": "#9bd77a"
+    },
+    "motif": "nature",
+    "mood": "dark",
+    "tagline": "The swamp has a long memory."
+  },
+  "timeline": [
+    {
+      "year": 1971,
+      "kind": "debut",
+      "title": "Swamp Thing",
+      "note": "House of Secrets #92 introduces Swamp Thing."
+    },
+    {
+      "year": 1972,
+      "kind": "comic",
+      "title": "Own series",
+      "note": "Swamp Thing #1 launches a solo series."
+    },
+    {
+      "year": 1984,
+      "kind": "turn",
+      "title": "Alan Moore",
+      "note": "Alan Moore redefines the character.",
+      "with": "john-constantine"
+    },
+    {
+      "year": 2011,
+      "kind": "legacy",
+      "title": "New 52",
+      "note": "Scott Snyder relaunches the character."
+    }
+  ],
+  "heat": 55,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Swamp_Thing"
+  }
+}

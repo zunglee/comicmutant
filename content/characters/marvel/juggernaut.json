@@ -1,0 +1,165 @@
+{
+  "slug": "juggernaut",
+  "name": "Juggernaut",
+  "realName": "Cain Marko",
+  "universe": "marvel",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "Once he starts moving he cannot be stopped. Cain Marko is Professor X's stepbrother and a mountain of Cyttorak-powered muscle.",
+  "origin": "Cain Marko was the stepbrother of Charles Xavier and the bully of his childhood. In an Asian temple he found the Crimson Gem of Cyttorak and became the Juggernaut, an unstoppable force. Stan Lee and Jack Kirby introduced him in The X-Men #12 in 1965, and he has been a repeat foe of the team, especially Xavier. He wears a thick red armoured suit and a helmet, and he keeps going once he starts, no matter what stands in front of him.",
+  "creators": [
+    "Stan Lee (writer)",
+    "Jack Kirby (artist)"
+  ],
+  "firstAppearance": {
+    "title": "The X-Men",
+    "issue": "12",
+    "year": 1965
+  },
+  "powers": [
+    "Unstoppable momentum",
+    "Superhuman strength",
+    "Near invulnerability",
+    "Cyttorak magic"
+  ],
+  "affiliations": [
+    "Brotherhood of Mutants",
+    "Hellions",
+    "X-Men (briefly)"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1965",
+      "title": "Unstoppable",
+      "beat": "Juggernaut debuts in X-Men #12."
+    },
+    {
+      "era": "Xavier",
+      "years": "1960s",
+      "title": "Stepbrother",
+      "beat": "His family tie to Xavier fuels the feud."
+    },
+    {
+      "era": "Gem",
+      "years": "1970s",
+      "title": "The Crimson Gem",
+      "beat": "The gem of Cyttorak is central to his power."
+    },
+    {
+      "era": "Hero turn",
+      "years": "1980s",
+      "title": "Sometimes a hero",
+      "beat": "He sometimes works with the X-Men."
+    },
+    {
+      "era": "Modern",
+      "years": "2000s",
+      "title": "Still a brute",
+      "beat": "He keeps returning to fight the X-Men."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He is Charles Xavier's stepbrother.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His power comes from the Crimson Gem of Cyttorak.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Fans meme his unstoppable catchphrase.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "He debuted in X-Men #12.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who is Juggernaut's stepbrother?",
+      "options": [
+        "Professor X",
+        "Magneto",
+        "Wolverine",
+        "Cyclops"
+      ],
+      "answer": 0,
+      "why": "Charles Xavier."
+    },
+    {
+      "q": "What gave him his power?",
+      "options": [
+        "Crimson Gem of Cyttorak",
+        "Gamma rays",
+        "Alien suit",
+        "Cosmic cube"
+      ],
+      "answer": 0,
+      "why": "The Crimson Gem."
+    },
+    {
+      "q": "What colour is his armour?",
+      "options": [
+        "Red",
+        "Blue",
+        "Green",
+        "Yellow"
+      ],
+      "answer": 0,
+      "why": "His armour is red."
+    }
+  ],
+  "rivals": [
+    "professor-x",
+    "wolverine"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#b02020",
+      "c2": "#e8c24a",
+      "c3": "#1a1a1a"
+    },
+    "motif": "strength",
+    "mood": "dark",
+    "tagline": "Nothing stops him once he starts moving."
+  },
+  "timeline": [
+    {
+      "year": 1965,
+      "kind": "debut",
+      "title": "X-Men #12",
+      "note": "Juggernaut debuts, created by Stan Lee and Jack Kirby."
+    },
+    {
+      "year": 1965,
+      "kind": "comic",
+      "title": "Xavier's stepbrother",
+      "note": "His family tie to Charles Xavier becomes central to the feud."
+    },
+    {
+      "year": 1992,
+      "kind": "screen",
+      "title": "Animated X-Men",
+      "note": "X-Men: The Animated Series features him."
+    },
+    {
+      "year": 2010,
+      "kind": "legacy",
+      "title": "Still unstoppable",
+      "note": "He remains a mutant brute."
+    }
+  ],
+  "heat": 64,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Juggernaut_(comics)"
+  }
+}

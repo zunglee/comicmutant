@@ -1,0 +1,177 @@
+{
+  "slug": "killer-croc",
+  "name": "Killer Croc",
+  "realName": "Waylon Jones",
+  "universe": "dc",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "summary": "A hulking man with scaled skin and a crocodile's strength. Killer Croc lurks in Gotham's sewers.",
+  "origin": "Waylon Jones was born with a skin condition that gave him scales and a monstrous appearance, and a life of cruelty turned him violent. Gerry Conway and Don Newton introduced him in Batman #357 in 1983. He lives in Gotham's sewers, shows great strength and a reptile's regenerative healing, and has a cannibal's reputation. Over the years writers made him a monster, a gang leader and sometimes a reluctant ally.",
+  "creators": [
+    "Gerry Conway (writer)",
+    "Don Newton (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Batman",
+    "issue": "357",
+    "year": 1983
+  },
+  "powers": [
+    "Superhuman strength",
+    "Reptilian skin armour",
+    "Regeneration",
+    "Excellent swimmer"
+  ],
+  "affiliations": [
+    "Suicide Squad",
+    "Rogues' gallery",
+    "Secret Six"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1983",
+      "title": "Sewer monster",
+      "beat": "Batman #357 introduces Waylon Jones as a vicious crook."
+    },
+    {
+      "era": "Animated",
+      "years": "1993",
+      "title": "Sideshow",
+      "beat": "The animated series gives him a sad, carnival-worker backstory."
+    },
+    {
+      "era": "Living Hell",
+      "years": "2003",
+      "title": "Arkham",
+      "beat": "He appears in a story set inside Arkham Asylum."
+    },
+    {
+      "era": "Squad",
+      "years": "2011",
+      "title": "Suicide Squad",
+      "beat": "He joins a revived Suicide Squad."
+    },
+    {
+      "era": "Complicated",
+      "years": "2010s",
+      "title": "Frenemy",
+      "beat": "Writers show him with unexpected loyalties."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He debuted in Batman #357 in 1983.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His scaled skin works as natural armour.",
+      "spice": 1
+    },
+    {
+      "type": "myth",
+      "text": "Killer Croc is an animal.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "The animated Sideshow episode made him a more sympathetic figure.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What does Croc live in?",
+      "options": [
+        "A tower",
+        "A castle",
+        "A cave",
+        "Sewers"
+      ],
+      "answer": 3,
+      "why": "The sewers."
+    },
+    {
+      "q": "What is his real name?",
+      "options": [
+        "Waylon Jones",
+        "Victor Fries",
+        "Basil Karlo",
+        "Floyd Lawton"
+      ],
+      "answer": 0,
+      "why": "Waylon Jones."
+    },
+    {
+      "q": "Which year did he debut?",
+      "options": [
+        "1950",
+        "1983",
+        "1966",
+        "1999"
+      ],
+      "answer": 1,
+      "why": "1983."
+    },
+    {
+      "q": "Which team did he join in 2011?",
+      "options": [
+        "Justice League",
+        "Teen Titans",
+        "Suicide Squad",
+        "Outsiders"
+      ],
+      "answer": 2,
+      "why": "The Suicide Squad."
+    }
+  ],
+  "rivals": [
+    "batman"
+  ],
+  "allies": [
+    "deadshot"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#3f6b3a",
+      "c2": "#1a1a12",
+      "c3": "#c9b85a"
+    },
+    "motif": "claw",
+    "mood": "dark",
+    "tagline": "Scales for skin. Sewers for a throne."
+  },
+  "timeline": [
+    {
+      "year": 1983,
+      "kind": "debut",
+      "title": "Sewer prowler",
+      "note": "Batman #357 debuts Killer Croc."
+    },
+    {
+      "year": 1993,
+      "kind": "screen",
+      "title": "Sideshow",
+      "note": "The animated series reworks his past."
+    },
+    {
+      "year": 2003,
+      "kind": "comic",
+      "title": "Living Hell",
+      "note": "He features in a story inside Arkham Asylum."
+    },
+    {
+      "year": 2011,
+      "kind": "comic",
+      "title": "Suicide Squad",
+      "note": "He joins the relaunched Squad."
+    }
+  ],
+  "heat": 62,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Killer_Croc"
+  }
+}

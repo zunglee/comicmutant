@@ -1,0 +1,464 @@
+[
+  {
+    "slug": "nick-fury",
+    "gender": "m",
+    "adult": true,
+    "subject": "Nick Fury, veteran spy and S.H.I.E.L.D. director, standing tall in a black tactical coat.",
+    "look": "Tall, hard-jawed man in his fifties with short grey-flecked dark hair and white at the temples, a black leather eye patch over the left eye and a stern, weathered face. He wears a long black leather trench coat over a black tactical bodysuit with a dark navy and grey belt, black gloves and black boots.",
+    "must": [
+      "black eye patch",
+      "long black leather trench coat",
+      "grey temples",
+      "black gloves and boots",
+      "stern weathered face"
+    ],
+    "avoid": [
+      "superhero cape"
+    ],
+    "pose": "Standing tall and upright, long coat open, one hand resting on the belt, the other open at his side, calm commanding stare.",
+    "setting": "A dim rooftop at night with a clear dark sky.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Nicholas_Fury_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Nick_Fury"
+    ]
+  },
+  {
+    "slug": "ms-marvel-kamala-khan",
+    "gender": "f",
+    "adult": false,
+    "subject": "Kamala Khan as Ms. Marvel, a teen hero with a gold lightning bolt on her chest and a red scarf.",
+    "look": "Young teenage girl with long dark wavy hair, brown eyes and a warm smile. She wears a blue long-sleeved tunic over blue leggings with a bright gold lightning bolt on the chest, a red sash tied at the waist and a red scarf at the neck, a small black domino mask, red gloves and red boots. Fully covered and youthful.",
+    "must": [
+      "gold lightning bolt on chest",
+      "blue tunic",
+      "red scarf",
+      "red sash at waist",
+      "long dark hair",
+      "black domino mask"
+    ],
+    "avoid": [
+      "cape"
+    ],
+    "pose": "Standing tall and upright with one fist raised slightly and a cheerful brave smile, one hand at her side.",
+    "setting": "A city rooftop at dusk with a warm skyline glow.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Kamala_Khan_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Kamala_Khan"
+    ]
+  },
+  {
+    "slug": "shang-chi",
+    "gender": "m",
+    "adult": true,
+    "subject": "Shang-Chi, the Master of Kung Fu, in a calm martial arts stance.",
+    "look": "Lean, athletic young man with short black hair and calm dark eyes. He wears a red mandarin-collar kung fu jacket with gold trim and gold frog-button fastenings over loose black trousers, with red wrist wraps and black martial arts shoes, a gold sash at the waist.",
+    "must": [
+      "red kung fu jacket with gold trim",
+      "black loose trousers",
+      "gold sash",
+      "short black hair",
+      "red wrist wraps"
+    ],
+    "avoid": [
+      "cape"
+    ],
+    "pose": "Standing tall and upright in a calm martial arts guard, one hand open at chest height, the other relaxed at his side.",
+    "setting": "A quiet temple hall with soft lantern light.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Shang-Chi_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Shang-Chi"
+    ]
+  },
+  {
+    "slug": "moon-knight",
+    "gender": "m",
+    "adult": true,
+    "subject": "Moon Knight, the white-cloaked vigilante of the night.",
+    "look": "Tall, athletic man in an all-white costume: a white hood and cowl covering the whole head with a white cape draping from the shoulders, a white bodysuit with a large silver crescent moon emblem at the chest, white gloves and white boots, and a silver crescent clasp at the neck. Only the eyes are visible through narrow slits.",
+    "must": [
+      "all-white hooded cowl",
+      "white cape",
+      "silver crescent moon emblem on chest",
+      "white gloves and boots",
+      "crescent clasp at neck"
+    ],
+    "avoid": [
+      "black costume"
+    ],
+    "pose": "Standing tall and upright, white cloak flowing, right hand holding one silver crescent dart, left hand relaxed.",
+    "setting": "A rooftop at night under a bright full moon.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Marc_Spector_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Moon_Knight"
+    ]
+  },
+  {
+    "slug": "punisher",
+    "gender": "m",
+    "adult": true,
+    "subject": "The Punisher, Frank Castle, in black with a bold white skull on his chest.",
+    "look": "Broad-shouldered, powerfully built man with short dark hair and a hard stern face. He wears a black bodysuit with a large white stylised skull emblem covering the chest and abdomen, a black tactical vest with pouches, black gloves, a black belt and black combat boots.",
+    "must": [
+      "large white skull emblem on chest",
+      "black tactical bodysuit",
+      "short dark hair",
+      "black gloves",
+      "combat boots"
+    ],
+    "avoid": [
+      "cape"
+    ],
+    "pose": "Standing tall and upright, a rifle held in the right hand pointing down at his side, left hand open, grim steady gaze.",
+    "setting": "A dark rooftop at night with a city glow behind.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Punisher"
+    ]
+  },
+  {
+    "slug": "ghost-rider-johnny-blaze",
+    "gender": "m",
+    "adult": true,
+    "subject": "Ghost Rider, Johnny Blaze, a flaming skull in black leather.",
+    "look": "Tall, muscular figure with a blazing skull head wreathed in orange and yellow fire, hollow glowing eye sockets and a fiery halo above. He wears a black leather jacket with spiked shoulders and silver studs, black leather trousers, black boots and gauntlets, with a heavy chain wrapped around his waist.",
+    "must": [
+      "flaming skull head",
+      "orange and yellow fire",
+      "black leather jacket with spiked shoulders",
+      "chain at the waist",
+      "black leather gloves and boots"
+    ],
+    "avoid": [
+      "suit"
+    ],
+    "pose": "Standing tall and upright with flames rising from his head, one hand holding a hanging chain, the other relaxed.",
+    "setting": "A dark rocky wasteland at night.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Johnathon_Blaze_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Ghost_Rider"
+    ]
+  },
+  {
+    "slug": "deadpool",
+    "gender": "m",
+    "adult": true,
+    "subject": "Deadpool, the mercenary in a red-and-black full mask with two katanas on his back.",
+    "look": "Athletic muscular mercenary in a full red mask with two large black teardrop-shaped eye patches outlined in white, and a red-and-black suit with black sides and red arms. Black gloves, black boots, black belt with pouches, and two katana hilts rising over the shoulders from the back.",
+    "must": [
+      "red mask with black teardrop eye patches",
+      "red and black suit",
+      "two katana hilts over shoulders",
+      "black belt with pouches"
+    ],
+    "avoid": [
+      "cape"
+    ],
+    "pose": "Standing tall and upright with hands on hips, cocky stance.",
+    "setting": "A rooftop at sunset with a clear sky.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Wade_Wilson_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Deadpool"
+    ]
+  },
+  {
+    "slug": "nightcrawler",
+    "gender": "m",
+    "adult": true,
+    "subject": "Nightcrawler, the blue-furred teleporting X-Man with a spade-tipped tail.",
+    "look": "Lean, athletic acrobat covered in deep indigo-blue fur with pointed ears, glowing golden yellow eyes with no pupils, three-fingered hands, two-toed feet and a long tail ending in a spade tip. He wears a dark blue and red swashbuckler-style costume with a plunging V neckline, a gold circular emblem on the chest, red boots and gloves, with small fangs showing in a cheerful grin.",
+    "must": [
+      "deep blue fur",
+      "pointed ears",
+      "yellow glowing eyes",
+      "spade-tipped tail",
+      "three-fingered hands",
+      "cheerful grin"
+    ],
+    "avoid": [
+      "red skin",
+      "horns"
+    ],
+    "pose": "Standing tall and upright, tail curled behind, one hand lifted in a jaunty wave, the other at his side.",
+    "setting": "A moonlit church rooftop silhouette with a clear sky.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Kurt_Wagner_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Nightcrawler_(comics)"
+    ]
+  },
+  {
+    "slug": "rogue",
+    "gender": "f",
+    "adult": true,
+    "subject": "Rogue, the southern X-Man with a white streak in her hair.",
+    "look": "Athletic woman with long auburn hair and a bold white streak at the front, green eyes. She wears a green and gold bodysuit with a gold belt and green and gold boots and long gold gauntlet gloves, with a brown leather bomber jacket over it. The costume covers her skin fully, including gloves and boots.",
+    "must": [
+      "white streak in auburn hair",
+      "green and gold bodysuit",
+      "brown leather bomber jacket",
+      "gold gloves",
+      "gold belt"
+    ],
+    "avoid": [
+      "cape"
+    ],
+    "pose": "Standing tall and upright with a confident smile, one fist lifted slightly and the other relaxed.",
+    "setting": "A flat open farmland sky at golden hour.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Anna_Marie_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Rogue_(Marvel_Comics)"
+    ]
+  },
+  {
+    "slug": "gambit",
+    "gender": "m",
+    "adult": true,
+    "subject": "Gambit, the Cajun thief with glowing playing cards and a long brown coat.",
+    "look": "Tall, lean man with messy auburn hair and stubble. He has black eyes with glowing red irises and wears a long brown leather trench coat with a high collar over a pink and blue armoured bodysuit with a V-neck, black gloves and black boots, a belt with pouches. He keeps a bo staff folded on his back.",
+    "must": [
+      "long brown trench coat",
+      "black eyes with glowing red irises",
+      "pink and blue bodysuit",
+      "glowing playing card",
+      "auburn hair"
+    ],
+    "avoid": [
+      "cape"
+    ],
+    "pose": "Standing tall and upright with a sly grin, a glowing playing card in the right hand, left hand relaxed, bo staff on his back.",
+    "setting": "A moonlit balcony with a clear night sky.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Remy_LeBeau_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Gambit_(character)"
+    ]
+  },
+  {
+    "slug": "beast",
+    "gender": "m",
+    "adult": true,
+    "subject": "Beast, the blue-furred scientist X-Man with a lion-like face and wide grin.",
+    "look": "Large, muscular, simian figure covered in short deep blue fur with a broad lion-like face, pointed ears, a friendly wide grin, swept-back dark mane, and oversized hands and feet. He wears dark blue and yellow X-Men uniform trunks with a yellow belt and a small chest emblem, and is otherwise bare-chested but fur-covered.",
+    "must": [
+      "deep blue fur",
+      "lion-like face with pointed ears",
+      "broad friendly grin",
+      "large hands and feet",
+      "dark blue and yellow uniform trunks"
+    ],
+    "avoid": [
+      "red fur"
+    ],
+    "pose": "Standing tall and upright, arms relaxed, a friendly confident stance.",
+    "setting": "A science lab with glowing equipment.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Henry_McCoy_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Beast_(Marvel_Comics)"
+    ]
+  },
+  {
+    "slug": "iceman",
+    "gender": "m",
+    "adult": true,
+    "subject": "Iceman, the X-Man whose whole body is glittering translucent ice.",
+    "look": "Athletic young man whose entire body is made of translucent pale blue and white ice with faceted crystalline edges, glowing white eyes and a spiky ice-crystal crest instead of hair. He wears dark blue X-Men team trunks with a yellow belt and a small yellow chest emblem; his arms, chest and legs are sparkling frozen ice.",
+    "must": [
+      "translucent pale blue ice body",
+      "faceted crystalline edges",
+      "spiky ice crest",
+      "glowing white eyes",
+      "dark blue trunks"
+    ],
+    "avoid": [
+      "fire"
+    ],
+    "pose": "Standing tall and upright with frost swirling around one open hand, the other relaxed at his side.",
+    "setting": "A snowy mountain slope under a clear cold sky.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Robert_Drake_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Iceman_(Marvel_Comics)"
+    ]
+  },
+  {
+    "slug": "colossus",
+    "gender": "m",
+    "adult": true,
+    "subject": "Colossus, a towering man of polished steel.",
+    "look": "Enormously tall and broad, with skin of polished chrome-silver steel, a square jaw, short sculpted steel hair and calm steel eyes. He wears red and yellow X-Men uniform trunks and a red belt with yellow trim, red and yellow boots and wristbands, otherwise bare steel arms and chest with defined muscles reflecting light.",
+    "must": [
+      "polished chrome steel body",
+      "enormous broad build",
+      "red and yellow trunks and boots",
+      "calm steel eyes",
+      "metal sheen"
+    ],
+    "avoid": [
+      "cape"
+    ],
+    "pose": "Standing tall and upright with arms crossed or relaxed at his sides, gentle strong presence.",
+    "setting": "A snowy Siberian field with a clear sky.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Piotr_Rasputin_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Colossus_(comics)"
+    ]
+  },
+  {
+    "slug": "psylocke",
+    "gender": "f",
+    "adult": true,
+    "subject": "Psylocke, the ninja telepath with a glowing psychic knife.",
+    "look": "Athletic woman with long, flowing violet-purple hair tied back with a purple headband, and calm eyes. She wears a purple and dark violet ninja-inspired bodysuit with a black belt and a purple sash, with purple gloves and boots, a katana-style sheath on her back. A glowing violet psychic knife of pure energy forms around her right fist.",
+    "must": [
+      "long violet hair",
+      "purple ninja bodysuit",
+      "glowing psychic knife",
+      "purple headband",
+      "black belt"
+    ],
+    "avoid": [
+      "cape"
+    ],
+    "pose": "Standing tall and upright, glowing knife held in the right hand at her side, left hand relaxed, poised focused stance.",
+    "setting": "A temple hall with soft lantern light.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Elizabeth_Braddock_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Psylocke"
+    ]
+  },
+  {
+    "slug": "elektra",
+    "gender": "f",
+    "adult": true,
+    "subject": "Elektra, the red-clad assassin with twin sai.",
+    "look": "Athletic woman with short-to-shoulder-length black hair under a red headband, and sharp dark eyes. She wears an all-red ninja-inspired bodysuit with a red sash at the waist, a red belt, red gloves and red knee-high boots, with a plain red outfit that covers the torso and limbs.",
+    "must": [
+      "all-red costume",
+      "black hair with red headband",
+      "twin sai",
+      "red sash",
+      "red boots"
+    ],
+    "avoid": [
+      "cape"
+    ],
+    "pose": "Standing tall and upright with one sai in each hand held low, poised and calm.",
+    "setting": "A rooftop at night.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Elektra_Natchios_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Elektra_(comics)"
+    ]
+  },
+  {
+    "slug": "silver-surfer",
+    "gender": "m",
+    "adult": true,
+    "subject": "The Silver Surfer, a gleaming chrome-skinned man floating on a silver surfboard.",
+    "look": "Smooth, hairless humanoid with a statue-like body of gleaming chrome-silver metal, sleek muscular build, a calm serene face and eyes of pale blue. A smooth mirror-polished metal form with sharp highlights, standing on a long silver surfboard with a slim pointed shape.",
+    "must": [
+      "chrome-silver skin",
+      "bald smooth head",
+      "silver surfboard",
+      "serene face",
+      "glowing cosmic aura"
+    ],
+    "avoid": [
+      "cape"
+    ],
+    "pose": "Standing tall and upright on a floating silver board with arms relaxed at his sides, hovering calm.",
+    "setting": "Deep space with stars and a distant nebula.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Norrin_Radd_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Silver_Surfer"
+    ]
+  },
+  {
+    "slug": "falcon",
+    "gender": "m",
+    "adult": true,
+    "subject": "The Falcon, Sam Wilson, with large red mechanical wings.",
+    "look": "Athletic dark-skinned man in a red and white flight suit with a red cowl and goggles, a white falcon emblem on the chest, red gloves and boots, with large red mechanical wings with metal feathers extending from his back. The suit is mostly red with white detailing.",
+    "must": [
+      "large red mechanical wings",
+      "red flight suit",
+      "white falcon emblem",
+      "goggles",
+      "red gloves and boots"
+    ],
+    "avoid": [
+      "cape"
+    ],
+    "pose": "Standing tall and upright with wings spread wide, heroic and poised, hands relaxed at his sides.",
+    "setting": "A city skyline with clear blue sky.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Samuel_Wilson_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Falcon_(comics)"
+    ]
+  },
+  {
+    "slug": "miles-morales-spider-man",
+    "gender": "m",
+    "adult": false,
+    "subject": "Miles Morales as Spider-Man, a teen hero in a black suit with red webbing.",
+    "look": "Slim, athletic teenager in a full-face mask and suit that is black with red webbing, a red spider emblem on the chest, large white lenses on the mask, red-trimmed gloves and boots, with red web patterns on the sleeves and legs. Fully covered and youthful.",
+    "must": [
+      "black suit with red webbing",
+      "red spider emblem on the chest",
+      "white mask lenses",
+      "red-trimmed gloves",
+      "youthful build"
+    ],
+    "avoid": [
+      "cape"
+    ],
+    "pose": "Standing tall and upright with one hand relaxed and the other held out lightly, confident young stance.",
+    "setting": "A city rooftop at night with glowing skyline.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Miles_Morales_(Earth-1610)",
+      "https://en.wikipedia.org/wiki/Miles_Morales"
+    ]
+  },
+  {
+    "slug": "gwen-stacy-spider-gwen",
+    "gender": "f",
+    "adult": false,
+    "subject": "Spider-Gwen, a teen hero in a white hooded spider suit.",
+    "look": "Slim, athletic teenager in a white hooded bodysuit with the hood up, black and pink-and-blue web patterns on the sleeves and torso, a black spider emblem on the chest, white mask lenses, pink and blue trim, and a pair of white-and-black sneakers. Fully covered and youthful.",
+    "must": [
+      "white hooded costume",
+      "black spider emblem",
+      "pink and blue accents",
+      "white mask lenses",
+      "black web patterns"
+    ],
+    "avoid": [
+      "cape"
+    ],
+    "pose": "Standing tall and upright with one hand relaxed and the other lifted lightly, confident young stance.",
+    "setting": "A rooftop at night with city glow.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Gwendolyn_Stacy_(Earth-65)",
+      "https://en.wikipedia.org/wiki/Spider-Gwen"
+    ]
+  },
+  {
+    "slug": "black-cat-felicia-hardy",
+    "gender": "f",
+    "adult": true,
+    "subject": "Black Cat, the white-haired cat burglar in a glossy black costume.",
+    "look": "Athletic, agile woman with long wild white-silver hair and bright eyes. She wears a glossy black catsuit with white fur trim at the collar, cuffs and boot tops, black gloves with small retractable claws, black knee boots, and a black domino mask over the eyes. The costume covers her arms and legs fully.",
+    "must": [
+      "long white-silver hair",
+      "glossy black catsuit",
+      "white fur trim collar and cuffs",
+      "black domino mask",
+      "clawed gloves"
+    ],
+    "avoid": [
+      "cape"
+    ],
+    "pose": "Standing tall and upright with a sly smile, one hand on her hip, the other relaxed.",
+    "setting": "A moonlit rooftop at night.",
+    "sources": [
+      "https://marvel.fandom.com/wiki/Felicia_Hardy_(Earth-616)",
+      "https://en.wikipedia.org/wiki/Black_Cat_(Marvel_Comics)"
+    ]
+  }
+]

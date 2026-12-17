@@ -1,0 +1,177 @@
+{
+  "slug": "killer-frost",
+  "name": "Killer Frost",
+  "realName": "Crystal Frost",
+  "universe": "dc",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "summary": "A scientist whose touch freezes. The name has passed through three women.",
+  "origin": "The first Killer Frost, Crystal Frost, debuted in Firestorm #3 in 1978, created by Gerry Conway and Al Milgrom. Louise Lincoln took the name in 1984, and Caitlin Snow became a later Killer Frost. Each gained ice powers, and all are tied to the Firestorm hero. She can freeze anything with a touch and create ice weapons.",
+  "creators": [
+    "Gerry Conway (writer)",
+    "Al Milgrom (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Firestorm",
+    "issue": "3",
+    "year": 1978
+  },
+  "powers": [
+    "Cryokinesis",
+    "Ice constructs",
+    "Cold touch",
+    "Ice armour"
+  ],
+  "affiliations": [
+    "Suicide Squad",
+    "Secret Society",
+    "Injustice Society"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1978",
+      "title": "Crystal Frost",
+      "beat": "Firestorm #3 introduces the first Killer Frost."
+    },
+    {
+      "era": "Second",
+      "years": "1984",
+      "title": "Louise Lincoln",
+      "beat": "A second woman takes the name."
+    },
+    {
+      "era": "Third",
+      "years": "2010s",
+      "title": "Caitlin Snow",
+      "beat": "Caitlin Snow becomes Killer Frost."
+    },
+    {
+      "era": "Squad",
+      "years": "2010s",
+      "title": "Suicide Squad",
+      "beat": "She joins the Squad."
+    },
+    {
+      "era": "Modern",
+      "years": "2020s",
+      "title": "Frost",
+      "beat": "She remains an ice villain."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "She debuted in 1978.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Three women have used the name.",
+      "spice": 1
+    },
+    {
+      "type": "myth",
+      "text": "There is only one Killer Frost.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "The name passes between characters.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is her power?",
+      "options": [
+        "Fire",
+        "Speed",
+        "Flight",
+        "Ice"
+      ],
+      "answer": 3,
+      "why": "See the entry."
+    },
+    {
+      "q": "Which year did she debut?",
+      "options": [
+        "1978",
+        "1960",
+        "1999",
+        "2010"
+      ],
+      "answer": 0,
+      "why": "1978."
+    },
+    {
+      "q": "Which hero is she tied to?",
+      "options": [
+        "Batman",
+        "Firestorm",
+        "Aquaman",
+        "Superman"
+      ],
+      "answer": 1,
+      "why": "Firestorm."
+    },
+    {
+      "q": "How many women used the name?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Five"
+      ],
+      "answer": 2,
+      "why": "Three."
+    }
+  ],
+  "rivals": [
+    "flash-barry-allen"
+  ],
+  "allies": [
+    "captain-cold"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#8ad4f0",
+      "c2": "#1d3a5a",
+      "c3": "#ffffff"
+    },
+    "motif": "ice",
+    "mood": "dark",
+    "tagline": "Cold touch, colder heart."
+  },
+  "timeline": [
+    {
+      "year": 1978,
+      "kind": "debut",
+      "title": "The first Frost",
+      "note": "Firestorm #3 introduces Killer Frost."
+    },
+    {
+      "year": 1984,
+      "kind": "comic",
+      "title": "Louise Lincoln",
+      "note": "A second Killer Frost appears."
+    },
+    {
+      "year": 2010,
+      "kind": "comic",
+      "title": "Caitlin Snow",
+      "note": "A third woman takes the name."
+    },
+    {
+      "year": 2020,
+      "kind": "legacy",
+      "title": "Frost",
+      "note": "The name endures."
+    }
+  ],
+  "heat": 58,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Killer_Frost"
+  }
+}

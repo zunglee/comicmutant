@@ -1,0 +1,171 @@
+{
+  "slug": "apocalypse",
+  "name": "Apocalypse",
+  "realName": "En Sabah Nur",
+  "universe": "marvel",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "An ancient mutant who believes only the strong deserve to survive, Apocalypse has shaped humanity from the shadows and leads the Four Horsemen.",
+  "origin": "En Sabah Nur is thousands of years old, a mutant who rose from the ancient world with the belief that only the strongest should survive. He can reshape his own body, grow to gigantic size and rewrite other people's genes. Louise Simonson and Walter Simonson introduced him in X-Factor #5 in 1986, and his Four Horsemen became one of the X-Men's deadliest teams. He turned Angel into the blue-skinned Archangel and fought X-Factor and the X-Men across many storylines. His philosophy of survival through conflict makes him a villain who thinks he is saving the world.",
+  "creators": [
+    "Louise Simonson (writer)",
+    "Walter Simonson (artist)"
+  ],
+  "firstAppearance": {
+    "title": "X-Factor",
+    "issue": "5",
+    "year": 1986
+  },
+  "powers": [
+    "Shapeshifting and size change",
+    "Immense strength",
+    "Technology-fused body",
+    "Near immortality"
+  ],
+  "affiliations": [
+    "Four Horsemen",
+    "Dark Riders"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1986",
+      "title": "A new threat",
+      "beat": "Apocalypse appears in X-Factor #5 as a mysterious force pulling strings behind the new team's enemies."
+    },
+    {
+      "era": "Archangel",
+      "years": "1988",
+      "title": "Angel remade",
+      "beat": "He kidnaps Angel and transforms him into the steel-winged Archangel, one of his Four Horsemen."
+    },
+    {
+      "era": "Horsemen",
+      "years": "1980s",
+      "title": "Four Horsemen",
+      "beat": "Apocalypse gathers the Horsemen, who embody War, Famine, Pestilence and Death, to enforce his will."
+    },
+    {
+      "era": "Age of Apocalypse",
+      "years": "1995",
+      "title": "A world remade",
+      "beat": "The Age of Apocalypse crossover imagines a timeline in which he rules North America."
+    },
+    {
+      "era": "Modern era",
+      "years": "2000s",
+      "title": "Return of the ancient one",
+      "beat": "He continues to haunt the X-Men through time-travelling plots and rebirths."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He has been alive for thousands of years.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Walter Simonson is credited with the character's iconic look.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "His Four Horsemen have changed members many times.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "The Age of Apocalypse crossover was a big 1995 reboot of the X-Men line.",
+      "spice": 2
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is Apocalypse's real name?",
+      "options": [
+        "Erik Lehnsherr",
+        "En Sabah Nur",
+        "Cain Marko",
+        "Victor Creed"
+      ],
+      "answer": 1,
+      "why": "En Sabah Nur."
+    },
+    {
+      "q": "Which hero did he turn into Archangel?",
+      "options": [
+        "Cyclops",
+        "Angel",
+        "Beast",
+        "Iceman"
+      ],
+      "answer": 1,
+      "why": "Angel became Archangel."
+    },
+    {
+      "q": "Which 1995 crossover imagined him as a ruler?",
+      "options": [
+        "Civil War",
+        "Age of Apocalypse",
+        "Secret Wars",
+        "Infinity Gauntlet"
+      ],
+      "answer": 1,
+      "why": "Age of Apocalypse."
+    }
+  ],
+  "rivals": [
+    "cyclops",
+    "professor-x",
+    "magneto"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#2b3f9e",
+      "c2": "#101018",
+      "c3": "#c8c8d8"
+    },
+    "motif": "cosmic",
+    "mood": "dark",
+    "tagline": "Only the strong survive. He decides who that is."
+  },
+  "timeline": [
+    {
+      "year": 1986,
+      "kind": "debut",
+      "title": "X-Factor #5",
+      "note": "Apocalypse first appears, created by Louise Simonson and Walter Simonson."
+    },
+    {
+      "year": 1988,
+      "kind": "turn",
+      "title": "Archangel",
+      "note": "Angel is remade as Archangel in Apocalypse's service."
+    },
+    {
+      "year": 1995,
+      "kind": "screen",
+      "title": "Animated X-Men",
+      "note": "X-Men: The Animated Series brings Apocalypse to TV audiences."
+    },
+    {
+      "year": 1995,
+      "kind": "comic",
+      "title": "Age of Apocalypse",
+      "note": "A massive crossover sets the X-Men in a timeline ruled by Apocalypse."
+    },
+    {
+      "year": 2010,
+      "kind": "legacy",
+      "title": "Still looming",
+      "note": "Apocalypse remains a top-tier X-Men villain."
+    }
+  ],
+  "heat": 62,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Apocalypse_(character)"
+  }
+}

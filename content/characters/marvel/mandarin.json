@@ -1,0 +1,169 @@
+{
+  "slug": "mandarin",
+  "name": "Mandarin",
+  "realName": "Gene Khan",
+  "universe": "marvel",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A mastermind with ten rings of alien power, the Mandarin is Iron Man's greatest foe and a ruthless conqueror.",
+  "origin": "The Mandarin is a brilliant scientist and martial artist who found ten rings of alien power and set out to conquer the world. Stan Lee and Don Heck introduced him in Tales of Suspense #50 in 1964 as a major foe for Iron Man. Each ring has a different power, such as fire, ice or whirlwinds, and he can combine them to devastating effect. He has fought Iron Man for decades and used his intellect to plot attacks that rival his rings.",
+  "creators": [
+    "Stan Lee (writer)",
+    "Don Heck (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Tales of Suspense",
+    "issue": "50",
+    "year": 1964
+  },
+  "powers": [
+    "Ten alien rings with different powers",
+    "Master martial artist",
+    "Genius intellect",
+    "Master strategist"
+  ],
+  "affiliations": [
+    "Ten Rings",
+    "Masters of Evil"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1964",
+      "title": "Meet the Mandarin",
+      "beat": "The Mandarin arrives in Tales of Suspense #50 as Iron Man's new nemesis."
+    },
+    {
+      "era": "Rings",
+      "years": "1960s",
+      "title": "The ten rings",
+      "beat": "Each ring gives him a different weapon, from fire to cold."
+    },
+    {
+      "era": "Ally of villains",
+      "years": "1970s",
+      "title": "Plots abroad",
+      "beat": "He builds alliances with other criminals."
+    },
+    {
+      "era": "Armor wars",
+      "years": "1980s",
+      "title": "Back for more",
+      "beat": "He fights Iron Man again and again with new tactics."
+    },
+    {
+      "era": "Modern",
+      "years": "2000s",
+      "title": "Twists",
+      "beat": "New versions rework his origins and tie him to Iron Man's own story."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He wears ten rings, one on each finger.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "The rings come from an alien race.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Fans see him as Iron Man's equivalent of Doctor Doom.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "He debuted in Tales of Suspense #50.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How many rings does the Mandarin wear?",
+      "options": [
+        "Five",
+        "Seven",
+        "Ten",
+        "Twelve"
+      ],
+      "answer": 2,
+      "why": "He wears ten."
+    },
+    {
+      "q": "Which hero is Mandarin's main foe?",
+      "options": [
+        "Iron Man",
+        "Thor",
+        "Hulk",
+        "Hawkeye"
+      ],
+      "answer": 0,
+      "why": "Iron Man."
+    },
+    {
+      "q": "Where did he first appear?",
+      "options": [
+        "Tales of Suspense",
+        "X-Men",
+        "Avengers",
+        "Daredevil"
+      ],
+      "answer": 0,
+      "why": "Tales of Suspense #50."
+    }
+  ],
+  "rivals": [
+    "iron-man"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#1f7a5a",
+      "c2": "#d4af37",
+      "c3": "#1a1a1a"
+    },
+    "motif": "magic",
+    "mood": "dark",
+    "tagline": "Ten rings. One empire."
+  },
+  "timeline": [
+    {
+      "year": 1964,
+      "kind": "debut",
+      "title": "Tales of Suspense #50",
+      "note": "The Mandarin debuts, created by Stan Lee and Don Heck."
+    },
+    {
+      "year": 1966,
+      "kind": "comic",
+      "title": "Ten rings",
+      "note": "His ten rings become his signature."
+    },
+    {
+      "year": 1994,
+      "kind": "screen",
+      "title": "Animated Iron Man",
+      "note": "Animated adaptations use the Mandarin."
+    },
+    {
+      "year": 2000,
+      "kind": "turn",
+      "title": "New takes",
+      "note": "Writers rework his origin."
+    },
+    {
+      "year": 2013,
+      "kind": "legacy",
+      "title": "Still Iron Man's nemesis",
+      "note": "He remains Iron Man's greatest foe."
+    }
+  ],
+  "heat": 58,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Mandarin_(comics)"
+  }
+}

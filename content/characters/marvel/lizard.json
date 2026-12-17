@@ -1,0 +1,168 @@
+{
+  "slug": "lizard",
+  "name": "Lizard",
+  "realName": "Curt Connors",
+  "universe": "marvel",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A one-armed scientist who turns into a rampaging reptile, Curt Connors is a tragic Spider-Man foe who wants to heal but loses himself.",
+  "origin": "Doctor Curt Connors was an army surgeon who lost an arm and tried to regrow it with a formula built from reptile DNA. It worked, and it turned him into the Lizard, a savage scaled monster with great strength and a taste for chaos. Stan Lee and Steve Ditko introduced him in The Amazing Spider-Man #6 in 1963. Connors is a friendly family man in his human form, which makes his transformations all the sadder, and Spider-Man often tries to cure him rather than just defeat him.",
+  "creators": [
+    "Stan Lee (writer)",
+    "Steve Ditko (artist)"
+  ],
+  "firstAppearance": {
+    "title": "The Amazing Spider-Man",
+    "issue": "6",
+    "year": 1963
+  },
+  "powers": [
+    "Superhuman strength and speed",
+    "Regeneration",
+    "Control of reptiles",
+    "Claws and a tail"
+  ],
+  "affiliations": [
+    "Reptile race"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1963",
+      "title": "The experiment",
+      "beat": "Connors' formula turns him into the Lizard in ASM #6, and Spider-Man tries to find a cure."
+    },
+    {
+      "era": "Cure",
+      "years": "1960s",
+      "title": "Cure and relapse",
+      "beat": "Spider-Man restores him again and again, but the monster inside always returns."
+    },
+    {
+      "era": "Family",
+      "years": "1970s",
+      "title": "Family man",
+      "beat": "Connors tries to return to a normal life with his wife and son, though the Lizard keeps coming back."
+    },
+    {
+      "era": "Dark days",
+      "years": "1980s",
+      "title": "Cold-blooded",
+      "beat": "The Lizard takes over for longer stretches, and his violence grows."
+    },
+    {
+      "era": "Modern",
+      "years": "2000s",
+      "title": "Still tragic",
+      "beat": "More recent stories explore the loss and guilt the Lizard brings to Connors."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Curt Connors is missing his right arm in human form.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He is a doctor and teacher with a family.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Many fans see the Lizard as Spider-Man's most tragic villain.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "The Lizard is an early Spider-Man villain from the first year of the comic.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What formula turned Connors into the Lizard?",
+      "options": [
+        "Super soldier serum",
+        "Reptile DNA formula",
+        "Gamma radiation",
+        "Cosmic rays"
+      ],
+      "answer": 1,
+      "why": "A formula based on reptile DNA."
+    },
+    {
+      "q": "What body part was Connors trying to regrow?",
+      "options": [
+        "A leg",
+        "An arm",
+        "An eye",
+        "A hand on the left"
+      ],
+      "answer": 1,
+      "why": "His missing arm."
+    },
+    {
+      "q": "What is the Lizard's profession in human form?",
+      "options": [
+        "Doctor",
+        "Lawyer",
+        "Reporter",
+        "Detective"
+      ],
+      "answer": 0,
+      "why": "He is a doctor."
+    }
+  ],
+  "rivals": [
+    "spider-man"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#3a7a3a",
+      "c2": "#f2f2f2",
+      "c3": "#6a2a8a"
+    },
+    "motif": "nature",
+    "mood": "dark",
+    "tagline": "A doctor's cure turned into a cold-blooded curse."
+  },
+  "timeline": [
+    {
+      "year": 1963,
+      "kind": "debut",
+      "title": "ASM #6",
+      "note": "Lizard debuts in Amazing Spider-Man, created by Stan Lee and Steve Ditko."
+    },
+    {
+      "year": 1970,
+      "kind": "turn",
+      "title": "Cure attempts",
+      "note": "Spider-Man helps Connors fight the transformation."
+    },
+    {
+      "year": 1994,
+      "kind": "screen",
+      "title": "Animated Spider-Man",
+      "note": "Spider-Man: The Animated Series features the Lizard."
+    },
+    {
+      "year": 2004,
+      "kind": "comic",
+      "title": "Sinister Six return",
+      "note": "The Lizard returns in modern Spider-Man stories."
+    },
+    {
+      "year": 2011,
+      "kind": "legacy",
+      "title": "Still tragic",
+      "note": "The Lizard stays a key Spider-Man foe."
+    }
+  ],
+  "heat": 52,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Lizard_(Marvel_Comics)"
+  }
+}

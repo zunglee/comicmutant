@@ -1,0 +1,182 @@
+{
+  "slug": "silver-surfer",
+  "name": "Silver Surfer",
+  "realName": "Norrin Radd",
+  "universe": "marvel",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A chrome-skinned cosmic wanderer on a surfboard. The Silver Surfer began as Galactus's herald and became one of Marvel's great philosophical heroes.",
+  "origin": "The Silver Surfer debuted in Fantastic Four #48 in 1966, created by Jack Kirby and Stan Lee. Norrin Radd, a man from the planet Zenn-La, offers to serve the planet-eater Galactus as his herald to save his world, and gets silver skin and the Power Cosmic. He later rebels, and Earth's heroes help him. He roams space on his board as an outcast, thoughtful and tragic. Stan Lee and John Buscema gave him a solo series in 1968, which treats him as a lonely philosopher.",
+  "creators": [
+    "Jack Kirby (artist)",
+    "Stan Lee (writer)"
+  ],
+  "firstAppearance": {
+    "title": "Fantastic Four",
+    "issue": "48",
+    "year": 1966
+  },
+  "powers": [
+    "Power Cosmic",
+    "Flight at cosmic speeds",
+    "Cosmic blasts and energy manipulation",
+    "Silver body of near-invulnerable metal"
+  ],
+  "affiliations": [
+    "Defenders",
+    "Heralds of Galactus"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1966",
+      "title": "Herald",
+      "beat": "The Silver Surfer arrives on Earth as the herald of Galactus."
+    },
+    {
+      "era": "Rebellion",
+      "years": "1966",
+      "title": "Standing up",
+      "beat": "He turns against Galactus after meeting Earth's heroes."
+    },
+    {
+      "era": "Solo series",
+      "years": "1968",
+      "title": "Silver Surfer #1",
+      "beat": "Stan Lee and John Buscema give him a solo series."
+    },
+    {
+      "era": "New series",
+      "years": "1987",
+      "title": "Englehart and Rogers",
+      "beat": "A new Silver Surfer series launches with Steve Englehart and Marshall Rogers."
+    },
+    {
+      "era": "Infinity Gauntlet",
+      "years": "1991",
+      "title": "Cosmic war",
+      "beat": "He takes part in the Infinity Gauntlet event against Thanos."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "gossip",
+      "text": "Jack Kirby reportedly added the Surfer to his pages without telling Stan Lee in advance.",
+      "spice": 3
+    },
+    {
+      "type": "fact",
+      "text": "He is known as the Sentinel of the Spaceways.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He was meant to be a one-off herald but became so popular that he got his own series.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His home world is Zenn-La.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who is the Silver Surfer's master at the start?",
+      "options": [
+        "Galactus",
+        "Thanos",
+        "Doctor Doom",
+        "Loki"
+      ],
+      "answer": 0,
+      "why": "Galactus."
+    },
+    {
+      "q": "In which comic did he first appear?",
+      "options": [
+        "Thor #1",
+        "Fantastic Four #48",
+        "Avengers #1",
+        "X-Men #1"
+      ],
+      "answer": 1,
+      "why": "Fantastic Four #48."
+    },
+    {
+      "q": "What is his home planet?",
+      "options": [
+        "Krypton",
+        "Xandar",
+        "Zenn-La",
+        "Asgard"
+      ],
+      "answer": 2,
+      "why": "Zenn-La."
+    },
+    {
+      "q": "What does he ride?",
+      "options": [
+        "Motorcycle",
+        "Chariot",
+        "Spaceship",
+        "Surfboard"
+      ],
+      "answer": 3,
+      "why": "A surfboard."
+    }
+  ],
+  "rivals": [
+    "galactus",
+    "thanos"
+  ],
+  "allies": [
+    "mister-fantastic",
+    "invisible-woman",
+    "human-torch",
+    "the-thing"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#c0c8d4",
+      "c2": "#1a2a5a",
+      "c3": "#7fd1ff"
+    },
+    "motif": "cosmic",
+    "mood": "dark",
+    "tagline": "Alone among the stars on a silver wave."
+  },
+  "timeline": [
+    {
+      "year": 1966,
+      "kind": "debut",
+      "title": "Fantastic Four #48",
+      "note": "The Silver Surfer debuts as Galactus's herald.",
+      "with": "galactus"
+    },
+    {
+      "year": 1968,
+      "kind": "comic",
+      "title": "Silver Surfer #1",
+      "note": "Stan Lee and John Buscema launch his solo series."
+    },
+    {
+      "year": 1987,
+      "kind": "comic",
+      "title": "New series",
+      "note": "A new ongoing Silver Surfer series launches."
+    },
+    {
+      "year": 1991,
+      "kind": "comic",
+      "title": "Infinity Gauntlet",
+      "note": "He plays a role in the Infinity Gauntlet saga.",
+      "with": "thanos"
+    }
+  ],
+  "heat": 74,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Silver_Surfer"
+  }
+}

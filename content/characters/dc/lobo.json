@@ -1,0 +1,174 @@
+{
+  "slug": "lobo",
+  "name": "Lobo",
+  "realName": "Lobo",
+  "universe": "dc",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "summary": "A chalk-white space biker and bounty hunter who is the last of the Czarnians.",
+  "origin": "Lobo is a brutal alien bounty hunter and the last Czarnian, a species he wiped out himself. He debuted in Omega Men #3 in 1983, created by Roger Slifer and Keith Giffen. He was reinvented in the 1990 miniseries Lobo: The Last Czarnian by Giffen, Alan Grant and Simon Bisley. He rides a space motorcycle, is almost unkillable and bleeds into new copies of himself.",
+  "creators": [
+    "Roger Slifer (writer)",
+    "Keith Giffen (writer, artist)"
+  ],
+  "firstAppearance": {
+    "title": "Omega Men",
+    "issue": "3",
+    "year": 1983
+  },
+  "powers": [
+    "Superhuman strength",
+    "Healing factor",
+    "Space motorcycle",
+    "Master tracker"
+  ],
+  "affiliations": [
+    "Omega Men",
+    "Justice League International"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1983",
+      "title": "Omega Men",
+      "beat": "Lobo debuts in Omega Men #3."
+    },
+    {
+      "era": "Last Czarnian",
+      "years": "1990",
+      "title": "Miniseries",
+      "beat": "Giffen, Grant and Bisley rework him."
+    },
+    {
+      "era": "Special",
+      "years": "1991",
+      "title": "Paramilitary",
+      "beat": "A special turns him into a star."
+    },
+    {
+      "era": "Ongoing",
+      "years": "1990s",
+      "title": "Main man",
+      "beat": "He gets ongoing series."
+    },
+    {
+      "era": "Modern",
+      "years": "2014",
+      "title": "Bunn",
+      "beat": "A new ongoing series by Cullen Bunn."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He debuted in 1983.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He is the last Czarnian.",
+      "spice": 1
+    },
+    {
+      "type": "myth",
+      "text": "Lobo is always evil.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "He started as a one-note villain.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What species is Lobo?",
+      "options": [
+        "Kryptonian",
+        "Czarnian",
+        "Martian",
+        "Atlantean"
+      ],
+      "answer": 1,
+      "why": "Czarnian."
+    },
+    {
+      "q": "Which year did he debut?",
+      "options": [
+        "1960",
+        "1999",
+        "1983",
+        "2010"
+      ],
+      "answer": 2,
+      "why": "1983."
+    },
+    {
+      "q": "What does he ride?",
+      "options": [
+        "Horse",
+        "Car",
+        "Boat",
+        "Space bike"
+      ],
+      "answer": 3,
+      "why": "A space motorcycle."
+    },
+    {
+      "q": "What is his job?",
+      "options": [
+        "Bounty hunter",
+        "Doctor",
+        "Chef",
+        "Judge"
+      ],
+      "answer": 0,
+      "why": "Bounty hunter."
+    }
+  ],
+  "rivals": [
+    "superman"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#e8e8e8",
+      "c2": "#1a1a1a",
+      "c3": "#c0392b"
+    },
+    "motif": "chaos",
+    "mood": "dark",
+    "tagline": "The main man, and he'll tell you."
+  },
+  "timeline": [
+    {
+      "year": 1983,
+      "kind": "debut",
+      "title": "Space villain",
+      "note": "Omega Men #3 introduces Lobo."
+    },
+    {
+      "year": 1990,
+      "kind": "comic",
+      "title": "The Last Czarnian",
+      "note": "A miniseries remakes him."
+    },
+    {
+      "year": 1991,
+      "kind": "comic",
+      "title": "Paramilitary Special",
+      "note": "A special makes him a star."
+    },
+    {
+      "year": 2014,
+      "kind": "comic",
+      "title": "Bunn series",
+      "note": "Cullen Bunn writes a new Lobo series."
+    }
+  ],
+  "heat": 64,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Lobo_(DC_Comics)"
+  }
+}

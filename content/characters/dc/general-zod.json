@@ -1,0 +1,176 @@
+{
+  "slug": "general-zod",
+  "name": "General Zod",
+  "realName": "Dru-Zod",
+  "universe": "dc",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "summary": "A Kryptonian military leader banished to the Phantom Zone who vows to rule.",
+  "origin": "Zod is a Kryptonian general who tried to seize power on Krypton and was sentenced to the Phantom Zone by Jor-El. He debuted in Adventure Comics #283 in 1961, created by Robert Bernstein and George Papp. He has all of Superman's powers under a yellow sun and a soldier's hardness. He believes Kryptonians should rule Earth.",
+  "creators": [
+    "Robert Bernstein (writer)",
+    "George Papp (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Adventure Comics",
+    "issue": "283",
+    "year": 1961
+  },
+  "powers": [
+    "Kryptonian powers",
+    "Military genius",
+    "Flight",
+    "Heat vision"
+  ],
+  "affiliations": [
+    "Phantom Zone Prisoners",
+    "Kryptonian Military"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1961",
+      "title": "Phantom Zone",
+      "beat": "Adventure Comics #283 introduces Zod."
+    },
+    {
+      "era": "Animated",
+      "years": "1997",
+      "title": "Superman TAS",
+      "beat": "He appears in animated episode."
+    },
+    {
+      "era": "Last Son",
+      "years": "2006",
+      "title": "Return",
+      "beat": "Last Son brings back Zod."
+    },
+    {
+      "era": "New Krypton",
+      "years": "2008",
+      "title": "General",
+      "beat": "He leads Kryptonians in New Krypton."
+    },
+    {
+      "era": "Modern",
+      "years": "2010s",
+      "title": "Zod",
+      "beat": "He remains Superman's major rival."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He debuted in 1961.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He was sent to the Phantom Zone.",
+      "spice": 1
+    },
+    {
+      "type": "myth",
+      "text": "He's from Earth.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Last Son was co-written by a film director.",
+      "spice": 2
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Where was Zod sent?",
+      "options": [
+        "Atlantis",
+        "Gotham",
+        "Phantom Zone",
+        "Mars"
+      ],
+      "answer": 2,
+      "why": "The Phantom Zone."
+    },
+    {
+      "q": "Which year did he debut?",
+      "options": [
+        "1940",
+        "1980",
+        "2000",
+        "1961"
+      ],
+      "answer": 3,
+      "why": "1961."
+    },
+    {
+      "q": "Who is his enemy?",
+      "options": [
+        "Superman",
+        "Batman",
+        "Flash",
+        "Aquaman"
+      ],
+      "answer": 0,
+      "why": "Superman."
+    },
+    {
+      "q": "What is his rank?",
+      "options": [
+        "Mayor",
+        "General",
+        "King",
+        "Doctor"
+      ],
+      "answer": 1,
+      "why": "General."
+    }
+  ],
+  "rivals": [
+    "superman"
+  ],
+  "allies": [
+    "lex-luthor"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#2a3a5a",
+      "c2": "#8a1f1f",
+      "c3": "#d4d4d4"
+    },
+    "motif": "cosmic",
+    "mood": "dark",
+    "tagline": "Kneel or be kept."
+  },
+  "timeline": [
+    {
+      "year": 1961,
+      "kind": "debut",
+      "title": "The general",
+      "note": "Adventure Comics #283 introduces Zod."
+    },
+    {
+      "year": 1997,
+      "kind": "screen",
+      "title": "Blasts from the Past",
+      "note": "Zod appears in the animated Superman series."
+    },
+    {
+      "year": 2006,
+      "kind": "comic",
+      "title": "Last Son",
+      "note": "The Last Son story brings Zod back."
+    },
+    {
+      "year": 2008,
+      "kind": "comic",
+      "title": "New Krypton",
+      "note": "Zod leads a Kryptonian group."
+    }
+  ],
+  "heat": 74,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/General_Zod"
+  }
+}

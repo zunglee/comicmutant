@@ -1,0 +1,176 @@
+{
+  "slug": "mr-freeze",
+  "name": "Mr. Freeze",
+  "realName": "Victor Fries",
+  "universe": "dc",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "summary": "A cryogenics scientist who needs a sub-zero suit to live. Mr. Freeze is a cold-blooded villain with a very warm motive: saving his wife.",
+  "origin": "Victor Fries is a scientist whose experiment left him unable to survive outside of freezing temperatures. He first appeared as Mr. Zero in Batman #121 in 1959, created by Dave Wood and Sheldon Moldoff. Paul Dini and Bruce Timm rebuilt him for the 1992 animated episode Heart of Ice, making him a heartbroken husband trying to save his wife Nora, and the story won an Emmy. Comics then adopted that sad backstory and he became one of Batman's most sympathetic foes.",
+  "creators": [
+    "Dave Wood (writer)",
+    "Sheldon Moldoff (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Batman",
+    "issue": "121",
+    "year": 1959
+  },
+  "powers": [
+    "Cryogenic freeze gun",
+    "Sub-zero armoured suit",
+    "Scientific genius",
+    "Resistance to cold"
+  ],
+  "affiliations": [
+    "Rogues' gallery",
+    "Arkham Asylum"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1959",
+      "title": "Mr. Zero",
+      "beat": "Batman #121 introduces a silly gimmick villain called Mr. Zero."
+    },
+    {
+      "era": "Heart of Ice",
+      "years": "1992",
+      "title": "Rebirth",
+      "beat": "The animated series reshapes him around his frozen wife Nora."
+    },
+    {
+      "era": "Sub-Zero",
+      "years": "1998",
+      "title": "Animated film",
+      "beat": "A follow-up animated film returns him to centre stage."
+    },
+    {
+      "era": "Comics",
+      "years": "1990s",
+      "title": "The new backstory",
+      "beat": "Comics adopt the sympathetic origin from the animated series."
+    },
+    {
+      "era": "New 52",
+      "years": "2011",
+      "title": "Modern take",
+      "beat": "Fries remains a tragic figure, now with a refreshed look."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He was first named Mr. Zero.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Heart of Ice won an Emmy in 1993 for writing.",
+      "spice": 2
+    },
+    {
+      "type": "myth",
+      "text": "Mr. Freeze is a pure killer.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Fans often name Heart of Ice as one of the best Batman cartoon episodes.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What was his original name?",
+      "options": [
+        "Dr. Cold",
+        "Mr. Ice",
+        "Mr. Zero",
+        "Ice Man"
+      ],
+      "answer": 2,
+      "why": "Mr. Zero."
+    },
+    {
+      "q": "Who is his wife?",
+      "options": [
+        "Selina",
+        "Vicki",
+        "Barbara",
+        "Nora"
+      ],
+      "answer": 3,
+      "why": "Nora Fries."
+    },
+    {
+      "q": "Which series made him tragic?",
+      "options": [
+        "Animated Series",
+        "Super Friends",
+        "Batman Beyond",
+        "Young Justice"
+      ],
+      "answer": 0,
+      "why": "The Animated Series."
+    },
+    {
+      "q": "What does he need to survive?",
+      "options": [
+        "Heat",
+        "Cold",
+        "Light",
+        "Water"
+      ],
+      "answer": 1,
+      "why": "Freezing temperatures."
+    }
+  ],
+  "rivals": [
+    "batman"
+  ],
+  "allies": [
+    "the-penguin"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#6ec6e8",
+      "c2": "#16324a",
+      "c3": "#ffffff"
+    },
+    "motif": "ice",
+    "mood": "dark",
+    "tagline": "His heart is the only warm thing about him."
+  },
+  "timeline": [
+    {
+      "year": 1959,
+      "kind": "debut",
+      "title": "Mr. Zero",
+      "note": "Batman #121 debuts the character as Mr. Zero."
+    },
+    {
+      "year": 1992,
+      "kind": "screen",
+      "title": "Heart of Ice",
+      "note": "The animated series gives him a tragic motive and an Emmy."
+    },
+    {
+      "year": 1998,
+      "kind": "screen",
+      "title": "SubZero",
+      "note": "A direct-to-video animated film brings him back."
+    },
+    {
+      "year": 2011,
+      "kind": "legacy",
+      "title": "Modern comics",
+      "note": "The New 52 era keeps the tragic idea at the centre."
+    }
+  ],
+  "heat": 68,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Mr._Freeze"
+  }
+}

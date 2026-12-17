@@ -1,0 +1,167 @@
+{
+  "slug": "the-atom-ray-palmer",
+  "name": "The Atom",
+  "universe": "dc",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "realName": "Raymond Palmer",
+  "summary": "A scientist who can shrink to subatomic size. Ray Palmer, the Silver Age Atom, uses a white-dwarf-star lens to fight crime at any scale.",
+  "origin": "Ray Palmer is a physics professor who builds a lens from white-dwarf matter, then discovers he can shrink to any size. Gardner Fox and Gil Kane introduced him in Showcase #34 in 1961. The Atom keeps his full strength at small sizes, travels along telephone lines and swings into tiny worlds. He is an early member of the Justice League of America.",
+  "creators": [
+    "Gardner Fox (writer)",
+    "Gil Kane (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Showcase",
+    "issue": "34",
+    "year": 1961
+  },
+  "powers": [
+    "Shrinks to any size",
+    "Retains full strength when small",
+    "Genius physicist",
+    "Expert martial artist"
+  ],
+  "affiliations": [
+    "Justice League",
+    "Justice Society",
+    "Teen Titans"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1961",
+      "title": "Showcase #34",
+      "beat": "Ray Palmer debuts in Showcase #34 as the Silver Age Atom."
+    },
+    {
+      "era": "Own series",
+      "years": "1962",
+      "title": "The Atom #1",
+      "beat": "The Atom gets his own ongoing series."
+    },
+    {
+      "era": "Justice League",
+      "years": "1962",
+      "title": "JLA member",
+      "beat": "The Atom joins the Justice League of America in its early years."
+    },
+    {
+      "era": "Sword of the Atom",
+      "years": "1983",
+      "title": "Lost in the jungle",
+      "beat": "Ray Palmer is stranded in the Amazon in a sword-and-sorcery miniseries."
+    },
+    {
+      "era": "Brightest Day",
+      "years": "2010",
+      "title": "Return",
+      "beat": "Ray returns to the spotlight in the Brightest Day era."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "The Atom's power comes from a lens made of white-dwarf star matter.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Ray teaches physics at Ivy University in the fictional Ivy Town.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Gil Kane's design gave the Atom a distinctive, sleek look compared to other Silver Age heroes.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "Ryan Choi took over as the Atom in 2006 for a few years.",
+      "spice": 2
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What does the Atom's power let him do?",
+      "options": [
+        "Fly",
+        "Turn invisible",
+        "Read minds",
+        "Shrink to any size"
+      ],
+      "answer": 3,
+      "why": "He can shrink."
+    },
+    {
+      "q": "Which issue introduced Ray Palmer?",
+      "options": [
+        "Showcase #34",
+        "Action Comics #1",
+        "Detective Comics #27",
+        "Flash Comics #1"
+      ],
+      "answer": 0,
+      "why": "Showcase #34."
+    },
+    {
+      "q": "Who drew the Atom's debut?",
+      "options": [
+        "Neal Adams",
+        "Gil Kane",
+        "Jack Kirby",
+        "Steve Ditko"
+      ],
+      "answer": 1,
+      "why": "Gil Kane."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "batman",
+    "superman",
+    "flash-barry-allen",
+    "green-lantern-hal-jordan"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#1f4fa3",
+      "c2": "#c1272d",
+      "c3": "#f2f2f2"
+    },
+    "motif": "size",
+    "mood": "light",
+    "tagline": "Small suit, big science."
+  },
+  "timeline": [
+    {
+      "year": 1961,
+      "kind": "debut",
+      "title": "The Atom",
+      "note": "Showcase #34 introduces Ray Palmer."
+    },
+    {
+      "year": 1962,
+      "kind": "comic",
+      "title": "Own series",
+      "note": "The Atom gets his own title."
+    },
+    {
+      "year": 1983,
+      "kind": "comic",
+      "title": "Sword of the Atom",
+      "note": "A jungle miniseries sends Ray to a lost world."
+    },
+    {
+      "year": 2010,
+      "kind": "return",
+      "title": "Brightest Day",
+      "note": "Ray Palmer returns to the spotlight."
+    }
+  ],
+  "heat": 44,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Atom_(Ray_Palmer)"
+  }
+}

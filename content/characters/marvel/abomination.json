@@ -1,0 +1,168 @@
+{
+  "slug": "abomination",
+  "name": "Abomination",
+  "realName": "Emil Blonsky",
+  "universe": "marvel",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A Soviet spy who absorbed a bigger dose of gamma radiation than Bruce Banner, Emil Blonsky became a scaly brute who rivals the Hulk.",
+  "origin": "Emil Blonsky was a Soviet spy who tried to steal the gamma-bomb research that created the Hulk. He exposed himself to a stronger gamma dose and turned into a green, scaly monster with intelligence and strength to challenge the Hulk. Stan Lee and Gil Kane introduced him in Tales to Astonish #90 in 1967. Unlike the Hulk, Blonsky keeps his intellect in monster form, which makes him a cunning foe, and he fights the Hulk repeatedly across the years.",
+  "creators": [
+    "Stan Lee (writer)",
+    "Gil Kane (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Tales to Astonish",
+    "issue": "90",
+    "year": 1967
+  },
+  "powers": [
+    "Superhuman strength greater than Hulk's at times",
+    "Gamma-powered body",
+    "Keeps human intellect",
+    "Regeneration"
+  ],
+  "affiliations": [
+    "Soviet intelligence"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1967",
+      "title": "The Abomination",
+      "beat": "Tales to Astonish #90 introduces Blonsky as a gamma monster to match the Hulk."
+    },
+    {
+      "era": "Hulk feud",
+      "years": "1970s",
+      "title": "The strong rival",
+      "beat": "He becomes one of the Hulk's most recurring foes."
+    },
+    {
+      "era": "Villain",
+      "years": "1980s",
+      "title": "Hunting Hulk",
+      "beat": "He fights for different villains and agencies."
+    },
+    {
+      "era": "Thunderbolts",
+      "years": "2000s",
+      "title": "Redemption try",
+      "beat": "He appears in team stories."
+    },
+    {
+      "era": "Modern",
+      "years": "2010s",
+      "title": "Still fighting",
+      "beat": "He keeps clashing with the Hulk."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Emil Blonsky kept his mind when he turned into the Abomination.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He debuted in Tales to Astonish #90.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Fans see him as the Hulk's evil mirror.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His gamma dose was bigger than Banner's.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What was Emil Blonsky before the accident?",
+      "options": [
+        "A spy",
+        "A doctor",
+        "A pilot",
+        "A soldier"
+      ],
+      "answer": 0,
+      "why": "A Soviet spy."
+    },
+    {
+      "q": "Which hero is his main foe?",
+      "options": [
+        "Hulk",
+        "Thor",
+        "Cap",
+        "Spider-Man"
+      ],
+      "answer": 0,
+      "why": "The Hulk."
+    },
+    {
+      "q": "What colour is his skin?",
+      "options": [
+        "Green",
+        "Blue",
+        "Red",
+        "Grey"
+      ],
+      "answer": 0,
+      "why": "Green."
+    }
+  ],
+  "rivals": [
+    "hulk"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#4a8a2a",
+      "c2": "#6a3a8a",
+      "c3": "#d4c74a"
+    },
+    "motif": "strength",
+    "mood": "dark",
+    "tagline": "What happens when the monster remembers everything."
+  },
+  "timeline": [
+    {
+      "year": 1967,
+      "kind": "debut",
+      "title": "Tales to Astonish #90",
+      "note": "Abomination debuts, created by Stan Lee and Gil Kane."
+    },
+    {
+      "year": 1982,
+      "kind": "comic",
+      "title": "Hulk feud",
+      "note": "He keeps returning to fight the Hulk."
+    },
+    {
+      "year": 1996,
+      "kind": "screen",
+      "title": "Animated Hulk",
+      "note": "Animated Hulk shows use him."
+    },
+    {
+      "year": 2007,
+      "kind": "turn",
+      "title": "New takes",
+      "note": "Writers rework his story."
+    },
+    {
+      "year": 2012,
+      "kind": "legacy",
+      "title": "Still strong",
+      "note": "He stays a Hulk rival."
+    }
+  ],
+  "heat": 50,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Abomination_(character)"
+  }
+}

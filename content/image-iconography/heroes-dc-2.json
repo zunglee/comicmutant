@@ -1,0 +1,474 @@
+[
+  {
+    "slug": "robin-tim-drake",
+    "gender": "m",
+    "adult": false,
+    "subject": "Robin (Tim Drake), the teenage Boy Wonder, standing upright on a rooftop with his cape billowing.",
+    "look": "Slim, athletic teenager, fully covered. Silhouette: a flowing black cape with a yellow lining and a high collar. Classic Tim Drake costume is a red tunic with a black and yellow R emblem on the chest, black long sleeves and gloves, green trunks-style shorts over black leggings, a yellow utility belt, black-and-green boots and a black domino mask over the eyes with black hair.",
+    "must": [
+      "red tunic with yellow R emblem",
+      "black cape with yellow lining",
+      "black domino mask",
+      "yellow utility belt",
+      "green and black boots",
+      "black gloves"
+    ],
+    "avoid": [
+      "bare skin",
+      "adult face"
+    ],
+    "pose": "Standing tall and upright with arms relaxed, cape flowing, alert and confident, a bo staff held in one hand.",
+    "setting": "Gotham rooftop at night with a pale moon.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Tim_Drake_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "red-hood-jason-todd",
+    "gender": "m",
+    "adult": true,
+    "subject": "Red Hood (Jason Todd), the masked vigilante, standing upright with his red helmet.",
+    "look": "Tall, muscular build. Silhouette: a smooth glossy red full-head helmet with a black-masked eye area and no hair showing. Classic costume is a black armoured bodysuit with a red bat emblem on the chest under a brown-black leather jacket, black gloves, black boots and a belt with holstered pistols.",
+    "must": [
+      "red helmet over the head",
+      "black bodysuit",
+      "red bat emblem on chest",
+      "dark leather jacket",
+      "black gloves and boots",
+      "holstered pistols on belt"
+    ],
+    "avoid": [
+      "no helmet",
+      "bright costume"
+    ],
+    "pose": "Standing tall and upright with shoulders squared, hands relaxed at his sides, confident and poised.",
+    "setting": "Gotham rooftop at night with a pale moon.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Jason_Todd_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "batwoman-kate-kane",
+    "gender": "f",
+    "adult": true,
+    "subject": "Batwoman (Kate Kane), the red-haired Gotham hero, standing upright in her cowl and cape.",
+    "look": "Tall, athletic build. Silhouette: long flowing red hair streaming out beneath a black bat-eared cowl, with pale white face paint and a dark mask. Classic costume is a black bodysuit with a large red bat emblem across the chest, red gloves and boots, a black utility belt and a flowing black cape.",
+    "must": [
+      "long red hair under black bat-ear cowl",
+      "pale face",
+      "large red bat emblem on black suit",
+      "red gloves and boots",
+      "black cape",
+      "utility belt"
+    ],
+    "avoid": [
+      "short hair",
+      "blue costume"
+    ],
+    "pose": "Standing tall and upright with confident posture, cape billowing behind her.",
+    "setting": "Gotham rooftop at night with a pale moon.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Katherine_Kane_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "catwoman",
+    "gender": "f",
+    "adult": true,
+    "subject": "Catwoman (Selina Kyle), the Gotham cat burglar, standing upright with a coiled whip.",
+    "look": "Lithe, athletic build. Silhouette: a pointed cat-eared cowl with round goggles pushed up on the forehead and long black hair. Classic costume is a skin-tight black leather catsuit with a belt of metal links, black gloves with small claws and thigh-high boots.",
+    "must": [
+      "cat-eared cowl with goggles on forehead",
+      "black leather catsuit",
+      "black clawed gloves",
+      "metal-link belt",
+      "black boots",
+      "coiled whip at hip"
+    ],
+    "avoid": [
+      "purple dress",
+      "heavy armour"
+    ],
+    "pose": "Standing tall and upright with one hand on hip, poised and sly.",
+    "setting": "Gotham rooftop at night with a pale moon.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Selina_Kyle_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "huntress-helena-bertinelli",
+    "gender": "f",
+    "adult": true,
+    "subject": "Huntress (Helena Bertinelli), the crossbow-wielding avenger, standing upright with her cape.",
+    "look": "Athletic build. Silhouette: a purple cowl with pointed ears and a face open at the mouth, long dark hair, and a swirling purple cape. Classic costume is a black bodysuit with a purple crescent-moon emblem on the chest, purple gloves and boots, and a purple cape. A crossbow is held in one hand.",
+    "must": [
+      "purple pointed cowl",
+      "black bodysuit with purple crescent emblem",
+      "purple cape",
+      "purple gloves and boots",
+      "crossbow in one hand",
+      "dark hair"
+    ],
+    "avoid": [
+      "bright colours",
+      "bare midriff"
+    ],
+    "pose": "Standing tall and upright, a crossbow held in one hand low at her side, calm confident closed-mouth smile.",
+    "setting": "Gotham rooftop at night with a pale moon.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Helena_Bertinelli_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "hawkman",
+    "gender": "m",
+    "adult": true,
+    "subject": "Hawkman, the winged warrior, standing upright with feathered wings spread behind him.",
+    "look": "Tall, powerful build. Silhouette: large feathered brown-and-white wings spread behind him and a golden hawk-head helmet with a sharp beak. Classic costume is a bare muscular chest with a red X-shaped leather harness, green trunks, red gloves and boots, with a mace in one hand.",
+    "must": [
+      "golden hawk-head helmet",
+      "large feathered wings",
+      "red harness on bare chest",
+      "green trunks",
+      "red gloves and boots",
+      "mace in one hand"
+    ],
+    "avoid": [
+      "capes",
+      "modern armour"
+    ],
+    "pose": "Standing tall and upright with wings spread, mace held at his side.",
+    "setting": "Open sky above clouds at golden hour.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Carter_Hall_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "hawkgirl",
+    "gender": "f",
+    "adult": true,
+    "subject": "Hawkgirl, the winged warrior, standing upright with feathered wings spread behind her.",
+    "look": "Athletic, strong build. Silhouette: large feathered white-and-brown wings and a golden hawk-head helmet with a sharp beak and long red hair. Classic costume is a green bodysuit with a gold hawk emblem, red harness straps, gold gauntlets and boots. A mace is held in one hand.",
+    "must": [
+      "golden hawk-head helmet",
+      "large feathered wings",
+      "red hair",
+      "green bodysuit with harness",
+      "gold gauntlets and boots",
+      "mace in one hand"
+    ],
+    "avoid": [
+      "capes",
+      "modern armour"
+    ],
+    "pose": "Standing tall and upright with wings spread, mace held at her side.",
+    "setting": "Open sky above clouds at golden hour.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Shiera_Hall_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "the-atom-ray-palmer",
+    "gender": "m",
+    "adult": true,
+    "subject": "The Atom (Ray Palmer), the shrinking scientist-hero, standing upright.",
+    "look": "Athletic, average-height build with short dark hair. Silhouette: a blue-and-red costume with a pointed blue cowl and a white atom-orbit emblem on the chest. Classic costume is a blue bodysuit with red trunks, red gloves and boots, a blue mask covering the top of the head with a pointed crest.",
+    "must": [
+      "blue cowl with face open",
+      "white atom emblem on chest",
+      "blue bodysuit",
+      "red trunks",
+      "red gloves and boots",
+      "dark hair"
+    ],
+    "avoid": [
+      "cape",
+      "helmet"
+    ],
+    "pose": "Standing tall and upright with fists at his sides, confident and poised.",
+    "setting": "Science laboratory with glowing equipment.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Raymond_Palmer_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "shazam",
+    "gender": "m",
+    "adult": true,
+    "subject": "Shazam, the world's mightiest mortal, standing upright with his white cape.",
+    "look": "Tall, broad-shouldered build with neat black hair. Silhouette: a bright red bodysuit with a gold lightning-bolt emblem on a white circle on the chest, a white cape with gold trim fastened at the shoulders, gold belt, gold wrist cuffs and gold boots.",
+    "must": [
+      "red bodysuit",
+      "gold lightning bolt on chest",
+      "white cape with gold trim",
+      "gold belt",
+      "gold boots",
+      "black hair"
+    ],
+    "avoid": [
+      "red cape",
+      "dark costume"
+    ],
+    "pose": "Standing tall and upright with hands on hips, heroic and poised.",
+    "setting": "Open sky above clouds at golden hour.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Billy_Batson_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "power-girl",
+    "gender": "f",
+    "adult": true,
+    "subject": "Power Girl (Karen Starr), the Kryptonian heroine, standing upright with her red cape.",
+    "look": "Tall, strong build with short blond hair. Silhouette: a white long-sleeved costume with a small teardrop-shaped cutout at the chest, blue gloves and knee-high blue boots, a blue belt and a red cape.",
+    "must": [
+      "short blond hair",
+      "white costume with teardrop chest cutout",
+      "blue gloves and boots",
+      "red cape",
+      "blue belt"
+    ],
+    "avoid": [
+      "black costume",
+      "long hair"
+    ],
+    "pose": "Standing tall and upright with arms folded or at her sides, cape flowing, confident.",
+    "setting": "Open sky above clouds at golden hour.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Kara_Zor-L_(Earth-Two)"
+    ]
+  },
+  {
+    "slug": "mera",
+    "gender": "f",
+    "adult": true,
+    "subject": "Mera, queen of Atlantis, standing upright with water swirling around her hands.",
+    "look": "Tall, strong build. Silhouette: long flowing red hair and a golden tiara. Classic costume is a green scale-patterned bodysuit with a sweeping gold collar, gold wrist cuffs and gold boots, with water swirling in one hand.",
+    "must": [
+      "long red hair",
+      "gold tiara",
+      "green scale-pattern bodysuit",
+      "gold wrist cuffs",
+      "gold boots",
+      "swirling water at one hand"
+    ],
+    "avoid": [
+      "blue costume",
+      "fish tail"
+    ],
+    "pose": "Standing tall and upright with one hand raised, water swirling around it, regal.",
+    "setting": "Underwater beside glowing Atlantean towers.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Mera_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "vixen",
+    "gender": "f",
+    "adult": true,
+    "subject": "Vixen (Mari McCabe), the animal-powered heroine, standing upright with a totem at her neck.",
+    "look": "Athletic, strong build with short natural dark hair. Silhouette: a tawny-gold one-piece costume with a leopard-print pattern, a brown belt, brown gloves and boots, and a carved totem pendant at the neck.",
+    "must": [
+      "short dark natural hair",
+      "tawny leopard-print costume",
+      "carved totem pendant",
+      "brown gloves and boots",
+      "brown belt"
+    ],
+    "avoid": [
+      "cape",
+      "mask"
+    ],
+    "pose": "Standing tall and upright with arms at her sides, confident and poised.",
+    "setting": "African savanna at golden hour.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Mari_McCabe_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "firestorm",
+    "gender": "m",
+    "adult": true,
+    "subject": "Firestorm, the Nuclear Man, standing upright with flames streaming from his head.",
+    "look": "Athletic, muscular build. Silhouette: a head wreathed in flames with glowing white eyes, and a bodysuit split vertically down the middle in red on one side and yellow on the other, with a white flame emblem on the chest.",
+    "must": [
+      "flaming head with glowing white eyes",
+      "body split red and yellow",
+      "flame emblem on chest",
+      "red and yellow gloves and boots"
+    ],
+    "avoid": [
+      "cape",
+      "helmet"
+    ],
+    "pose": "Standing tall and upright, arms at his sides with energy crackling around him.",
+    "setting": "Science laboratory with glowing equipment.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Firestorm_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "plastic-man",
+    "gender": "m",
+    "adult": true,
+    "subject": "Plastic Man, the stretchy hero, standing upright with a relaxed grin.",
+    "look": "Tall, broad build with black hair. Silhouette: a bright red bodysuit with a yellow belt and white gloves and boots, wearing round black goggles that hide his eyes.",
+    "must": [
+      "bright red bodysuit",
+      "round black goggles",
+      "yellow belt",
+      "white gloves and boots",
+      "black hair"
+    ],
+    "avoid": [
+      "cape",
+      "mask"
+    ],
+    "pose": "Standing tall and upright with hands on hips, grinning and relaxed.",
+    "setting": "Simple city rooftop at daytime.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Patrick_O%27Brian_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "swamp-thing",
+    "gender": "m",
+    "adult": true,
+    "subject": "Swamp Thing, the plant elemental, standing upright with a body of moss and vines.",
+    "look": "Huge, hulking build, towering and broad. Silhouette: a body formed of dense green moss, twisted vines and roots, with leaves sprouting from the shoulders and head. Face is a brown-green bark mask with glowing yellow-green eyes.",
+    "must": [
+      "body of green moss and vines",
+      "leaves on shoulders and head",
+      "glowing yellow-green eyes",
+      "bark-textured face",
+      "massive hands"
+    ],
+    "avoid": [
+      "clothing"
+    ],
+    "pose": "Standing tall and upright with arms at his sides, imposing and calm.",
+    "setting": "Misty swamp at dusk with hanging moss and twisted trees.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Alec_Holland_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "john-constantine",
+    "gender": "m",
+    "adult": true,
+    "subject": "John Constantine, the trench-coated occult detective, standing upright.",
+    "look": "Lean build with spiky blond hair and tired eyes. Silhouette: a tan trench coat over a white shirt, a loose blue tie and dark trousers, with a cigarette between his fingers.",
+    "must": [
+      "spiky blond hair",
+      "tan trench coat",
+      "loose blue tie",
+      "white shirt",
+      "dark trousers",
+      "cigarette in one hand"
+    ],
+    "avoid": [
+      "cape",
+      "mask"
+    ],
+    "pose": "Standing tall and upright with one hand in a coat pocket, cigarette in the other, wry and relaxed.",
+    "setting": "Rainy city street at night.",
+    "sources": [
+      "https://dc.fandom.com/wiki/John_Constantine_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "doctor-fate-kent-nelson",
+    "gender": "m",
+    "adult": true,
+    "subject": "Doctor Fate (Kent Nelson), the sorcerer in the golden helmet, standing upright with his cape.",
+    "look": "Tall build. Silhouette: a golden full helmet that covers the whole head with a T-shaped opening for the eyes and nose, a golden-yellow cape and a dark blue bodysuit. A gold amulet on the chest and gold gloves and boots complete the costume.",
+    "must": [
+      "golden helmet with T-shaped opening",
+      "blue bodysuit",
+      "golden-yellow cape",
+      "gold chest amulet",
+      "gold gloves and boots"
+    ],
+    "avoid": [
+      "bare face",
+      "bright red"
+    ],
+    "pose": "Standing tall and upright with arms at his sides, calm and mystical.",
+    "setting": "Ancient temple hall with glowing runes.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Kent_Nelson_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "green-lantern-kyle-rayner",
+    "gender": "m",
+    "adult": true,
+    "subject": "Green Lantern (Kyle Rayner), the artist-hero, standing upright with a glowing ring.",
+    "look": "Lean athletic build with short dark hair. Silhouette: a black and green bodysuit with a white circular chest emblem showing a green lantern symbol, white gloves, green boots and a black domino mask.",
+    "must": [
+      "black and green bodysuit",
+      "white circle with green lantern emblem on chest",
+      "black domino mask",
+      "white gloves",
+      "green boots",
+      "glowing green ring on one hand"
+    ],
+    "avoid": [
+      "cape",
+      "helmet"
+    ],
+    "pose": "Standing tall and upright with one fist raised, glowing green ring on it.",
+    "setting": "Open space with stars and a green glow.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Kyle_Rayner_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "stargirl",
+    "gender": "f",
+    "adult": false,
+    "subject": "Stargirl (Courtney Whitmore), the teen hero, standing upright with her Cosmic Staff.",
+    "look": "Young, slim teen, fully covered. Silhouette: long blond hair in a ponytail with a navy mask, and a navy bodysuit with a large white star on the chest, red-and-white striped sleeves and gloves, navy boots. A golden Cosmic Staff with a glowing star tip is held in one hand.",
+    "must": [
+      "blond ponytail",
+      "navy domino mask",
+      "white star on chest",
+      "navy bodysuit",
+      "golden Cosmic Staff in one hand",
+      "navy boots"
+    ],
+    "avoid": [
+      "bare skin",
+      "adult face"
+    ],
+    "pose": "Standing tall and upright with staff held at her side, confident and bright.",
+    "setting": "Open sky above clouds at golden hour.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Courtney_Whitmore_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "the-spectre",
+    "gender": "m",
+    "adult": true,
+    "subject": "The Spectre, the ghostly avenger, standing upright with a flowing green cloak.",
+    "look": "Tall, imposing build. Silhouette: a pale white-skinned bald head and chest, a hooded flowing green cloak, green trunks, green gloves and boots, glowing white eyes. Hood and cloak billow like green flame.",
+    "must": [
+      "pale white skin",
+      "hooded green cloak",
+      "green trunks",
+      "green gloves and boots",
+      "glowing eyes",
+      "bald head"
+    ],
+    "avoid": [
+      "hair",
+      "red"
+    ],
+    "pose": "Standing tall and upright with arms at his sides, cloak flowing, stern.",
+    "setting": "Ancient temple hall with glowing runes.",
+    "sources": [
+      "https://dc.fandom.com/wiki/James_Corrigan_(New_Earth)"
+    ]
+  }
+]

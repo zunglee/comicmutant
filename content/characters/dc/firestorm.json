@@ -1,0 +1,166 @@
+{
+  "slug": "firestorm",
+  "name": "Firestorm",
+  "universe": "dc",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "realName": "Ronnie Raymond and Martin Stein",
+  "summary": "The Nuclear Man, born when two people fuse into one flaming hero. Firestorm can rearrange the atoms of anything he touches.",
+  "origin": "Firestorm is a fusion of high-school student Ronnie Raymond and physicist Martin Stein, merged by a nuclear accident. Gerry Conway and Al Milgrom created him in Firestorm, the Nuclear Man #1 in 1978. The team-up is odd: Ronnie controls the body while Stein provides the brain. Firestorm can transmute matter, fly and fire energy blasts, and he is a Justice League member.",
+  "creators": [
+    "Gerry Conway (writer)",
+    "Al Milgrom (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Firestorm, the Nuclear Man",
+    "issue": "1",
+    "year": 1978
+  },
+  "powers": [
+    "Atomic transmutation",
+    "Flight",
+    "Energy blasts",
+    "Fusion of two minds"
+  ],
+  "affiliations": [
+    "Justice League",
+    "Justice League of America"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1978",
+      "title": "Firestorm #1",
+      "beat": "Ronnie and Martin merge into Firestorm in the nuclear plant incident."
+    },
+    {
+      "era": "Fury of Firestorm",
+      "years": "1982",
+      "title": "Relaunch",
+      "beat": "The Fury of Firestorm series continues with new creative teams."
+    },
+    {
+      "era": "Jason Rusch",
+      "years": "2004",
+      "title": "A new Firestorm",
+      "beat": "Jason Rusch becomes a new Firestorm in the 2004 series."
+    },
+    {
+      "era": "Blackest Night",
+      "years": "2009",
+      "title": "The Lanterns",
+      "beat": "Firestorm is a key character in the Blackest Night event."
+    },
+    {
+      "era": "Brightest Day",
+      "years": "2010",
+      "title": "Return",
+      "beat": "Firestorm returns in the Brightest Day era."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Firestorm is a fusion of two minds in one body.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Jason Rusch debuted in 2004, written by Dan Jolley.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "The fusion concept has been used as a team-up gimmick for years.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Firestorm's flaming head is a defining visual.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How was Firestorm created?",
+      "options": [
+        "Two people fused together",
+        "A lab experiment on a cat",
+        "A magic ring",
+        "A lightning strike"
+      ],
+      "answer": 0,
+      "why": "Two people fused."
+    },
+    {
+      "q": "Who co-created Firestorm in 1978?",
+      "options": [
+        "Gardner Fox",
+        "Gerry Conway",
+        "Stan Lee",
+        "Jack Kirby"
+      ],
+      "answer": 1,
+      "why": "Gerry Conway."
+    },
+    {
+      "q": "Martin Stein is a professor of what?",
+      "options": [
+        "Marine biology",
+        "Law",
+        "Nuclear physics",
+        "Art history"
+      ],
+      "answer": 2,
+      "why": "He is a nuclear physicist."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "superman",
+    "batman",
+    "green-lantern-hal-jordan",
+    "flash-barry-allen"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#e4572e",
+      "c2": "#f2c91f",
+      "c3": "#ffffff"
+    },
+    "motif": "flame",
+    "mood": "dark",
+    "tagline": "Two minds, one atomic blaze."
+  },
+  "timeline": [
+    {
+      "year": 1978,
+      "kind": "debut",
+      "title": "Firestorm",
+      "note": "Firestorm, the Nuclear Man #1 introduces the fused hero."
+    },
+    {
+      "year": 1982,
+      "kind": "comic",
+      "title": "Fury of Firestorm",
+      "note": "The relaunched series runs for years."
+    },
+    {
+      "year": 2004,
+      "kind": "turn",
+      "title": "Jason Rusch",
+      "note": "Jason Rusch becomes a new Firestorm."
+    },
+    {
+      "year": 2010,
+      "kind": "return",
+      "title": "Brightest Day",
+      "note": "Firestorm returns in Brightest Day."
+    }
+  ],
+  "heat": 42,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Firestorm_(character)"
+  }
+}

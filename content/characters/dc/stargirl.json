@@ -1,0 +1,160 @@
+{
+  "slug": "stargirl",
+  "name": "Stargirl",
+  "universe": "dc",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "realName": "Courtney Whitmore",
+  "summary": "A teen hero with a Cosmic Staff. Courtney Whitmore fights alongside the Justice Society as Stargirl, with a staff that shoots starlight.",
+  "origin": "Courtney Whitmore is a teenager who finds the Cosmic Staff in her stepfather's belongings and becomes Stargirl. Geoff Johns and Lee Moder created her in Stars and S.T.R.I.P.E. #0 in 1999, and Johns named her after his late sister Courtney. She joins the Justice Society of America and works with her stepfather Pat Dugan. The Star-Spangled Kid is her predecessor.",
+  "creators": [
+    "Geoff Johns (writer)",
+    "Lee Moder (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Stars and S.T.R.I.P.E.",
+    "issue": "0",
+    "year": 1999
+  },
+  "powers": [
+    "Cosmic Staff energy powers",
+    "Flight",
+    "Force fields",
+    "Energy projection"
+  ],
+  "affiliations": [
+    "Justice Society of America",
+    "Justice League"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1999",
+      "title": "Stars and S.T.R.I.P.E.",
+      "beat": "Courtney debuts in Stars and S.T.R.I.P.E. #0 as Stargirl."
+    },
+    {
+      "era": "JSA",
+      "years": "1999",
+      "title": "Justice Society",
+      "beat": "Stargirl becomes a member of the Justice Society."
+    },
+    {
+      "era": "Stripesy",
+      "years": "1999",
+      "title": "Stars and S.T.R.I.P.E.",
+      "beat": "Her solo series pairs her with her stepfather Pat Dugan in a giant armoured suit."
+    },
+    {
+      "era": "Series ends",
+      "years": "2000",
+      "title": "JSA focus",
+      "beat": "The solo series wraps after fourteen issues, and she stays on as a JSA member."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Geoff Johns named Stargirl after his sister Courtney.",
+      "spice": 3
+    },
+    {
+      "type": "fact",
+      "text": "His sister died in the TWA Flight 800 crash.",
+      "spice": 3
+    },
+    {
+      "type": "gossip",
+      "text": "Stargirl is a fan favourite as a teen hero.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "She uses the Cosmic Staff.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What weapon does Stargirl use?",
+      "options": [
+        "Sword",
+        "Boomerang",
+        "Cosmic Staff",
+        "Magic wand"
+      ],
+      "answer": 2,
+      "why": "The Cosmic Staff."
+    },
+    {
+      "q": "Who created Stargirl?",
+      "options": [
+        "Mark Waid and Alex Ross",
+        "Gail Simone and Ed Benes",
+        "Brian Bendis and Alex Maleev",
+        "Geoff Johns and Lee Moder"
+      ],
+      "answer": 3,
+      "why": "Geoff Johns and Lee Moder."
+    },
+    {
+      "q": "Who is Stargirl's stepfather?",
+      "options": [
+        "Pat Dugan",
+        "Barry Allen",
+        "Hal Jordan",
+        "Carter Hall"
+      ],
+      "answer": 0,
+      "why": "Pat Dugan."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "batman",
+    "superman",
+    "wonder-woman",
+    "hawkman"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#1f4fa3",
+      "c2": "#f2c91f",
+      "c3": "#ffffff"
+    },
+    "motif": "cosmic",
+    "mood": "light",
+    "tagline": "A teen with a star on her staff."
+  },
+  "timeline": [
+    {
+      "year": 1999,
+      "kind": "debut",
+      "title": "Stargirl",
+      "note": "Stars and S.T.R.I.P.E. #0 introduces Stargirl."
+    },
+    {
+      "year": 1999,
+      "kind": "comic",
+      "title": "JSA",
+      "note": "She joins the Justice Society."
+    },
+    {
+      "year": 2000,
+      "kind": "comic",
+      "title": "Series wraps",
+      "note": "Stars and S.T.R.I.P.E. ends and Courtney continues in JSA."
+    },
+    {
+      "year": 2020,
+      "kind": "screen",
+      "title": "Live action series",
+      "note": "A Stargirl live-action TV series premieres."
+    }
+  ],
+  "heat": 52,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Stargirl_(DC_Comics)"
+  }
+}

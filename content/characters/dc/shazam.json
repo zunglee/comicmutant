@@ -1,0 +1,171 @@
+{
+  "slug": "shazam",
+  "name": "Shazam",
+  "universe": "dc",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "realName": "Billy Batson",
+  "summary": "A boy who becomes the world's mightiest mortal. Billy Batson says one magic word and turns into the lightning-powered Shazam, once known as Captain Marvel.",
+  "origin": "Billy Batson is an orphan who meets a wizard and says his name, Shazam, to become a super-powered adult. C. C. Beck and Bill Parker created him for Fawcett Comics in Whiz Comics #2 in 1940, when he was known as Captain Marvel. He was among the best-selling heroes of the era. DC later licensed him and eventually renamed the hero Shazam. His powers come from ancient gods and heroes whose first letters spell the word.",
+  "creators": [
+    "Bill Parker (writer)",
+    "C. C. Beck (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Whiz Comics",
+    "issue": "2",
+    "year": 1940
+  },
+  "powers": [
+    "Super strength",
+    "Flight",
+    "Magic lightning",
+    "Invulnerability",
+    "Wisdom of Solomon and speed of Mercury"
+  ],
+  "affiliations": [
+    "Shazam Family",
+    "Justice League",
+    "Marvel Family"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1940",
+      "title": "Whiz Comics #2",
+      "beat": "Billy Batson debuts in Whiz Comics #2 as Captain Marvel, a hero from Fawcett Comics."
+    },
+    {
+      "era": "Rivalry",
+      "years": "1941",
+      "title": "Superman lawsuit",
+      "beat": "DC sues Fawcett over similarities to Superman, a case that runs for years."
+    },
+    {
+      "era": "DC era",
+      "years": "1972",
+      "title": "Back in print",
+      "beat": "DC licenses Captain Marvel and revives him in Shazam! #1 in 1973."
+    },
+    {
+      "era": "Name change",
+      "years": "2011",
+      "title": "Shazam",
+      "beat": "DC's New 52 renames the hero Shazam and rebuilds his origin."
+    },
+    {
+      "era": "Justice League",
+      "years": "2011",
+      "title": "A new start",
+      "beat": "Geoff Johns and Gary Frank retell his origin in a Justice League back-up story."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Fawcett's Captain Marvel outsold Superman in the 1940s at his peak.",
+      "spice": 3
+    },
+    {
+      "type": "fact",
+      "text": "A court case between DC and Fawcett ended in 1953 when Fawcett stopped publishing the character.",
+      "spice": 3
+    },
+    {
+      "type": "fact",
+      "text": "Marvel Comics used the Captain Marvel name later, which is why DC renamed him Shazam.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "The name SHAZAM stands for Solomon, Hercules, Atlas, Zeus, Achilles and Mercury.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In the name SHAZAM, whom does the S stand for?",
+      "options": [
+        "Solomon",
+        "Samson",
+        "Seth",
+        "Sargon"
+      ],
+      "answer": 0,
+      "why": "Wisdom of Solomon."
+    },
+    {
+      "q": "Which publisher originally created Shazam?",
+      "options": [
+        "Image",
+        "Fawcett Comics",
+        "Marvel",
+        "Dark Horse"
+      ],
+      "answer": 1,
+      "why": "Fawcett Comics."
+    },
+    {
+      "q": "What was Shazam originally called?",
+      "options": [
+        "Captain Thunder",
+        "Mr. Mighty",
+        "Captain Marvel",
+        "Superboy"
+      ],
+      "answer": 2,
+      "why": "Captain Marvel."
+    }
+  ],
+  "rivals": [
+    "black-adam"
+  ],
+  "allies": [
+    "superman",
+    "wonder-woman",
+    "batman",
+    "flash-barry-allen"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#cc1f1f",
+      "c2": "#f2c91f",
+      "c3": "#ffffff"
+    },
+    "motif": "bolt",
+    "mood": "light",
+    "tagline": "Say the word, wear the lightning."
+  },
+  "timeline": [
+    {
+      "year": 1940,
+      "kind": "debut",
+      "title": "Captain Marvel",
+      "note": "Whiz Comics #2 introduces the hero."
+    },
+    {
+      "year": 1953,
+      "kind": "turn",
+      "title": "End of Fawcett run",
+      "note": "Fawcett stops publishing after a legal fight with DC."
+    },
+    {
+      "year": 1973,
+      "kind": "return",
+      "title": "Shazam! revival",
+      "note": "DC revives the hero in Shazam! #1."
+    },
+    {
+      "year": 2011,
+      "kind": "legacy",
+      "title": "Renamed Shazam",
+      "note": "The New 52 makes Shazam the hero's name.",
+      "with": "black-adam"
+    }
+  ],
+  "heat": 72,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Shazam_(character)"
+  }
+}

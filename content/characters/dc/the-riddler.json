@@ -1,0 +1,176 @@
+{
+  "slug": "the-riddler",
+  "name": "The Riddler",
+  "realName": "Edward Nygma",
+  "universe": "dc",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "summary": "A puzzle-obsessed criminal who can't stop leaving clues. Edward Nygma wants to prove he is smarter than Batman, and his green suit tells everyone so.",
+  "origin": "Edward Nygma, sometimes spelled Nigma, is a genius who cannot resist a riddle. He turned his love of puzzles into crime, leaving clues at each scene so Batman can try to stop him. Bill Finger and Dick Sprang introduced him in Detective Comics #140 in 1948. He vanished for years until Batman #171 brought him back in 1965, shortly before the live TV era made him famous. In the comics he is an obsessive who sometimes becomes an uneasy consultant, even a private detective.",
+  "creators": [
+    "Bill Finger (writer)",
+    "Dick Sprang (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Detective Comics",
+    "issue": "140",
+    "year": 1948
+  },
+  "powers": [
+    "Genius intellect",
+    "Master of puzzles and traps",
+    "Tactical planner",
+    "Obsessive compulsion to leave clues"
+  ],
+  "affiliations": [
+    "Rogues' gallery",
+    "Injustice Society"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1948",
+      "title": "Riddles and clues",
+      "beat": "Detective Comics #140 introduces a villain who must announce his crimes in advance."
+    },
+    {
+      "era": "Return",
+      "years": "1965",
+      "title": "Back in action",
+      "beat": "Batman #171 revives him after a long gap in appearances."
+    },
+    {
+      "era": "Hush",
+      "years": "2002–2003",
+      "title": "A secret",
+      "beat": "In Hush, he works out that Batman is Bruce Wayne."
+    },
+    {
+      "era": "Detective",
+      "years": "2000s",
+      "title": "Changing sides",
+      "beat": "He briefly works as a private detective, a stunt that never lasts."
+    },
+    {
+      "era": "Modern era",
+      "years": "2010s",
+      "title": "Back to crime",
+      "beat": "He returns to crime, now plotting on a grand scale."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He was introduced in 1948 and brought back in 1965.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His green suit with question marks is his signature.",
+      "spice": 1
+    },
+    {
+      "type": "myth",
+      "text": "The Riddler is a petty crook.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "His compulsion to leave clues is exactly why he keeps getting caught.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What must the Riddler leave behind?",
+      "options": [
+        "Clues",
+        "Money",
+        "Weapons",
+        "Photos"
+      ],
+      "answer": 0,
+      "why": "Clues and riddles."
+    },
+    {
+      "q": "What colour is his suit?",
+      "options": [
+        "Red",
+        "Green",
+        "Blue",
+        "Black"
+      ],
+      "answer": 1,
+      "why": "Green."
+    },
+    {
+      "q": "Which story shows him learning Batman's secret?",
+      "options": [
+        "Knightfall",
+        "Year One",
+        "Hush",
+        "Zero Year"
+      ],
+      "answer": 2,
+      "why": "Hush."
+    },
+    {
+      "q": "What is his real name?",
+      "options": [
+        "Harvey Dent",
+        "Jonathan Crane",
+        "Oswald Cobblepot",
+        "Edward Nygma"
+      ],
+      "answer": 3,
+      "why": "Edward Nygma."
+    }
+  ],
+  "rivals": [
+    "batman"
+  ],
+  "allies": [
+    "the-penguin"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#18a558",
+      "c2": "#1a0f2e",
+      "c3": "#7b3fa0"
+    },
+    "motif": "mind",
+    "mood": "dark",
+    "tagline": "Every crime is a question. He wants you to answer."
+  },
+  "timeline": [
+    {
+      "year": 1948,
+      "kind": "debut",
+      "title": "The question mark",
+      "note": "Detective Comics #140 introduces Edward Nygma."
+    },
+    {
+      "year": 1965,
+      "kind": "comic",
+      "title": "Return",
+      "note": "Batman #171 brings back the Riddler after years away."
+    },
+    {
+      "year": 1992,
+      "kind": "screen",
+      "title": "Nygma on TV",
+      "note": "The animated series shows his path from tech executive to criminal."
+    },
+    {
+      "year": 2002,
+      "kind": "comic",
+      "title": "Hush",
+      "note": "He deduces Batman's secret identity in the Hush story."
+    }
+  ],
+  "heat": 72,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Riddler"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "slug": "hawkman",
+  "name": "Hawkman",
+  "universe": "dc",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "realName": "Carter Hall",
+  "summary": "A winged warrior reborn across lifetimes. Hawkman flies on Nth-metal wings and swings a mace, a founding member of the Justice Society with a restless past.",
+  "origin": "Hawkman is the reincarnation of an ancient Egyptian prince, Khufu, brought back across lifetimes with his beloved Shiera. Carter Hall, an archaeologist, uses a gravity-defying metal called Nth metal to fly and fight. Gardner Fox and Dennis Neville introduced the Golden Age hero in Flash Comics #1 in 1940, and he is a founder of the Justice Society. A Silver Age reboot by Gardner Fox and Joe Kubert recast him as the alien policeman Katar Hol from Thanagar.",
+  "creators": [
+    "Gardner Fox (writer)",
+    "Dennis Neville (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Flash Comics",
+    "issue": "1",
+    "year": 1940
+  },
+  "powers": [
+    "Flight via Nth-metal wings",
+    "Enhanced strength and endurance",
+    "Skilled with mace and axe",
+    "Master of ancient weapons",
+    "Reincarnated warrior knowledge"
+  ],
+  "affiliations": [
+    "Justice Society of America",
+    "Justice League",
+    "Hawk Family"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1940",
+      "title": "Flash Comics #1",
+      "beat": "Carter Hall debuts in Flash Comics #1 as the winged Hawkman."
+    },
+    {
+      "era": "JSA",
+      "years": "1940",
+      "title": "Founding member",
+      "beat": "Hawkman joins the Justice Society in All-Star Comics."
+    },
+    {
+      "era": "Silver Age",
+      "years": "1961",
+      "title": "Katar Hol",
+      "beat": "The Brave and the Bold #34 introduces a new, alien Hawkman from the planet Thanagar."
+    },
+    {
+      "era": "Hawkworld",
+      "years": "1989",
+      "title": "Reboot",
+      "beat": "Timothy Truman's Hawkworld miniseries reshapes his Thanagarian origin."
+    },
+    {
+      "era": "JSA relaunch",
+      "years": "1999",
+      "title": "Back with the Society",
+      "beat": "The 1999 JSA relaunch returns Hawkman to the Justice Society."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "His wings use Nth metal, a fictional material that defies gravity.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Two versions exist: Carter Hall from Earth and Katar Hol from the planet Thanagar.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "DC has repeatedly rewritten his continuity, and fans joke about his origin being the most confusing in comics.",
+      "spice": 3
+    },
+    {
+      "type": "fact",
+      "text": "Hawkman and Hawkgirl are said to be reincarnated lovers from ancient Egypt.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What fictional metal powers Hawkman's wings?",
+      "options": [
+        "Kryptonite",
+        "Nth metal",
+        "Adamantium",
+        "Vibranium"
+      ],
+      "answer": 1,
+      "why": "Nth metal."
+    },
+    {
+      "q": "Who created Hawkman?",
+      "options": [
+        "Stan Lee and Jack Kirby",
+        "Bob Kane and Bill Finger",
+        "Gardner Fox and Dennis Neville",
+        "Jerry Siegel and Joe Shuster"
+      ],
+      "answer": 2,
+      "why": "Gardner Fox and Dennis Neville."
+    },
+    {
+      "q": "Which team was Hawkman a founding member of?",
+      "options": [
+        "X-Men",
+        "Avengers",
+        "Doom Patrol",
+        "Justice Society"
+      ],
+      "answer": 3,
+      "why": "The Justice Society."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "hawkgirl",
+    "batman",
+    "green-lantern-hal-jordan",
+    "superman"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#6b3f1f",
+      "c2": "#c1272d",
+      "c3": "#f2c91f"
+    },
+    "motif": "strength",
+    "mood": "dark",
+    "tagline": "Wings of metal, memories of another life."
+  },
+  "timeline": [
+    {
+      "year": 1940,
+      "kind": "debut",
+      "title": "The winged hero",
+      "note": "Flash Comics #1 introduces Hawkman."
+    },
+    {
+      "year": 1940,
+      "kind": "comic",
+      "title": "The first Justice Society",
+      "note": "Hawkman joins the JSA, DC's first superhero team."
+    },
+    {
+      "year": 1961,
+      "kind": "turn",
+      "title": "The Thanagarian",
+      "note": "The Brave and the Bold #34 introduces Katar Hol."
+    },
+    {
+      "year": 1989,
+      "kind": "comic",
+      "title": "Hawkworld",
+      "note": "Timothy Truman reboots the character in Hawkworld.",
+      "with": "hawkgirl"
+    }
+  ],
+  "heat": 58,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Hawkman_(comics)"
+  }
+}

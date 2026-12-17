@@ -1,0 +1,176 @@
+{
+  "slug": "deadshot",
+  "name": "Deadshot",
+  "realName": "Floyd Lawton",
+  "universe": "dc",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "summary": "A hitman who never misses, with wrist guns and a suicidal streak.",
+  "origin": "Floyd Lawton is an assassin who can hit any target. He first appeared in Batman #59 in 1950, created by David Vern Reed and Lew Sayre Schwartz. He was redesigned in 1977, and later became a mainstay of John Ostrander's Suicide Squad. He wears a red-and-white suit, a targeting monocle and wrist-mounted guns.",
+  "creators": [
+    "David Vern Reed (writer)",
+    "Lew Sayre Schwartz (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Batman",
+    "issue": "59",
+    "year": 1950
+  },
+  "powers": [
+    "Perfect aim",
+    "Wrist guns",
+    "Tactical skill",
+    "Skilled fighter"
+  ],
+  "affiliations": [
+    "Suicide Squad",
+    "Secret Six"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1950",
+      "title": "Marksman",
+      "beat": "Batman #59 introduces him."
+    },
+    {
+      "era": "Redesign",
+      "years": "1977",
+      "title": "New look",
+      "beat": "He returns with a new outfit."
+    },
+    {
+      "era": "Suicide Squad",
+      "years": "1987",
+      "title": "Ostrander",
+      "beat": "He becomes a Squad star."
+    },
+    {
+      "era": "Reboot",
+      "years": "2011",
+      "title": "New 52",
+      "beat": "He is part of the new Squad."
+    },
+    {
+      "era": "Modern",
+      "years": "2010s",
+      "title": "Hitman",
+      "beat": "He remains a hitman."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He debuted in 1950.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He never misses.",
+      "spice": 1
+    },
+    {
+      "type": "myth",
+      "text": "He wants to live.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "He's a Suicide Squad icon.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is his skill?",
+      "options": [
+        "Aim",
+        "Flight",
+        "Ice",
+        "Fire"
+      ],
+      "answer": 0,
+      "why": "Perfect aim."
+    },
+    {
+      "q": "Which year did he debut?",
+      "options": [
+        "1970",
+        "1950",
+        "1990",
+        "2010"
+      ],
+      "answer": 1,
+      "why": "1950."
+    },
+    {
+      "q": "Which team is he part of?",
+      "options": [
+        "Justice League",
+        "Titans",
+        "Suicide Squad",
+        "Outsiders"
+      ],
+      "answer": 2,
+      "why": "Suicide Squad."
+    },
+    {
+      "q": "What is his real name?",
+      "options": [
+        "Harvey Dent",
+        "Oswald Cobblepot",
+        "Jonathan Crane",
+        "Floyd Lawton"
+      ],
+      "answer": 3,
+      "why": "Floyd Lawton."
+    }
+  ],
+  "rivals": [
+    "batman"
+  ],
+  "allies": [
+    "deathstroke"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#8a1f1f",
+      "c2": "#d4d4d4",
+      "c3": "#1a1a1a"
+    },
+    "motif": "tech",
+    "mood": "dark",
+    "tagline": "One shot. One name."
+  },
+  "timeline": [
+    {
+      "year": 1950,
+      "kind": "debut",
+      "title": "The marksman",
+      "note": "Batman #59 introduces him."
+    },
+    {
+      "year": 1977,
+      "kind": "turn",
+      "title": "Redesign",
+      "note": "He returns with a new look."
+    },
+    {
+      "year": 1987,
+      "kind": "comic",
+      "title": "Suicide Squad",
+      "note": "John Ostrander makes him a star."
+    },
+    {
+      "year": 2011,
+      "kind": "comic",
+      "title": "New 52",
+      "note": "He joins the relaunched Squad."
+    }
+  ],
+  "heat": 68,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Deadshot"
+  }
+}

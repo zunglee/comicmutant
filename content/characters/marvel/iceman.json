@@ -1,0 +1,182 @@
+{
+  "slug": "iceman",
+  "name": "Iceman",
+  "realName": "Robert Louis Drake",
+  "universe": "marvel",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A founding X-Man who can turn his whole body to ice. Bobby Drake freezes foes, builds slides of frost and has grown from the team's joker to one of its most powerful members.",
+  "origin": "Iceman debuted in X-Men #1 in 1963, created by Stan Lee and Jack Kirby, as the youngest of Xavier's original students. Bobby Drake covers himself in ice and creates snow and cold from the air. Early stories play him as the team's prankster, but later writers show his huge, almost limitless power. He has been an X-Man, a Defender and a member of other teams. In 2015, the story reveals that a young version of Bobby is gay, and later series show the adult Bobby coming to terms with his identity.",
+  "creators": [
+    "Stan Lee (writer)",
+    "Jack Kirby (artist)"
+  ],
+  "firstAppearance": {
+    "title": "The X-Men",
+    "issue": "1",
+    "year": 1963
+  },
+  "powers": [
+    "Ice and cold generation",
+    "Turns his body into organic ice",
+    "Creates ice slides and constructs",
+    "Can lower the temperature around him"
+  ],
+  "affiliations": [
+    "X-Men",
+    "Champions",
+    "X-Factor"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1963",
+      "title": "Original five",
+      "beat": "Bobby Drake is the youngest of the original five X-Men students."
+    },
+    {
+      "era": "Champions",
+      "years": "1975",
+      "title": "Ice and fire",
+      "beat": "He joins the Champions, a team with Ghost Rider and Black Widow."
+    },
+    {
+      "era": "X-Factor",
+      "years": "1986",
+      "title": "Original five reunite",
+      "beat": "Bobby reunites with the original five X-Men in the team X-Factor."
+    },
+    {
+      "era": "All-New X-Men",
+      "years": "2015",
+      "title": "Young Bobby",
+      "beat": "A time-displaced young Iceman is revealed to be gay."
+    },
+    {
+      "era": "Solo",
+      "years": "2017",
+      "title": "Own series",
+      "beat": "The adult Iceman gets his first ongoing solo series."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He is one of the five original X-Men from 1963.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Writers have long said that his power is far greater than the team's joker image suggests.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "The 2015 reveal about young Bobby, in All-New X-Men #40, was widely covered in the press.",
+      "spice": 3
+    },
+    {
+      "type": "fact",
+      "text": "His 2017 Iceman series was the character's first ongoing solo title.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is Iceman's real name?",
+      "options": [
+        "Bobby Drake",
+        "Hank McCoy",
+        "Scott Summers",
+        "Piotr Rasputin"
+      ],
+      "answer": 0,
+      "why": "Bobby Drake."
+    },
+    {
+      "q": "What can Iceman turn his body into?",
+      "options": [
+        "Stone",
+        "Ice",
+        "Steel",
+        "Fire"
+      ],
+      "answer": 1,
+      "why": "His body turns to ice."
+    },
+    {
+      "q": "In which year did his first ongoing solo series begin?",
+      "options": [
+        "1963",
+        "1990",
+        "1975",
+        "2017"
+      ],
+      "answer": 3,
+      "why": "2017."
+    },
+    {
+      "q": "In which comic did Iceman first appear?",
+      "options": [
+        "Avengers #1",
+        "Daredevil #1",
+        "Fantastic Four #1",
+        "X-Men #1"
+      ],
+      "answer": 3,
+      "why": "X-Men #1."
+    }
+  ],
+  "rivals": [
+    "magneto"
+  ],
+  "allies": [
+    "cyclops",
+    "jean-grey",
+    "beast",
+    "wolverine"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#6fc7f2",
+      "c2": "#1c3a6b",
+      "c3": "#ffffff"
+    },
+    "motif": "ice",
+    "mood": "light",
+    "tagline": "Cool under pressure, colder under fire."
+  },
+  "timeline": [
+    {
+      "year": 1963,
+      "kind": "debut",
+      "title": "X-Men #1",
+      "note": "Iceman debuts as one of the original five X-Men.",
+      "with": "cyclops"
+    },
+    {
+      "year": 1975,
+      "kind": "turn",
+      "title": "Champions",
+      "note": "He joins the Champions."
+    },
+    {
+      "year": 2015,
+      "kind": "turn",
+      "title": "All-New X-Men #40",
+      "note": "The young Bobby Drake is revealed to be gay.",
+      "with": "jean-grey"
+    },
+    {
+      "year": 2017,
+      "kind": "comic",
+      "title": "Solo series",
+      "note": "His first ongoing solo series debuts."
+    }
+  ],
+  "heat": 70,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Iceman_(Marvel_Comics)"
+  }
+}

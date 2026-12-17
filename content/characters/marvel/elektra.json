@@ -1,0 +1,177 @@
+{
+  "slug": "elektra",
+  "name": "Elektra",
+  "realName": "Elektra Natchios",
+  "universe": "marvel",
+  "kind": "antihero",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A deadly assassin in red who wields twin sai blades. Elektra is Daredevil's lost love and one of Marvel's most dangerous fighters.",
+  "origin": "Elektra debuted in Daredevil #168 in 1981, created by Frank Miller. Elektra Natchios is the daughter of a Greek ambassador who is murdered, after which she trains as an assassin with the Hand. She meets Matt Murdock at college and the two share a romance before she chooses a darker path. She fights with twin sai, and her stories are about whether she can step back from violence. She dies at the hands of Bullseye in Daredevil #181 but returns repeatedly, and her red costume is iconic.",
+  "creators": [
+    "Frank Miller (writer and artist)"
+  ],
+  "firstAppearance": {
+    "title": "Daredevil",
+    "issue": "168",
+    "year": 1981
+  },
+  "powers": [
+    "Master martial artist and ninja",
+    "Expert with sai blades",
+    "Resurrection by the Hand",
+    "Stealth and acrobatics"
+  ],
+  "affiliations": [
+    "The Hand",
+    "Chaste",
+    "S.H.I.E.L.D."
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1981",
+      "title": "Assassin",
+      "beat": "Elektra debuts in Daredevil #168 as an assassin from Matt Murdock's past."
+    },
+    {
+      "era": "Death",
+      "years": "1982",
+      "title": "Bullseye",
+      "beat": "Elektra is killed by Bullseye in Daredevil #181."
+    },
+    {
+      "era": "Assassin",
+      "years": "1986",
+      "title": "Frank Miller",
+      "beat": "Frank Miller and Bill Sienkiewicz's Elektra: Assassin explores her mind."
+    },
+    {
+      "era": "Return",
+      "years": "Later",
+      "title": "Back from the dead",
+      "beat": "The Hand revives her, and she returns in later stories."
+    },
+    {
+      "era": "Solo",
+      "years": "2014",
+      "title": "Elektra series",
+      "beat": "A new Elektra series is written by Haden Blackman with art by Michael Del Mundo."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Frank Miller created her during his famous run on Daredevil.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Her sai are short three-pronged daggers.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Her death in Daredevil #181 is remembered as one of the most shocking moments of the 1980s.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "She is of Greek origin.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What weapons does Elektra use?",
+      "options": [
+        "Sai",
+        "Katana",
+        "Bow",
+        "Shield"
+      ],
+      "answer": 0,
+      "why": "She fights with sai."
+    },
+    {
+      "q": "Who killed Elektra in Daredevil #181?",
+      "options": [
+        "Hand",
+        "Bullseye",
+        "Kingpin",
+        "Punisher"
+      ],
+      "answer": 1,
+      "why": "Bullseye."
+    },
+    {
+      "q": "Who created Elektra?",
+      "options": [
+        "Jack Kirby",
+        "Chris Claremont",
+        "Frank Miller",
+        "Stan Lee"
+      ],
+      "answer": 2,
+      "why": "Frank Miller."
+    },
+    {
+      "q": "Elektra's romantic link is with which hero?",
+      "options": [
+        "Spider-Man",
+        "Thor",
+        "Wolverine",
+        "Daredevil"
+      ],
+      "answer": 3,
+      "why": "Daredevil."
+    }
+  ],
+  "rivals": [
+    "kingpin"
+  ],
+  "allies": [
+    "daredevil"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#b3151f",
+      "c2": "#111111",
+      "c3": "#d6a24a"
+    },
+    "motif": "shadow",
+    "mood": "dark",
+    "tagline": "Love is sharp. So are her sai."
+  },
+  "timeline": [
+    {
+      "year": 1981,
+      "kind": "debut",
+      "title": "Daredevil #168",
+      "note": "Elektra debuts in Frank Miller's Daredevil.",
+      "with": "daredevil"
+    },
+    {
+      "year": 1982,
+      "kind": "death",
+      "title": "Death",
+      "note": "Bullseye kills Elektra in Daredevil #181."
+    },
+    {
+      "year": 1986,
+      "kind": "comic",
+      "title": "Elektra: Assassin",
+      "note": "Frank Miller and Bill Sienkiewicz tell a wild, surreal story."
+    },
+    {
+      "year": 2014,
+      "kind": "comic",
+      "title": "New Elektra series",
+      "note": "Haden Blackman and Michael Del Mundo launch a new series."
+    }
+  ],
+  "heat": 78,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Elektra_(comics)"
+  }
+}

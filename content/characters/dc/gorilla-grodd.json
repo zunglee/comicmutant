@@ -1,0 +1,177 @@
+{
+  "slug": "gorilla-grodd",
+  "name": "Gorilla Grodd",
+  "realName": "Grodd",
+  "universe": "dc",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "summary": "A super-intelligent gorilla with psychic powers who wants to rule Gorilla City and the world.",
+  "origin": "Grodd is a gorilla from the hidden Gorilla City who gained huge intelligence and mental powers from a crashed alien ship. John Broome and Carmine Infantino introduced him in The Flash #106 in 1959. He can control minds, move objects with his thoughts and plot with the cunning of a mastermind. He wants to rule Gorilla City and sees the Flash as a rival.",
+  "creators": [
+    "John Broome (writer)",
+    "Carmine Infantino (artist)"
+  ],
+  "firstAppearance": {
+    "title": "The Flash",
+    "issue": "106",
+    "year": 1959
+  },
+  "powers": [
+    "Telepathy",
+    "Telekinesis",
+    "Super strength",
+    "Genius intellect"
+  ],
+  "affiliations": [
+    "Legion of Doom",
+    "Secret Society",
+    "Gorilla City"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1959",
+      "title": "Gorilla mastermind",
+      "beat": "The Flash #106 introduces Grodd."
+    },
+    {
+      "era": "Legion of Doom",
+      "years": "1978",
+      "title": "Super Friends",
+      "beat": "He joins the cartoon Legion."
+    },
+    {
+      "era": "Injustice Gang",
+      "years": "2002",
+      "title": "Justice League",
+      "beat": "He appears in an animated League story."
+    },
+    {
+      "era": "Secret Society",
+      "years": "2005",
+      "title": "Leader",
+      "beat": "He leads the Society in the animated League series."
+    },
+    {
+      "era": "Modern",
+      "years": "2010s",
+      "title": "Gorilla war",
+      "beat": "Comics use him as a major Flash enemy."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He debuted in 1959.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He comes from Gorilla City.",
+      "spice": 1
+    },
+    {
+      "type": "myth",
+      "text": "He is just a strong ape.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Gorilla villains were a trend in 1950s comics.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Where is Grodd from?",
+      "options": [
+        "Atlantis",
+        "Gotham",
+        "Metropolis",
+        "Gorilla City"
+      ],
+      "answer": 3,
+      "why": "Gorilla City."
+    },
+    {
+      "q": "What is his main foe?",
+      "options": [
+        "Flash",
+        "Batman",
+        "Wonder Woman",
+        "Aquaman"
+      ],
+      "answer": 0,
+      "why": "The Flash."
+    },
+    {
+      "q": "Which year did he debut?",
+      "options": [
+        "1940",
+        "1959",
+        "1980",
+        "2000"
+      ],
+      "answer": 1,
+      "why": "1959."
+    },
+    {
+      "q": "What power does he have?",
+      "options": [
+        "Flight",
+        "Ice",
+        "Telepathy",
+        "Fire"
+      ],
+      "answer": 2,
+      "why": "Telepathy."
+    }
+  ],
+  "rivals": [
+    "flash-barry-allen"
+  ],
+  "allies": [
+    "reverse-flash"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#7a5a3a",
+      "c2": "#2b1a2e",
+      "c3": "#c0392b"
+    },
+    "motif": "mind",
+    "mood": "dark",
+    "tagline": "Brains first. Fists second."
+  },
+  "timeline": [
+    {
+      "year": 1959,
+      "kind": "debut",
+      "title": "The gorilla genius",
+      "note": "The Flash #106 introduces Grodd."
+    },
+    {
+      "year": 1978,
+      "kind": "screen",
+      "title": "Legion of Doom",
+      "note": "He joins the cartoon villain team."
+    },
+    {
+      "year": 2002,
+      "kind": "screen",
+      "title": "Injustice for All",
+      "note": "He joins an animated gang."
+    },
+    {
+      "year": 2005,
+      "kind": "screen",
+      "title": "Secret Society",
+      "note": "He leads a villain group in animation."
+    }
+  ],
+  "heat": 66,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Gorilla_Grodd"
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "slug": "gwen-stacy-spider-gwen",
+  "name": "Gwen Stacy (Spider-Gwen)",
+  "realName": "Gwendolyn Stacy",
+  "universe": "marvel",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A drummer-turned-Spider from a universe where Gwen Stacy gets the bite. Spider-Gwen swings in a white hooded suit and has her own series.",
+  "origin": "Spider-Gwen debuted in Edge of Spider-Verse #2 in 2014, created by Jason Latour and Robbi Rodriguez. In her world, Gwen Stacy is the one bitten by the radioactive spider, not Peter Parker, and she becomes the hero. She is a drummer in a band, the Mary Janes, balancing music, school and heroics, and her father is a police captain. Spider-Gwen proved so popular that she got her own series in 2015. Her white-and-black hooded costume stands out among the Spider-heroes.",
+  "creators": [
+    "Jason Latour (writer)",
+    "Robbi Rodriguez (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Edge of Spider-Verse",
+    "issue": "2",
+    "year": 2014
+  },
+  "powers": [
+    "Wall-crawling",
+    "Spider-sense",
+    "Superhuman agility and strength",
+    "Skilled drummer"
+  ],
+  "affiliations": [
+    "Web Warriors",
+    "Mary Janes",
+    "Spider-Army"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "2014",
+      "title": "Alternate Gwen",
+      "beat": "Spider-Gwen debuts in Edge of Spider-Verse #2."
+    },
+    {
+      "era": "Spider-Verse",
+      "years": "2014",
+      "title": "Many Spiders",
+      "beat": "She joins the Spider-Verse event with other Spider-heroes."
+    },
+    {
+      "era": "Own series",
+      "years": "2015",
+      "title": "Spider-Gwen",
+      "beat": "Spider-Gwen #1 launches in 2015."
+    },
+    {
+      "era": "Ghost-Spider",
+      "years": "2018",
+      "title": "New name",
+      "beat": "A new series, Spider-Gwen: Ghost-Spider, launches in 2018."
+    },
+    {
+      "era": "Legacy",
+      "years": "2019",
+      "title": "Fan favourite",
+      "beat": "Spider-Gwen becomes a fixture of Spider-heroes teams."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "In her world, Gwen is bitten by the spider instead of Peter Parker.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "She is also a drummer in a band called the Mary Janes.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Her popularity surprised Marvel and led to her own series.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "Her white hooded suit is one of the most popular Spider-Man costumes.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What instrument does Gwen play?",
+      "options": [
+        "Drums",
+        "Guitar",
+        "Piano",
+        "Violin"
+      ],
+      "answer": 0,
+      "why": "Drums."
+    },
+    {
+      "q": "In which comic did Spider-Gwen first appear?",
+      "options": [
+        "Avengers #1",
+        "Edge of Spider-Verse #2",
+        "Amazing Fantasy #15",
+        "Spider-Man #1"
+      ],
+      "answer": 1,
+      "why": "Edge of Spider-Verse #2."
+    },
+    {
+      "q": "What colour is her hood?",
+      "options": [
+        "Red",
+        "Blue",
+        "White",
+        "Black"
+      ],
+      "answer": 2,
+      "why": "White."
+    },
+    {
+      "q": "In her world, Gwen gets the spider bite instead of which character?",
+      "options": [
+        "Miles Morales",
+        "Eddie Brock",
+        "Harry Osborn",
+        "Peter Parker"
+      ],
+      "answer": 3,
+      "why": "Peter Parker."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "spider-man",
+    "miles-morales-spider-man"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#ffffff",
+      "c2": "#101010",
+      "c3": "#f25ca2"
+    },
+    "motif": "web",
+    "mood": "light",
+    "tagline": "The other web-slinger, with a drumbeat."
+  },
+  "timeline": [
+    {
+      "year": 2014,
+      "kind": "debut",
+      "title": "Edge of Spider-Verse #2",
+      "note": "Spider-Gwen debuts in 2014."
+    },
+    {
+      "year": 2014,
+      "kind": "comic",
+      "title": "Spider-Verse",
+      "note": "She appears in the Spider-Verse event.",
+      "with": "spider-man"
+    },
+    {
+      "year": 2015,
+      "kind": "comic",
+      "title": "Own series",
+      "note": "Spider-Gwen launches its first issue."
+    },
+    {
+      "year": 2018,
+      "kind": "comic",
+      "title": "Ghost-Spider",
+      "note": "Spider-Gwen: Ghost-Spider launches."
+    }
+  ],
+  "heat": 88,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Spider-Gwen"
+  }
+}

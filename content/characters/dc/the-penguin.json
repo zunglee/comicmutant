@@ -1,0 +1,177 @@
+{
+  "slug": "the-penguin",
+  "name": "The Penguin",
+  "realName": "Oswald Chesterfield Cobblepot",
+  "universe": "dc",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "summary": "A short, top-hatted crime boss who runs Gotham's underworld from behind an umbrella and an iceberg-themed club.",
+  "origin": "Oswald Cobblepot is Gotham's gentleman of crime, a short, pale man who uses a monocle, a top hat and a trick umbrella. Bill Finger and Bob Kane introduced him in Detective Comics #58 in 1941, and Kane has said the penguin look came from a cigarette-brand mascot. Cobblepot runs a nightclub as a front for his smuggling and arms deals, and he often plays the legitimate citizen. He is the opposite of Batman in many ways: a snob who wants respect and a throne.",
+  "creators": [
+    "Bill Finger (writer)",
+    "Bob Kane (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Detective Comics",
+    "issue": "58",
+    "year": 1941
+  },
+  "powers": [
+    "Master criminal planner",
+    "Trick umbrellas",
+    "Bird-themed schemes",
+    "Underworld connections"
+  ],
+  "affiliations": [
+    "Gotham underworld",
+    "Injustice Society",
+    "Rogues' gallery"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1941",
+      "title": "Penguin waddles in",
+      "beat": "Detective Comics #58 introduces Cobblepot and his umbrella gadgets."
+    },
+    {
+      "era": "Club owner",
+      "years": "1940s–50s",
+      "title": "Gentleman of crime",
+      "beat": "He settles into a role as a nightclub owner who fences stolen goods."
+    },
+    {
+      "era": "Animated icon",
+      "years": "1992",
+      "title": "Birds of a Feather",
+      "beat": "The animated series gives him a refined, tragic outcast edge."
+    },
+    {
+      "era": "Pain and Prejudice",
+      "years": "2011",
+      "title": "Origin retold",
+      "beat": "Gregg Hurwitz tells his boyhood as a bullied child."
+    },
+    {
+      "era": "Mob boss",
+      "years": "2010s",
+      "title": "King of Gotham",
+      "beat": "He rises as an underworld ruler who sometimes cooperates with Batman."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "His full name is Oswald Chesterfield Cobblepot.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His umbrellas hide guns, blades, gas and helicopters in various stories.",
+      "spice": 2
+    },
+    {
+      "type": "myth",
+      "text": "The Penguin is a physical threat.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Bob Kane said the idea came from a cigarette mascot dressed in a tuxedo.",
+      "spice": 2
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What does the Penguin carry?",
+      "options": [
+        "A cane",
+        "A sword",
+        "A bow",
+        "An umbrella"
+      ],
+      "answer": 3,
+      "why": "A trick umbrella."
+    },
+    {
+      "q": "What is his first name?",
+      "options": [
+        "Oswald",
+        "Edward",
+        "Harvey",
+        "Victor"
+      ],
+      "answer": 0,
+      "why": "Oswald Cobblepot."
+    },
+    {
+      "q": "Which issue debuted him?",
+      "options": [
+        "Batman #1",
+        "Detective #58",
+        "Detective #27",
+        "Batman #181"
+      ],
+      "answer": 1,
+      "why": "Detective Comics #58."
+    },
+    {
+      "q": "What does he run as a front?",
+      "options": [
+        "A bank",
+        "A museum",
+        "A nightclub",
+        "A school"
+      ],
+      "answer": 2,
+      "why": "A nightclub."
+    }
+  ],
+  "rivals": [
+    "batman"
+  ],
+  "allies": [
+    "two-face"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#222233",
+      "c2": "#e8e8e8",
+      "c3": "#d4a017"
+    },
+    "motif": "shadow",
+    "mood": "dark",
+    "tagline": "Dressed for a crime. Dressed for a funeral."
+  },
+  "timeline": [
+    {
+      "year": 1941,
+      "kind": "debut",
+      "title": "The gentleman criminal",
+      "note": "Detective Comics #58 introduces the Penguin."
+    },
+    {
+      "year": 1992,
+      "kind": "screen",
+      "title": "Birds of a Feather",
+      "note": "The animated series reimagines Cobblepot as an outcast with polished manners."
+    },
+    {
+      "year": 2011,
+      "kind": "comic",
+      "title": "Pain and Prejudice",
+      "note": "Gregg Hurwitz writes a miniseries on his bullied childhood."
+    },
+    {
+      "year": 2013,
+      "kind": "legacy",
+      "title": "Mob king",
+      "note": "Modern stories treat him as a major power in Gotham."
+    }
+  ],
+  "heat": 75,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Penguin_(character)"
+  }
+}

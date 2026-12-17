@@ -1,0 +1,172 @@
+{
+  "slug": "black-cat-felicia-hardy",
+  "name": "Black Cat (Felicia Hardy)",
+  "realName": "Felicia Hardy",
+  "universe": "marvel",
+  "kind": "antihero",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A cat burglar with bad luck for her enemies. Black Cat teams with Spider-Man and keeps a foot on both sides of the law.",
+  "origin": "Black Cat debuted in The Amazing Spider-Man #194 in 1979, created by Marv Wolfman and Keith Pollard. Felicia Hardy is the daughter of a famous cat burglar and a skilled thief herself, with a thrill-seeking streak. She becomes a long-time love interest and partner to Spider-Man, with an on-again, off-again relationship. She has gained and lost powers over the years, including a bad-luck aura that causes bad luck for enemies around her. Her slinky black outfit with white fur trim is unforgettable.",
+  "creators": [
+    "Marv Wolfman (writer)",
+    "Keith Pollard (artist)"
+  ],
+  "firstAppearance": {
+    "title": "The Amazing Spider-Man",
+    "issue": "194",
+    "year": 1979
+  },
+  "powers": [
+    "Master thief and acrobat",
+    "Bad-luck aura",
+    "Skilled fighter",
+    "Clawed gloves and grappling gear"
+  ],
+  "affiliations": [],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1979",
+      "title": "Cat burglar",
+      "beat": "Black Cat debuts in The Amazing Spider-Man #194."
+    },
+    {
+      "era": "Partner",
+      "years": "1980s",
+      "title": "Spider-Man ally",
+      "beat": "She works with Spider-Man as a partner and love interest."
+    },
+    {
+      "era": "Solo",
+      "years": "1994",
+      "title": "Felicia Hardy",
+      "beat": "A miniseries, Felicia Hardy: The Black Cat, launches."
+    },
+    {
+      "era": "Evil That Men Do",
+      "years": "2002",
+      "title": "Kevin Smith",
+      "beat": "Spider-Man/Black Cat: The Evil That Men Do launches, with long delays."
+    },
+    {
+      "era": "Own series",
+      "years": "2019",
+      "title": "Jed MacKay",
+      "beat": "A new ongoing Black Cat series is written by Jed MacKay."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "She is the daughter of a master cat burglar.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "The Evil That Men Do miniseries was famous for its long gaps between issues.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "Her powers have changed several times through the comics.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Her white hair is part of her signature look.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which hero is Black Cat linked with?",
+      "options": [
+        "Spider-Man",
+        "Batman",
+        "Iron Man",
+        "Thor"
+      ],
+      "answer": 0,
+      "why": "Spider-Man."
+    },
+    {
+      "q": "What is Black Cat's real name?",
+      "options": [
+        "Jessica Drew",
+        "Felicia Hardy",
+        "Mary Jane Watson",
+        "Gwen Stacy"
+      ],
+      "answer": 1,
+      "why": "Felicia Hardy."
+    },
+    {
+      "q": "In which comic did she debut?",
+      "options": [
+        "Daredevil #1",
+        "Avengers #1",
+        "The Amazing Spider-Man #194",
+        "X-Men #1"
+      ],
+      "answer": 2,
+      "why": "The Amazing Spider-Man #194."
+    },
+    {
+      "q": "What is her profession?",
+      "options": [
+        "Doctor",
+        "Reporter",
+        "Pilot",
+        "Cat burglar"
+      ],
+      "answer": 3,
+      "why": "Cat burglar."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "spider-man"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#111111",
+      "c2": "#f2f2f2",
+      "c3": "#b3b3b3"
+    },
+    "motif": "shadow",
+    "mood": "dark",
+    "tagline": "Bad luck for everyone but her."
+  },
+  "timeline": [
+    {
+      "year": 1979,
+      "kind": "debut",
+      "title": "The Amazing Spider-Man #194",
+      "note": "Black Cat debuts as a cat burglar.",
+      "with": "spider-man"
+    },
+    {
+      "year": 1994,
+      "kind": "comic",
+      "title": "Felicia Hardy",
+      "note": "Felicia Hardy: The Black Cat miniseries launches."
+    },
+    {
+      "year": 2002,
+      "kind": "comic",
+      "title": "The Evil That Men Do",
+      "note": "Kevin Smith's miniseries launches and finishes years later."
+    },
+    {
+      "year": 2019,
+      "kind": "comic",
+      "title": "Own series",
+      "note": "Jed MacKay launches a new Black Cat series."
+    }
+  ],
+  "heat": 79,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Black_Cat_(Marvel_Comics)"
+  }
+}

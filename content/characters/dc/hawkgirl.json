@@ -1,0 +1,168 @@
+{
+  "slug": "hawkgirl",
+  "name": "Hawkgirl",
+  "universe": "dc",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "realName": "Shiera Hall",
+  "summary": "A winged warrior who fights beside Hawkman across lifetimes. Hawkgirl is a mace-swinging fighter with Nth-metal wings and a long Justice Society history.",
+  "origin": "Hawkgirl is the reincarnation of Shiera Sanders, an Egyptian princess who is Hawkman's eternal partner. Gardner Fox and Dennis Neville introduced the character in the Golden Age, with later versions including Shayera Hol and Kendra Saunders. She flies on Nth-metal wings and fights with a mace, and she is a member of the Justice Society. A Justice League cartoon version made her a household name in the 2000s.",
+  "creators": [
+    "Gardner Fox (writer)",
+    "Dennis Neville (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Flash Comics",
+    "issue": "1",
+    "year": 1940
+  },
+  "powers": [
+    "Flight via Nth-metal wings",
+    "Enhanced strength and stamina",
+    "Skilled with mace and ancient weapons",
+    "Master combatant",
+    "Reincarnation memory"
+  ],
+  "affiliations": [
+    "Justice Society of America",
+    "Justice League",
+    "Hawk Family"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1940",
+      "title": "Flash Comics #1",
+      "beat": "Shiera Sanders debuts alongside Hawkman in the Golden Age."
+    },
+    {
+      "era": "Silver Age",
+      "years": "1961",
+      "title": "Shayera Hol",
+      "beat": "Shayera Thal debuts in The Brave and the Bold #34 as Katar Hol's wife."
+    },
+    {
+      "era": "Kendra Saunders",
+      "years": "1999",
+      "title": "JSA relaunch",
+      "beat": "The 1999 JSA relaunch introduces Kendra Saunders as a new Hawkgirl."
+    },
+    {
+      "era": "Justice League",
+      "years": "2001",
+      "title": "The cartoon",
+      "beat": "A Justice League animated series brings Hawkgirl to a wide audience."
+    },
+    {
+      "era": "Own series",
+      "years": "2006",
+      "title": "Hawkgirl",
+      "beat": "Hawkgirl gets her own ongoing series in 2006, first written by Walter Simonson."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Several women have been Hawkgirl, including Shiera, Shayera and Kendra.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "Her mace is a signature weapon.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "The Justice League cartoon made her more famous than her comics ever had.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "She and Hawkman share a doomed romance that keeps ending in tragedy.",
+      "spice": 2
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which weapon does Hawkgirl commonly use?",
+      "options": [
+        "Bow",
+        "Spear",
+        "Mace",
+        "Sword"
+      ],
+      "answer": 2,
+      "why": "A mace."
+    },
+    {
+      "q": "Who created the original Hawkgirl?",
+      "options": [
+        "Gail Simone and Ed Benes",
+        "Geoff Johns and Jim Lee",
+        "Jack Kirby and Joe Simon",
+        "Gardner Fox and Dennis Neville"
+      ],
+      "answer": 3,
+      "why": "Fox and Neville."
+    },
+    {
+      "q": "What is Hawkgirl's partner called?",
+      "options": [
+        "Hawkman",
+        "Atom",
+        "Doctor Fate",
+        "Green Arrow"
+      ],
+      "answer": 0,
+      "why": "Hawkman."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "hawkman",
+    "batman",
+    "wonder-woman",
+    "superman"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#8a4b1f",
+      "c2": "#2f4d8a",
+      "c3": "#f2c91f"
+    },
+    "motif": "strength",
+    "mood": "dark",
+    "tagline": "Wings spread, mace ready."
+  },
+  "timeline": [
+    {
+      "year": 1940,
+      "kind": "debut",
+      "title": "The first Hawkgirl",
+      "note": "Flash Comics #1 features Shiera Sanders."
+    },
+    {
+      "year": 1961,
+      "kind": "turn",
+      "title": "Shayera Hol",
+      "note": "Shayera Hol debuts in The Brave and the Bold #34."
+    },
+    {
+      "year": 1999,
+      "kind": "comic",
+      "title": "Kendra Saunders",
+      "note": "The 1999 JSA relaunch introduces Kendra Saunders."
+    },
+    {
+      "year": 2001,
+      "kind": "screen",
+      "title": "Justice League cartoon",
+      "note": "An animated Justice League show introduces Hawkgirl to a wide audience."
+    }
+  ],
+  "heat": 66,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Hawkgirl"
+  }
+}

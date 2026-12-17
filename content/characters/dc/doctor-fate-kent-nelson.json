@@ -1,0 +1,168 @@
+{
+  "slug": "doctor-fate-kent-nelson",
+  "name": "Doctor Fate",
+  "universe": "dc",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "realName": "Kent Nelson",
+  "summary": "A mystic sorcerer bonded to a golden helmet. Kent Nelson wears the helmet of Nabu and channels the powers of an ancient Lord of Order.",
+  "origin": "Kent Nelson was a young archaeologist who found a tomb and met the Lord of Order Nabu, who gave him the Helmet of Fate. Gardner Fox and Howard Sherman created Doctor Fate for More Fun Comics #55 in 1940. He is a founding member of the Justice Society of America and one of DC's most important mystics. Others, including Inza and Hector Hall, have also worn the helmet.",
+  "creators": [
+    "Gardner Fox (writer)",
+    "Howard Sherman (artist)"
+  ],
+  "firstAppearance": {
+    "title": "More Fun Comics",
+    "issue": "55",
+    "year": 1940
+  },
+  "powers": [
+    "Mystic powers via the Helmet of Fate",
+    "Flight",
+    "Spellcasting",
+    "Energy projection",
+    "Telepathy"
+  ],
+  "affiliations": [
+    "Justice Society of America",
+    "Justice League",
+    "Lords of Order"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1940",
+      "title": "More Fun Comics #55",
+      "beat": "Kent Nelson debuts in More Fun Comics #55 as Doctor Fate."
+    },
+    {
+      "era": "JSA",
+      "years": "1940",
+      "title": "Founding member",
+      "beat": "He becomes a founding member of the Justice Society."
+    },
+    {
+      "era": "Silver Age",
+      "years": "1963",
+      "title": "Justice League",
+      "beat": "He crosses paths with the Justice League in Justice League of America stories."
+    },
+    {
+      "era": "DeMatteis",
+      "years": "1987",
+      "title": "Modern revival",
+      "beat": "A 1987 miniseries by J. M. DeMatteis and Keith Giffen revives the helmet."
+    },
+    {
+      "era": "JSA #1",
+      "years": "1999",
+      "title": "Back with the Society",
+      "beat": "JSA #1 brings Kent Nelson back among the Justice Society."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "The Helmet of Fate has been worn by multiple heroes.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Nabu is a Lord of Order.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "The helmet hides the wearer's face, which makes successors easy to swap.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "He is one of the founding members of the Justice Society.",
+      "spice": 2
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What artifact gives Kent Nelson his powers?",
+      "options": [
+        "Helmet of Fate",
+        "Ring of Gaea",
+        "Wand",
+        "Cloak"
+      ],
+      "answer": 0,
+      "why": "The Helmet of Fate."
+    },
+    {
+      "q": "Who is the Lord of Order bonded to the helmet?",
+      "options": [
+        "Thoth",
+        "Nabu",
+        "Zeus",
+        "Merlin"
+      ],
+      "answer": 1,
+      "why": "Nabu."
+    },
+    {
+      "q": "Which team did Doctor Fate co-found?",
+      "options": [
+        "X-Men",
+        "Doom Patrol",
+        "Justice Society",
+        "Avengers"
+      ],
+      "answer": 2,
+      "why": "The Justice Society."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "zatanna",
+    "john-constantine",
+    "hawkman",
+    "batman"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#f2c91f",
+      "c2": "#1f4fa3",
+      "c3": "#ffffff"
+    },
+    "motif": "magic",
+    "mood": "dark",
+    "tagline": "A golden helmet and a very old job."
+  },
+  "timeline": [
+    {
+      "year": 1940,
+      "kind": "debut",
+      "title": "Doctor Fate",
+      "note": "More Fun Comics #55 introduces Doctor Fate."
+    },
+    {
+      "year": 1940,
+      "kind": "comic",
+      "title": "Justice Society",
+      "note": "He joins the Justice Society."
+    },
+    {
+      "year": 1987,
+      "kind": "comic",
+      "title": "DeMatteis miniseries",
+      "note": "A miniseries revives the character."
+    },
+    {
+      "year": 1999,
+      "kind": "return",
+      "title": "JSA",
+      "note": "JSA #1 returns him to the Society."
+    }
+  ],
+  "heat": 48,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Doctor_Fate"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "slug": "moon-knight",
+  "name": "Moon Knight",
+  "realName": "Marc Spector",
+  "universe": "marvel",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A mercenary revived by an Egyptian moon god. Moon Knight fights crime in a gleaming white cloak, and his multiple identities are a major part of his story.",
+  "origin": "Moon Knight debuted in Werewolf by Night #32 in 1975, created by Doug Moench and Don Perlin, as a mercenary hired to hunt the title monster. Marc Spector is left for dead in Egypt and revived by Khonshu, a moon god, who makes him his fist of vengeance. By night he wears a white hood and cloak, and he leads a double life with several personas, including a rich businessman and a cab driver. His own series began in 1980, with striking art from Bill Sienkiewicz. Comics later explore his struggles with identity.",
+  "creators": [
+    "Doug Moench (writer)",
+    "Don Perlin (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Werewolf by Night",
+    "issue": "32",
+    "year": 1975
+  },
+  "powers": [
+    "Peak human fighter",
+    "Strength linked to the moon phases in some stories",
+    "Master of gadgets and crescent darts",
+    "Skilled detective and mercenary"
+  ],
+  "affiliations": [
+    "West Coast Avengers",
+    "Avengers"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1975",
+      "title": "Hired gun",
+      "beat": "Moon Knight appears as a mercenary sent after Werewolf by Night."
+    },
+    {
+      "era": "Revival",
+      "years": "1975",
+      "title": "Khonshu's fist",
+      "beat": "After a near-fatal betrayal in Egypt, Marc Spector is revived by the moon god Khonshu."
+    },
+    {
+      "era": "Solo series",
+      "years": "1980",
+      "title": "Bill Sienkiewicz",
+      "beat": "Moon Knight gets his own title, with Doug Moench writing and Bill Sienkiewicz drawing moody, experimental art."
+    },
+    {
+      "era": "Stylish reboot",
+      "years": "2014",
+      "title": "Ellis and Shalvey",
+      "beat": "Warren Ellis and Declan Shalvey tell sharp, one-issue stories with a sleek, white-suited detective."
+    },
+    {
+      "era": "Fractured mind",
+      "years": "2016",
+      "title": "Lemire and Smallwood",
+      "beat": "Jeff Lemire and Greg Smallwood explore his struggle with his own mind and identities."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Moon Knight first appeared as a hired gun before becoming a hero.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His crescent-shaped throwing darts are one of his trademark weapons.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Bill Sienkiewicz's 1980s art style was so different that fans still discuss it as a turning point for Marvel.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "In some stories, his strength can vary with the phases of the moon.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which god revives Marc Spector?",
+      "options": [
+        "Anubis",
+        "Khonshu",
+        "Ra",
+        "Osiris"
+      ],
+      "answer": 1,
+      "why": "Khonshu, the Egyptian moon god."
+    },
+    {
+      "q": "In which comic did Moon Knight first appear?",
+      "options": [
+        "Iron Man #1",
+        "Werewolf by Night #32",
+        "Captain America #1",
+        "X-Men #1"
+      ],
+      "answer": 1,
+      "why": "Werewolf by Night #32."
+    },
+    {
+      "q": "What colour is Moon Knight's costume?",
+      "options": [
+        "Blue",
+        "Gold",
+        "Black",
+        "White"
+      ],
+      "answer": 3,
+      "why": "White."
+    },
+    {
+      "q": "Moon Knight's real name is...",
+      "options": [
+        "Steve Rogers",
+        "Matt Murdock",
+        "Kurt Wagner",
+        "Marc Spector"
+      ],
+      "answer": 3,
+      "why": "Marc Spector."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "spider-man",
+    "wolverine"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#e8e8f0",
+      "c2": "#1a2238",
+      "c3": "#c0c0c8"
+    },
+    "motif": "shadow",
+    "mood": "dark",
+    "tagline": "The night has a white knight."
+  },
+  "timeline": [
+    {
+      "year": 1975,
+      "kind": "debut",
+      "title": "Hired gun",
+      "note": "Werewolf by Night #32 introduces Moon Knight."
+    },
+    {
+      "year": 1980,
+      "kind": "comic",
+      "title": "Own series",
+      "note": "His first solo series launches, with art by Bill Sienkiewicz."
+    },
+    {
+      "year": 2014,
+      "kind": "comic",
+      "title": "Ellis and Shalvey",
+      "note": "A stylish new series by Warren Ellis and Declan Shalvey launches."
+    },
+    {
+      "year": 2016,
+      "kind": "comic",
+      "title": "Lemire and Smallwood",
+      "note": "Jeff Lemire and Greg Smallwood begin a run centred on his mind and identities."
+    }
+  ],
+  "heat": 78,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Moon_Knight"
+  }
+}

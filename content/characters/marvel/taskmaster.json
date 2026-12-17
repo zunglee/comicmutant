@@ -1,0 +1,166 @@
+{
+  "slug": "taskmaster",
+  "name": "Taskmaster",
+  "realName": "Tony Masters",
+  "universe": "marvel",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A mercenary with photographic reflexes, Taskmaster can mimic any fighting style after seeing it once and trains villains how to fight.",
+  "origin": "Tony Masters has photographic reflexes that let him copy any physical skill after seeing it once, from sword fighting to Captain America's shield throws. He turned that ability into a business as a mercenary and trainer of thugs and villains. David Michelinie and George Perez introduced him in Avengers #195 in 1980. Taskmaster is more interested in money than ideology, and he shows up as a hired opponent for many heroes, including Captain America.",
+  "creators": [
+    "David Michelinie (writer)",
+    "George Perez (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Avengers",
+    "issue": "195",
+    "year": 1980
+  },
+  "powers": [
+    "Photographic reflexes",
+    "Copies any fighting style",
+    "Master swordsman and archer",
+    "Skilled instructor"
+  ],
+  "affiliations": [
+    "Taskmaster's academy",
+    "Masters of Evil"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1980",
+      "title": "The copycat",
+      "beat": "Taskmaster debuts in Avengers #195 and shows he can match heroes' skills move for move."
+    },
+    {
+      "era": "Academy",
+      "years": "1980s",
+      "title": "Training villains",
+      "beat": "He runs a training school where villains and thugs learn from his skills."
+    },
+    {
+      "era": "Mercenary",
+      "years": "1990s",
+      "title": "Hired muscle",
+      "beat": "He takes jobs from several crime groups."
+    },
+    {
+      "era": "Solo series",
+      "years": "2010",
+      "title": "His own comic",
+      "beat": "A four-issue miniseries takes a closer look at his past."
+    },
+    {
+      "era": "Modern",
+      "years": "2010s",
+      "title": "Still copying",
+      "beat": "He appears across new Marvel stories as a coach and a rival."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He debuted in Avengers #195 in 1980.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His photographic reflexes let him mimic anyone's moves.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Fans love that he is a villain who basically gives other villains lessons.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "His signature gear is a shield and a sword.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is Taskmaster's main power?",
+      "options": [
+        "Photographic reflexes",
+        "Flight",
+        "Invisibility",
+        "Super strength"
+      ],
+      "answer": 0,
+      "why": "Photographic reflexes."
+    },
+    {
+      "q": "Which Avenger's shield does he copy?",
+      "options": [
+        "Thor",
+        "Captain America",
+        "Iron Man",
+        "Hulk"
+      ],
+      "answer": 1,
+      "why": "Captain America's."
+    },
+    {
+      "q": "What does Taskmaster wear on his face?",
+      "options": [
+        "A skull mask",
+        "A cowl with horns",
+        "A visor",
+        "Nothing"
+      ],
+      "answer": 0,
+      "why": "A white skull mask."
+    }
+  ],
+  "rivals": [
+    "captain-america",
+    "black-widow"
+  ],
+  "allies": [
+    "kingpin"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#2a4a8a",
+      "c2": "#e8e8e8",
+      "c3": "#d4202a"
+    },
+    "motif": "shadow",
+    "mood": "dark",
+    "tagline": "He has seen your moves and he will do them better."
+  },
+  "timeline": [
+    {
+      "year": 1980,
+      "kind": "debut",
+      "title": "Avengers #195",
+      "note": "Taskmaster debuts, created by David Michelinie and George Perez."
+    },
+    {
+      "year": 1980,
+      "kind": "comic",
+      "title": "Mimicking Captain America",
+      "note": "His fights with Captain America help define him."
+    },
+    {
+      "year": 2010,
+      "kind": "comic",
+      "title": "Solo miniseries",
+      "note": "A four-issue miniseries explores his past."
+    },
+    {
+      "year": 2018,
+      "kind": "legacy",
+      "title": "Still a mercenary",
+      "note": "He remains a popular supporting villain."
+    }
+  ],
+  "heat": 62,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Taskmaster_(comics)"
+  }
+}

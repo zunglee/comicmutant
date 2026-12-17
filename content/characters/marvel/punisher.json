@@ -1,0 +1,178 @@
+{
+  "slug": "punisher",
+  "name": "Punisher",
+  "realName": "Frank Castle",
+  "universe": "marvel",
+  "kind": "antihero",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A former Marine who wages a one-man war on crime after his family's murder. The Punisher is Marvel's best-known gun-wielding vigilante and a blunt, grim anti-hero.",
+  "origin": "Frank Castle first appeared in The Amazing Spider-Man #129 in 1974, created by Gerry Conway, John Romita Sr. and Ross Andru, as a rival to Spider-Man. Castle is a former Marine whose wife and children were killed after witnessing a mob hit in a park. He turns to violent justice, wearing a white skull on a black outfit and relying on guns and tactics instead of powers. Writers like Garth Ennis later made him a dark antihero. Many Marvel heroes disagree with his methods.",
+  "creators": [
+    "Gerry Conway (writer)",
+    "John Romita Sr. (artist)",
+    "Ross Andru (artist)"
+  ],
+  "firstAppearance": {
+    "title": "The Amazing Spider-Man",
+    "issue": "129",
+    "year": 1974
+  },
+  "powers": [
+    "Expert marksman and weapons master",
+    "Military and tactical training",
+    "Skilled hand-to-hand fighter",
+    "Relentless determination"
+  ],
+  "affiliations": [
+    "Thunderbolts",
+    "U.S. Marines"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1974",
+      "title": "Spider-Man's foe",
+      "beat": "The Punisher debuts as a hit man tricked into going after Spider-Man."
+    },
+    {
+      "era": "Origin",
+      "years": "1970s",
+      "title": "Family tragedy",
+      "beat": "His backstory shows Frank Castle losing his family and becoming a vigilante."
+    },
+    {
+      "era": "Solo series",
+      "years": "1986",
+      "title": "Mike Zeck",
+      "beat": "A limited series and then an ongoing series make Punisher a bigger star."
+    },
+    {
+      "era": "War Journal",
+      "years": "1988",
+      "title": "Carl Potts and Jim Lee",
+      "beat": "Punisher War Journal pairs him with new creative talent and shows his war on crime."
+    },
+    {
+      "era": "Punisher MAX",
+      "years": "2004",
+      "title": "Garth Ennis",
+      "beat": "Garth Ennis writes a grittier, adult version of Castle for the mature MAX imprint."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He began as a villain, not a hero, in a Spider-Man comic.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His chest skull emblem has become one of the most recognisable logos in comics.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Mike Zeck's 1986 limited series helped turn him from a Spider-Man guest star into a star of his own books.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Punisher is rarely friendly with other heroes because he does not follow their no-kill codes.",
+      "spice": 2
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In whose comic did the Punisher first appear?",
+      "options": [
+        "Spider-Man's",
+        "Batman's",
+        "Daredevil's",
+        "Captain America's"
+      ],
+      "answer": 0,
+      "why": "The Amazing Spider-Man."
+    },
+    {
+      "q": "What is the Punisher's real name?",
+      "options": [
+        "Logan",
+        "Frank Castle",
+        "Matt Murdock",
+        "Steve Rogers"
+      ],
+      "answer": 1,
+      "why": "Frank Castle."
+    },
+    {
+      "q": "What symbol does he wear on his chest?",
+      "options": [
+        "A star",
+        "A bat",
+        "A lightning bolt",
+        "A skull"
+      ],
+      "answer": 3,
+      "why": "A white skull."
+    },
+    {
+      "q": "Which writer is known for Punisher MAX?",
+      "options": [
+        "Stan Lee",
+        "Chris Claremont",
+        "Mark Waid",
+        "Garth Ennis"
+      ],
+      "answer": 3,
+      "why": "Garth Ennis."
+    }
+  ],
+  "rivals": [
+    "kingpin"
+  ],
+  "allies": [
+    "daredevil",
+    "spider-man"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#111111",
+      "c2": "#f4f4f4",
+      "c3": "#8c1c13"
+    },
+    "motif": "shadow",
+    "mood": "dark",
+    "tagline": "No powers, no mercy, one rule."
+  },
+  "timeline": [
+    {
+      "year": 1974,
+      "kind": "debut",
+      "title": "The Amazing Spider-Man #129",
+      "note": "Punisher debuts as an adversary of Spider-Man."
+    },
+    {
+      "year": 1986,
+      "kind": "comic",
+      "title": "Own series",
+      "note": "A Punisher limited series by Steven Grant and Mike Zeck launches."
+    },
+    {
+      "year": 1988,
+      "kind": "comic",
+      "title": "Punisher War Journal",
+      "note": "Punisher War Journal launches with writer Carl Potts and artist Jim Lee."
+    },
+    {
+      "year": 2004,
+      "kind": "comic",
+      "title": "Punisher MAX",
+      "note": "Garth Ennis begins a grim, mature-readers run."
+    }
+  ],
+  "heat": 84,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Punisher"
+  }
+}

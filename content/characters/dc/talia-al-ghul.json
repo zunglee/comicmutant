@@ -1,0 +1,178 @@
+{
+  "slug": "talia-al-ghul",
+  "name": "Talia al Ghul",
+  "realName": "Talia al Ghul",
+  "universe": "dc",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "summary": "The daughter of Ra's al Ghul, torn between her father's empire and her love for Batman.",
+  "origin": "Talia al Ghul is the daughter of Ra's al Ghul and a gifted fighter and strategist. Dennis O'Neil and Bob Brown introduced her in Detective Comics #411 in 1971. She falls in love with Batman and is torn between that love and her father's plan to remake the world. She is the mother of Damian Wayne, who debuted in 2006. The graphic novel Son of the Demon (1987) shows her wedding to Bruce Wayne.",
+  "creators": [
+    "Dennis O'Neil (writer)",
+    "Bob Brown (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Detective Comics",
+    "issue": "411",
+    "year": 1971
+  },
+  "powers": [
+    "Master strategist",
+    "Expert martial artist",
+    "Access to Lazarus Pit",
+    "Head of the League of Assassins"
+  ],
+  "affiliations": [
+    "League of Assassins",
+    "Leviathan",
+    "Society of Shadows"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1971",
+      "title": "Daughter of the Demon",
+      "beat": "Detective Comics #411 introduces Talia."
+    },
+    {
+      "era": "Wedding",
+      "years": "1987",
+      "title": "Son of the Demon",
+      "beat": "The graphic novel shows her union with Bruce."
+    },
+    {
+      "era": "Animated",
+      "years": "1992",
+      "title": "Off Balance",
+      "beat": "The animated series brings her to the screen."
+    },
+    {
+      "era": "Damian",
+      "years": "2006",
+      "title": "The son",
+      "beat": "Batman #655 introduces her son with Bruce."
+    },
+    {
+      "era": "Leviathan",
+      "years": "2010s",
+      "title": "New order",
+      "beat": "She builds a global army."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "She is the mother of Damian Wayne.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "She debuted in 1971.",
+      "spice": 1
+    },
+    {
+      "type": "myth",
+      "text": "She is always a villain.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Her relationship with Batman is one of the most debated in DC.",
+      "spice": 2
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who is her father?",
+      "options": [
+        "Joker",
+        "Ra's al Ghul",
+        "Lex Luthor",
+        "Darkseid"
+      ],
+      "answer": 1,
+      "why": "Ra's al Ghul."
+    },
+    {
+      "q": "Who is her son?",
+      "options": [
+        "Tim Drake",
+        "Jason Todd",
+        "Damian Wayne",
+        "Dick Grayson"
+      ],
+      "answer": 2,
+      "why": "Damian Wayne."
+    },
+    {
+      "q": "Which graphic novel shows her wedding?",
+      "options": [
+        "Year One",
+        "Hush",
+        "Long Halloween",
+        "Son of the Demon"
+      ],
+      "answer": 3,
+      "why": "Son of the Demon."
+    },
+    {
+      "q": "Which year did she debut?",
+      "options": [
+        "1971",
+        "1941",
+        "1999",
+        "2011"
+      ],
+      "answer": 0,
+      "why": "1971."
+    }
+  ],
+  "rivals": [
+    "batman"
+  ],
+  "allies": [
+    "ras-al-ghul",
+    "deathstroke"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#6b1f2a",
+      "c2": "#1b1b1b",
+      "c3": "#d4a017"
+    },
+    "motif": "shadow",
+    "mood": "dark",
+    "tagline": "Between a father's empire and a bat's heart."
+  },
+  "timeline": [
+    {
+      "year": 1971,
+      "kind": "debut",
+      "title": "The Demon's daughter",
+      "note": "Detective Comics #411 introduces Talia."
+    },
+    {
+      "year": 1987,
+      "kind": "comic",
+      "title": "Son of the Demon",
+      "note": "A graphic novel shows her marriage to Bruce."
+    },
+    {
+      "year": 1992,
+      "kind": "screen",
+      "title": "Off Balance",
+      "note": "The animated series presents her."
+    },
+    {
+      "year": 2006,
+      "kind": "turn",
+      "title": "Damian",
+      "note": "Batman #655 introduces her son."
+    }
+  ],
+  "heat": 65,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Talia_al_Ghul"
+  }
+}

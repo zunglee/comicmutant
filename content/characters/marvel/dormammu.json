@@ -1,0 +1,162 @@
+{
+  "slug": "dormammu",
+  "name": "Dormammu",
+  "universe": "marvel",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "The flaming-headed ruler of the Dark Dimension, Dormammu is Doctor Strange's greatest foe and a being who hungers to rule Earth.",
+  "origin": "Dormammu is a god-like sorcerer who rules the Dark Dimension, a realm of endless magic. Stan Lee and Steve Ditko introduced him in Strange Tales #126 in 1964, and he has battled Doctor Strange ever since. Dormammu's head is a swirling flame, and he commands mystic armies and dark magic. He is the uncle of Clea, who later becomes Strange's partner, and his schemes often involve trying to merge Earth with the Dark Dimension.",
+  "creators": [
+    "Stan Lee (writer)",
+    "Steve Ditko (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Strange Tales",
+    "issue": "126",
+    "year": 1964
+  },
+  "powers": [
+    "Vast mystic power",
+    "Flame control",
+    "Rules the Dark Dimension",
+    "Immortal being"
+  ],
+  "affiliations": [
+    "Dark Dimension",
+    "Mindless Ones"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1964",
+      "title": "The dark ruler",
+      "beat": "Dormammu appears in Strange Tales #126."
+    },
+    {
+      "era": "Strange",
+      "years": "1960s",
+      "title": "Strange vs Dormammu",
+      "beat": "Doctor Strange fights him for control."
+    },
+    {
+      "era": "Clea",
+      "years": "1960s",
+      "title": "Niece",
+      "beat": "Clea is his niece and later Strange's ally."
+    },
+    {
+      "era": "Defeats",
+      "years": "1970s",
+      "title": "Many defeats",
+      "beat": "He keeps scheming after defeats."
+    },
+    {
+      "era": "Modern",
+      "years": "2000s",
+      "title": "Still looming",
+      "beat": "He is still Strange's top enemy."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He is Clea's uncle.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He debuted in Strange Tales #126.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Fans love his flaming head.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His realm is the Dark Dimension.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What does Dormammu rule?",
+      "options": [
+        "Dark Dimension",
+        "Asgard",
+        "Atlantis",
+        "Latveria"
+      ],
+      "answer": 0,
+      "why": "The Dark Dimension."
+    },
+    {
+      "q": "Who is his niece?",
+      "options": [
+        "Clea",
+        "Wanda",
+        "Jean Grey",
+        "Storm"
+      ],
+      "answer": 0,
+      "why": "Clea."
+    },
+    {
+      "q": "Which hero is his main enemy?",
+      "options": [
+        "Doctor Strange",
+        "Thor",
+        "Hulk",
+        "Cap"
+      ],
+      "answer": 0,
+      "why": "Doctor Strange."
+    }
+  ],
+  "rivals": [
+    "doctor-strange"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#3a2a8a",
+      "c2": "#f2a22a",
+      "c3": "#101018"
+    },
+    "motif": "flame",
+    "mood": "dark",
+    "tagline": "A crown of fire over a kingdom of dark."
+  },
+  "timeline": [
+    {
+      "year": 1964,
+      "kind": "debut",
+      "title": "Strange Tales #126",
+      "note": "Dormammu debuts, created by Stan Lee and Steve Ditko."
+    },
+    {
+      "year": 1964,
+      "kind": "comic",
+      "title": "Clea debuts too",
+      "note": "Clea, Dormammu's niece, debuts in the same issue and later becomes a close ally of Strange."
+    },
+    {
+      "year": 1965,
+      "kind": "comic",
+      "title": "Strange vs Dormammu",
+      "note": "Doctor Strange keeps fighting him."
+    },
+    {
+      "year": 2016,
+      "kind": "legacy",
+      "title": "Still looming",
+      "note": "He remains Strange's top foe."
+    }
+  ],
+  "heat": 62,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Dormammu"
+  }
+}

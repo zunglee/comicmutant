@@ -1,0 +1,166 @@
+{
+  "slug": "mysterio",
+  "name": "Mysterio",
+  "realName": "Quentin Beck",
+  "universe": "marvel",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A special-effects wizard in a fishbowl helmet, Quentin Beck fakes miracles and nightmares to fool Spider-Man and the public.",
+  "origin": "Quentin Beck worked in film as a special-effects and stunt expert, and he decided his gifts for illusion were better used for crime. As Mysterio he wears a green costume and a fishbowl helmet that hides smoke and gas. Stan Lee and Steve Ditko created him in The Amazing Spider-Man #13 in 1964, and he became a regular enemy of Spider-Man, as well as a charter member of the Sinister Six. He relies on holograms, gas, robots and psychological tricks to make Spider-Man doubt his own mind.",
+  "creators": [
+    "Stan Lee (writer)",
+    "Steve Ditko (artist)"
+  ],
+  "firstAppearance": {
+    "title": "The Amazing Spider-Man",
+    "issue": "13",
+    "year": 1964
+  },
+  "powers": [
+    "Master of illusions and special effects",
+    "Hypnotic gases",
+    "Robotics and gadget work",
+    "Skilled stuntman"
+  ],
+  "affiliations": [
+    "Sinister Six"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1964",
+      "title": "The illusionist",
+      "beat": "Mysterio strikes in ASM #13 as a masked foe who uses movie tricks to make Spider-Man seem like a criminal."
+    },
+    {
+      "era": "Sinister Six",
+      "years": "1964",
+      "title": "The six villains",
+      "beat": "He joins the first Sinister Six in the Amazing Spider-Man Annual, an all-star team of Spider-Man's enemies."
+    },
+    {
+      "era": "Mind games",
+      "years": "1970s",
+      "title": "Messing with sanity",
+      "beat": "He repeatedly stages hallucinations in an effort to drive Spider-Man to a breakdown."
+    },
+    {
+      "era": "Other heroes",
+      "years": "1980s",
+      "title": "Not just for Spidey",
+      "beat": "Mysterio widens his target list and clashes with other Marvel heroes."
+    },
+    {
+      "era": "Legacy",
+      "years": "1990s",
+      "title": "A mantle passed",
+      "beat": "Others take up the Mysterio name, but the fishbowl helmet remains his best-known look."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Quentin Beck was a movie special-effects man before turning to crime.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He is a founding member of the Sinister Six.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "The fishbowl helmet is one of Marvel's most easily recognised villain designs.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "He is a master at making Spider-Man doubt what is real.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What does Mysterio wear on his head?",
+      "options": [
+        "A cowl",
+        "A fishbowl helmet",
+        "A crown",
+        "A mask with horns"
+      ],
+      "answer": 1,
+      "why": "A fishbowl helmet."
+    },
+    {
+      "q": "What was Quentin Beck's job before crime?",
+      "options": [
+        "Special effects artist",
+        "Doctor",
+        "Pilot",
+        "Teacher"
+      ],
+      "answer": 0,
+      "why": "He worked in special effects."
+    },
+    {
+      "q": "Which team is Mysterio a founding member of?",
+      "options": [
+        "Sinister Six",
+        "Avengers",
+        "Fantastic Four",
+        "Hellfire Club"
+      ],
+      "answer": 0,
+      "why": "The Sinister Six."
+    }
+  ],
+  "rivals": [
+    "spider-man",
+    "daredevil"
+  ],
+  "allies": [
+    "doctor-octopus",
+    "vulture"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#1f8f5a",
+      "c2": "#4a2a8a",
+      "c3": "#d4af37"
+    },
+    "motif": "magic",
+    "mood": "dark",
+    "tagline": "The greatest show on Earth, and it is all fake."
+  },
+  "timeline": [
+    {
+      "year": 1964,
+      "kind": "debut",
+      "title": "ASM #13",
+      "note": "Mysterio debuts in the pages of Amazing Spider-Man, created by Stan Lee and Steve Ditko."
+    },
+    {
+      "year": 1964,
+      "kind": "comic",
+      "title": "Sinister Six",
+      "note": "He joins the first Sinister Six."
+    },
+    {
+      "year": 1994,
+      "kind": "screen",
+      "title": "Animated Spider-Man",
+      "note": "Spider-Man: The Animated Series brings him to TV."
+    },
+    {
+      "year": 2020,
+      "kind": "legacy",
+      "title": "Still iconic",
+      "note": "The fishbowl helmet remains a classic villain look."
+    }
+  ],
+  "heat": 55,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Mysterio"
+  }
+}

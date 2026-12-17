@@ -1,0 +1,176 @@
+{
+  "slug": "deadpool",
+  "name": "Deadpool",
+  "realName": "Wade Winston Wilson",
+  "universe": "marvel",
+  "kind": "antihero",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A wisecracking mercenary who knows he is in a comic. Deadpool heals from almost anything, talks to the reader and fights with swords and guns.",
+  "origin": "Deadpool debuted in New Mutants #98 in 1991, created by Rob Liefeld and Fabian Nicieza. Wade Wilson is a mercenary cured of cancer by a procedure that gives him a healing factor but scars his body and mind. Early on he is a villain-for-hire, but over time he becomes a darkly funny anti-hero who breaks the fourth wall and argues with the voices in his head. His red-and-black costume, twin katanas and endless wisecracks make him one of Marvel's most popular characters.",
+  "creators": [
+    "Rob Liefeld (artist)",
+    "Fabian Nicieza (writer)"
+  ],
+  "firstAppearance": {
+    "title": "The New Mutants",
+    "issue": "98",
+    "year": 1991
+  },
+  "powers": [
+    "Rapid healing factor",
+    "Expert swordsman and marksman",
+    "Skilled hand-to-hand fighter",
+    "Fourth-wall awareness"
+  ],
+  "affiliations": [
+    "X-Force",
+    "Avengers",
+    "Mercs for Money"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1991",
+      "title": "Mercenary",
+      "beat": "Deadpool first appears as a mercenary hired to fight the New Mutants."
+    },
+    {
+      "era": "Miniseries",
+      "years": "1993",
+      "title": "Own book",
+      "beat": "Deadpool gets his own miniseries, The Circle Chase, in 1993, and an ongoing series follows in 1997."
+    },
+    {
+      "era": "Ongoing",
+      "years": "1997",
+      "title": "Joe Kelly",
+      "beat": "Joe Kelly writes the series that defines Deadpool's comic tone."
+    },
+    {
+      "era": "Kills the Universe",
+      "years": "2011",
+      "title": "Cullen Bunn",
+      "beat": "Deadpool Kills the Marvel Universe takes the character on a bloody comic rampage."
+    },
+    {
+      "era": "Avenger",
+      "years": "2010s",
+      "title": "Unexpected team-up",
+      "beat": "Deadpool joins heroes on various teams, often to everyone's surprise."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Wade Wilson's name is a nod to DC's Deathstroke, Slade Wilson, whom he was designed to riff on.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "The white eye patches on his mask stretch and squint to show his mood in much of the art.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "He began as a villain-for-hire before becoming a fan-favourite anti-hero.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He is famous for speaking to the reader in captions that only he can see.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In which comic did Deadpool first appear?",
+      "options": [
+        "New Mutants",
+        "X-Men",
+        "Avengers",
+        "Iron Man"
+      ],
+      "answer": 0,
+      "why": "The New Mutants #98."
+    },
+    {
+      "q": "What is Deadpool's special ability?",
+      "options": [
+        "Telepathy",
+        "Flight",
+        "Healing factor",
+        "Invisibility"
+      ],
+      "answer": 2,
+      "why": "A rapid healing factor."
+    },
+    {
+      "q": "Which weapons does he usually carry?",
+      "options": [
+        "Bows",
+        "Shields",
+        "Katanas and guns",
+        "Hammers"
+      ],
+      "answer": 2,
+      "why": "Twin katanas and guns."
+    },
+    {
+      "q": "Who created Deadpool?",
+      "options": [
+        "Stan Lee and Jack Kirby",
+        "Frank Miller and Klaus Janson",
+        "Todd McFarlane and David Michelinie",
+        "Rob Liefeld and Fabian Nicieza"
+      ],
+      "answer": 3,
+      "why": "Rob Liefeld and Fabian Nicieza."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "wolverine",
+    "spider-man"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#c2121a",
+      "c2": "#111111",
+      "c3": "#f5f5f5"
+    },
+    "motif": "chaos",
+    "mood": "dark",
+    "tagline": "He knows this is a comic. He does not care."
+  },
+  "timeline": [
+    {
+      "year": 1991,
+      "kind": "debut",
+      "title": "New Mutants #98",
+      "note": "Deadpool debuts as a mercenary opposing the New Mutants."
+    },
+    {
+      "year": 1993,
+      "kind": "comic",
+      "title": "Own miniseries",
+      "note": "The Circle Chase, by Fabian Nicieza and Joe Madureira, is his first miniseries."
+    },
+    {
+      "year": 1997,
+      "kind": "comic",
+      "title": "Ongoing series",
+      "note": "Joe Kelly begins writing a long-running Deadpool ongoing series."
+    },
+    {
+      "year": 2011,
+      "kind": "comic",
+      "title": "Kills the Marvel Universe",
+      "note": "Cullen Bunn writes a wild, bloody miniseries."
+    }
+  ],
+  "heat": 95,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Deadpool"
+  }
+}

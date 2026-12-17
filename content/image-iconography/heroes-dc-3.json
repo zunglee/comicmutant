@@ -1,0 +1,432 @@
+[
+  {
+    "slug": "bane",
+    "gender": "m",
+    "adult": true,
+    "subject": "Bane, a hugely muscled brute in a wrestler's mask with tubes pumping into it.",
+    "look": "Enormous, impossibly muscular build towering over everyone. Brown-tan leather-textured luchador mask covering the whole head with exposed eyes and mouth, thick green tubes running from the back of the mask to the neck. Sleeveless brown-and-tan wrestler's singlet with wide belts at the waist, bare thick arms with wrist wraps, dark trousers and boots.",
+    "must": [
+      "luchador mask with eye holes",
+      "green tubes into the back of the head",
+      "enormous muscular arms",
+      "brown leather singlet",
+      "wide belt"
+    ],
+    "avoid": [
+      "cape",
+      "suit and tie"
+    ],
+    "pose": "Standing tall and upright, arms relaxed and shoulders broad, menacing and calm.",
+    "setting": "Gloomy stone prison courtyard at dusk.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Bane_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "poison-ivy",
+    "gender": "f",
+    "adult": true,
+    "subject": "Poison Ivy, a red-haired woman in a green leaf costume wreathed in vines.",
+    "look": "Slender figure with long wavy red hair and pale skin with a faint green tint, bright green lipstick and green eye makeup. Costume made of overlapping green leaves forming a leotard, with leaf-lined green gloves and thigh-high boots, and green vines curling around her arms and legs.",
+    "must": [
+      "long red hair",
+      "green leaf-covered costume",
+      "vines wrapped around her limbs",
+      "green lips",
+      "pale skin"
+    ],
+    "avoid": [
+      "red costume"
+    ],
+    "pose": "Standing tall and upright, one hand raised with a vine curling around it, elegant and poised.",
+    "setting": "Overgrown greenhouse full of giant flowers.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Pamela_Isley_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "two-face",
+    "gender": "m",
+    "adult": true,
+    "subject": "Two-Face, a man in a split suit, one half ruined face and one half handsome.",
+    "look": "Tall man in his forties with a perfectly split look. The right side is a handsome clean-shaven face with neat dark hair; the left side is scarred pink-and-white tissue with a bared grin and wild white hair. Suit is split down the middle: grey-white on one side and black on the other, matching tie and shoe halves. He holds a large silver coin in one hand.",
+    "must": [
+      "face split half normal half scarred",
+      "suit split in two colours",
+      "silver coin in one hand",
+      "scarred white hair"
+    ],
+    "avoid": [
+      "capes"
+    ],
+    "pose": "Standing tall and upright, coin held up between thumb and finger, calm and menacing.",
+    "setting": "Dim courtroom steps at night, empty and simple.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Harvey_Dent_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "the-penguin",
+    "gender": "m",
+    "adult": true,
+    "subject": "The Penguin, a short round man in a tuxedo with a top hat and monocle.",
+    "look": "Short, stout man with a long beaked nose, pale skin and slicked-back black hair. Black tailcoat tuxedo with a white shirt front and bow tie, black top hat, a single monocle on one eye, spats, and a long thin black umbrella held in one hand.",
+    "must": [
+      "black top hat",
+      "monocle",
+      "long beaked nose",
+      "tuxedo with tails",
+      "black umbrella"
+    ],
+    "avoid": [
+      "tall slim build"
+    ],
+    "pose": "Standing tall and upright, umbrella planted like a cane, chin lifted, proud.",
+    "setting": "Elegant dark nightclub interior with blue lighting.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Oswald_Cobblepot_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "the-riddler",
+    "gender": "m",
+    "adult": true,
+    "subject": "The Riddler, a slender man in a green suit covered in question marks.",
+    "look": "Slim man with slicked-back dark hair, a small black domino mask and a sly grin. Bright green suit and green bowler hat covered in black question marks, purple tie, green gloves, and a cane topped with a question mark held in one hand.",
+    "must": [
+      "green suit with question marks",
+      "green bowler hat",
+      "domino mask",
+      "question-mark cane",
+      "purple tie"
+    ],
+    "avoid": [
+      "red costume"
+    ],
+    "pose": "Standing tall and upright, cane held in front, other hand on hip, smug.",
+    "setting": "Rooftop at night with a pale moon.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Edward_Nygma_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "scarecrow",
+    "gender": "m",
+    "adult": true,
+    "subject": "Scarecrow, a gaunt man in a burlap sack mask and a ragged hat.",
+    "look": "Tall, very thin figure. Burlap sack mask with stitched mouth and hollow dark eyes, a battered brown floppy hat with straw poking out, a patched brown coat, ragged gloves with straw sticking out, and worn trousers. Straw spills from sleeves and neck.",
+    "must": [
+      "burlap sack mask with stitched grin",
+      "brown floppy hat",
+      "straw poking from sleeves",
+      "thin gaunt build",
+      "ragged patched coat"
+    ],
+    "avoid": [
+      "bright costume"
+    ],
+    "pose": "Standing tall and upright, arms loose at his sides, head tilted slightly.",
+    "setting": "Misty cornfield at dusk with a pale moon.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Jonathan_Crane_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "mr-freeze",
+    "gender": "m",
+    "adult": true,
+    "subject": "Mr. Freeze, a man in a bulky blue-silver cryo suit with a glass dome helmet.",
+    "look": "Large armoured figure. Silver-and-blue insulated suit with a clear glass dome helmet showing a bald head with white-blue skin and small round goggles. Glowing blue chest-mounted panel, thick gloves and boots, and a frost-covered silver freeze gun held in one hand.",
+    "must": [
+      "glass dome helmet",
+      "bald pale blue head",
+      "silver-blue armoured suit",
+      "glowing blue chest panel",
+      "freeze gun"
+    ],
+    "avoid": [
+      "flames"
+    ],
+    "pose": "Standing tall and upright, freeze gun lowered, cold mist around his boots.",
+    "setting": "Ice cavern with glittering frozen walls.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Victor_Fries_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "killer-croc",
+    "gender": "m",
+    "adult": true,
+    "subject": "Killer Croc, a towering green reptilian man with a crocodile snout and jagged teeth.",
+    "look": "Huge, hulking build over seven feet tall. Dark green scaly skin all over, a long snout-like jaw full of sharp teeth, yellow slit eyes and ridged brow. Wears only tattered dark brown shorts, with clawed hands and bare feet.",
+    "must": [
+      "green scaly skin",
+      "crocodile snout with sharp teeth",
+      "yellow reptilian eyes",
+      "hulking build",
+      "tattered shorts"
+    ],
+    "avoid": [
+      "clothing on torso"
+    ],
+    "pose": "Standing tall and upright, arms hanging at his sides, powerful and menacing.",
+    "setting": "Gloomy sewer tunnel with dripping water.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Waylon_Jones_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "clayface",
+    "gender": "m",
+    "adult": true,
+    "subject": "Clayface, a hulking figure of wet brown clay with a rough face.",
+    "look": "A towering muscular man whose whole body is sculpted from glossy wet brown clay, with a smooth featureless-looking face, heavy brow and drips of mud. He wears dark clay-brown shorts that are part of his body, and his hands can reshape into blades.",
+    "must": [
+      "brown clay body",
+      "lumpy sculpted face",
+      "drips of clay",
+      "broad build"
+    ],
+    "avoid": [
+      "clothing"
+    ],
+    "pose": "Standing tall and upright, one arm shaped into a blade, menacing calm.",
+    "setting": "Dark film studio set with plain walls.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Basil_Karlo_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "talia-al-ghul",
+    "gender": "f",
+    "adult": true,
+    "subject": "Talia al Ghul, a dark-haired woman in a black and crimson assassin's outfit.",
+    "look": "Slender woman with long black hair, dark eyes and olive skin. Black form-fitting assassin outfit with crimson sash and trim, gold armguards, a short dark cloak and tall boots; a gold ornament at the collar.",
+    "must": [
+      "long black hair",
+      "black and crimson outfit",
+      "gold armguards",
+      "short cloak"
+    ],
+    "avoid": [
+      "blond hair"
+    ],
+    "pose": "Standing tall and upright, one hand resting on her sword hilt, regal and poised.",
+    "setting": "Desert fortress terrace at dusk.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Talia_al_Ghul_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "captain-cold",
+    "gender": "m",
+    "adult": true,
+    "subject": "Captain Cold, a man in a blue parka with a fur hood and big goggles.",
+    "look": "Stocky man hidden by a thick blue parka with a white fur-trimmed hood, large blue goggles, blue gloves and heavy boots, with a belt. Holds a chunky blue-and-silver cold gun in one hand.",
+    "must": [
+      "blue parka with white fur hood",
+      "blue goggles",
+      "cold gun in one hand",
+      "heavy gloves"
+    ],
+    "avoid": [
+      "bare skin"
+    ],
+    "pose": "Standing tall and upright, gun lowered, frost curling at his feet.",
+    "setting": "Snowy mountain with falling snow.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Leonard_Snart_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "gorilla-grodd",
+    "gender": "m",
+    "adult": true,
+    "subject": "Gorilla Grodd, a giant silverback gorilla with a bulging brain.",
+    "look": "Massive gorilla, broad chest, dark grey-brown fur and a prominent forehead with a large swollen brain showing slightly. Deep-set intelligent eyes. Wears a dark purple cape fastened at the neck and a thin gold collar.",
+    "must": [
+      "silverback gorilla",
+      "large brain under forehead",
+      "purple cape",
+      "intelligent eyes"
+    ],
+    "avoid": [
+      "human face"
+    ],
+    "pose": "Standing tall and upright, arms crossed on chest, regal.",
+    "setting": "Lush jungle city with stone towers.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Grodd_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "cheetah",
+    "gender": "f",
+    "adult": true,
+    "subject": "Cheetah, a woman covered in spotted fur with feline ears and claws.",
+    "look": "Athletic woman with tawny gold fur covering her body marked with black spots, a cat-like face with golden eyes, pointed ears and a long tail. Blonde-brown hair; she wears only fur as a body, with long black claws on her hands.",
+    "must": [
+      "spotted golden fur",
+      "feline face and ears",
+      "long tail",
+      "black claws",
+      "golden eyes"
+    ],
+    "avoid": [
+      "clothing"
+    ],
+    "pose": "Standing tall and upright, hands curled with claws out, poised.",
+    "setting": "Jungle ruins with vines.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Barbara_Minerva_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "doomsday",
+    "gender": "m",
+    "adult": true,
+    "subject": "Doomsday, a towering grey creature covered with bone spikes.",
+    "look": "Gigantic, hugely muscled figure with pale grey skin, white-grey bone spikes along the elbows, knees and spine, a ridged brow, a white mane of hair and fierce red eyes. Wears torn dark trousers with wrist cuffs.",
+    "must": [
+      "pale grey skin",
+      "bone spikes on elbows and knees",
+      "white mane",
+      "red eyes",
+      "hulking size"
+    ],
+    "avoid": [
+      "cape"
+    ],
+    "pose": "Standing tall and upright, arms hanging, spikes bristling, imposing.",
+    "setting": "Barren ruined plain with broken stone.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Doomsday_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "general-zod",
+    "gender": "m",
+    "adult": true,
+    "subject": "General Zod, a Kryptonian general in a dark armoured uniform with a cape.",
+    "look": "Tall man with short black hair, a goatee and cold dark eyes. Black armoured military uniform with a silver chest crest of Krypton, silver trim, gloves and boots, and a long black cape.",
+    "must": [
+      "black armoured uniform",
+      "long black cape",
+      "goatee",
+      "silver chest crest"
+    ],
+    "avoid": [
+      "blue Superman suit"
+    ],
+    "pose": "Standing tall and upright, hands behind his back, chin raised, commanding.",
+    "setting": "Alien ruined city under a red sky.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Dru-Zod_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "black-manta",
+    "gender": "m",
+    "adult": true,
+    "subject": "Black Manta, a man in a black diving suit with a huge red-lensed helmet.",
+    "look": "Muscular build. Sleek black armoured suit with orange accents, a large round black helmet with two big glowing red eye lenses, an orange chest harness, gloves and boots. One hand holds a black trident-style weapon.",
+    "must": [
+      "round black helmet with red lenses",
+      "black armoured suit",
+      "orange accents",
+      "chest harness"
+    ],
+    "avoid": [
+      "bare face"
+    ],
+    "pose": "Standing tall and upright, weapon planted beside him, calm.",
+    "setting": "Underwater ocean floor with dark water.",
+    "sources": [
+      "https://dc.fandom.com/wiki/David_Hyde_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "deadshot",
+    "gender": "m",
+    "adult": true,
+    "subject": "Deadshot, a masked man in a red and white suit with a targeting monocle.",
+    "look": "Lean, athletic man in a red bodysuit with white armoured shoulders, chest and thigh pads, a red mask covering the head with a gold targeting monocle over one eye, wrist-mounted pistols on both forearms, and black gloves and boots.",
+    "must": [
+      "red and white suit",
+      "targeting monocle on one eye",
+      "wrist-mounted guns",
+      "red mask"
+    ],
+    "avoid": [
+      "cape"
+    ],
+    "pose": "Standing tall and upright, one arm extended with a wrist gun aimed forward, other relaxed.",
+    "setting": "Rooftop at night.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Floyd_Lawton_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "lobo",
+    "gender": "m",
+    "adult": true,
+    "subject": "Lobo, a huge white-skinned biker with long black hair and red eyes.",
+    "look": "Giant muscular man with chalk-white skin, black face markings around the eyes, glowing red eyes, long wild black hair. Wears black leather biker vest with chains, studded gloves and boots, black pants, and a heavy chain across his chest. A chain hook in one hand.",
+    "must": [
+      "chalk-white skin",
+      "long black hair",
+      "red eyes with black markings",
+      "biker vest and chains"
+    ],
+    "avoid": [
+      "cape"
+    ],
+    "pose": "Standing tall and upright, chain looped in one hand, arrogant, chest out.",
+    "setting": "Asteroid field in deep space.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Lobo_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "solomon-grundy",
+    "gender": "m",
+    "adult": true,
+    "subject": "Solomon Grundy, a hulking pale-grey zombie in a torn suit.",
+    "look": "Gigantic man with chalk-grey skin, a bald scarred head, sunken eyes and stitched flesh. Torn, ragged dark suit hanging in tatters with a few mouldy bits of cloth around the waist, bare clenched fists.",
+    "must": [
+      "chalk-grey skin",
+      "bald scarred head",
+      "sunken eyes",
+      "tattered dark suit"
+    ],
+    "avoid": [
+      "bright colours"
+    ],
+    "pose": "Standing tall and upright, arms hanging, head lowered, looming.",
+    "setting": "Misty swamp with dead trees.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Solomon_Grundy_(New_Earth)"
+    ]
+  },
+  {
+    "slug": "killer-frost",
+    "gender": "f",
+    "adult": true,
+    "subject": "Killer Frost, a woman with pale blue skin and icy white hair.",
+    "look": "Slender woman with icy blue-white skin, long white hair, glowing pale blue eyes. Costume is a white-and-ice-blue bodysuit with frosty crystal shoulders, white gloves and boots, with frost spreading across her hands.",
+    "must": [
+      "pale blue skin",
+      "icy white hair",
+      "white and ice-blue costume",
+      "frost on her hands"
+    ],
+    "avoid": [
+      "red costume"
+    ],
+    "pose": "Standing tall and upright, one hand raised with frost swirling in her palm, graceful.",
+    "setting": "Snowy mountain at dusk.",
+    "sources": [
+      "https://dc.fandom.com/wiki/Crystal_Frost_(New_Earth)"
+    ]
+  }
+]

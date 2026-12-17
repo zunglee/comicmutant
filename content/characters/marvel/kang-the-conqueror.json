@@ -1,0 +1,164 @@
+{
+  "slug": "kang-the-conqueror",
+  "name": "Kang the Conqueror",
+  "realName": "Nathaniel Richards",
+  "universe": "marvel",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A time-traveling tyrant from the 31st century, Kang has conquered whole eras and tried to take over the Avengers' timeline.",
+  "origin": "Nathaniel Richards is a descendant of Reed Richards who found a time machine in the 30th century and became a conqueror. As Kang he uses futuristic weapons to rule different eras. Stan Lee and Jack Kirby introduced Kang in The Avengers #8 in 1963, having first used the same man as Rama-Tut in Fantastic Four #19 earlier that year. He is a major Avengers enemy and has also gone by names like Immortus and Iron Lad. He carries advanced weaponry and a cunning mind.",
+  "creators": [
+    "Stan Lee (writer)",
+    "Jack Kirby (artist)"
+  ],
+  "firstAppearance": {
+    "title": "The Avengers",
+    "issue": "8",
+    "year": 1963
+  },
+  "powers": [
+    "Time travel",
+    "Advanced futuristic weaponry",
+    "Genius strategist",
+    "Armor with force fields"
+  ],
+  "affiliations": [
+    "Legion of the Unliving",
+    "Council of Kangs"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1963",
+      "title": "The conqueror arrives",
+      "beat": "Kang first appears in The Avengers #8 and takes on Earth's mightiest heroes."
+    },
+    {
+      "era": "Rama-Tut",
+      "years": "1963",
+      "title": "Earlier self",
+      "beat": "The same man appeared as Rama-Tut in Fantastic Four #19."
+    },
+    {
+      "era": "Celestial Madonna",
+      "years": "1970s",
+      "title": "Epic saga",
+      "beat": "His plots drive the Avengers through time."
+    },
+    {
+      "era": "Avengers Forever",
+      "years": "1998",
+      "title": "Time stories",
+      "beat": "The Avengers Forever series looks at many versions of Kang."
+    },
+    {
+      "era": "Young Avengers",
+      "years": "2005",
+      "title": "Iron Lad",
+      "beat": "A young version of Kang appears as Iron Lad."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Kang is a descendant of Reed Richards.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He has used the names Rama-Tut and Immortus.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Fans love how many versions of Kang exist.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "He first appeared in The Avengers #8.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which hero is Kang related to?",
+      "options": [
+        "Reed Richards",
+        "Tony Stark",
+        "Thor",
+        "Hulk"
+      ],
+      "answer": 0,
+      "why": "Reed Richards."
+    },
+    {
+      "q": "What is Kang's main power?",
+      "options": [
+        "Time travel",
+        "Flight",
+        "Invisibility",
+        "Mind control"
+      ],
+      "answer": 0,
+      "why": "Time travel."
+    },
+    {
+      "q": "What alias did Kang use earlier?",
+      "options": [
+        "Rama-Tut",
+        "Doctor Doom",
+        "Loki",
+        "Ultron"
+      ],
+      "answer": 0,
+      "why": "Rama-Tut."
+    }
+  ],
+  "rivals": [
+    "iron-man",
+    "captain-america"
+  ],
+  "allies": [],
+  "theme": {
+    "palette": {
+      "c1": "#6a2a9a",
+      "c2": "#2a7a3a",
+      "c3": "#d4af37"
+    },
+    "motif": "tech",
+    "mood": "dark",
+    "tagline": "He has seen how it ends and wants to change it."
+  },
+  "timeline": [
+    {
+      "year": 1963,
+      "kind": "debut",
+      "title": "Fantastic Four #19",
+      "note": "The man who becomes Kang first appears as Rama-Tut."
+    },
+    {
+      "year": 1963,
+      "kind": "comic",
+      "title": "Avengers #8",
+      "note": "Kang debuts as an Avengers enemy."
+    },
+    {
+      "year": 1998,
+      "kind": "comic",
+      "title": "Avengers Forever",
+      "note": "A series explores many Kang timelines."
+    },
+    {
+      "year": 2005,
+      "kind": "turn",
+      "title": "Iron Lad",
+      "note": "A teenage Kang joins the Young Avengers."
+    }
+  ],
+  "heat": 60,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Kang_the_Conqueror"
+  }
+}

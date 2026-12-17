@@ -1,0 +1,180 @@
+{
+  "slug": "ms-marvel-kamala-khan",
+  "name": "Ms. Marvel (Kamala Khan)",
+  "realName": "Kamala Khan",
+  "universe": "marvel",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A Pakistani-American teen from Jersey City who grows, stretches and shapeshifts. Kamala Khan is a fan of the Avengers who suddenly becomes one of Marvel's most beloved young heroes.",
+  "origin": "Kamala Khan is a sixteen-year-old from Jersey City, a huge fan of Carol Danvers and of the Avengers, and a writer of superhero fan fiction. A strange mist awakens her powers, and she picks up the Ms. Marvel name with a costume she sews from a burkini and a scarf. She first appeared in Captain Marvel #14 in 2013 and got her own series in 2014, created by Sana Amanat, Stephen Wacker, G. Willow Wilson and Adrian Alphona. Kamala's stretching, embiggening powers are matched by her warmth, humour and sense of duty to her neighbourhood.",
+  "creators": [
+    "Sana Amanat",
+    "Stephen Wacker",
+    "G. Willow Wilson (writer)",
+    "Adrian Alphona (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Captain Marvel",
+    "issue": "14",
+    "year": 2013
+  },
+  "powers": [
+    "Polymorph: stretching, growing and shrinking",
+    "Shapeshifting",
+    "Rapid healing",
+    "Quick thinker and gifted writer"
+  ],
+  "affiliations": [
+    "Avengers",
+    "Champions",
+    "Inhumans"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "2013",
+      "title": "Meet Kamala",
+      "beat": "Kamala Khan debuts in Captain Marvel #14, a New Jersey teen who admires Captain Marvel."
+    },
+    {
+      "era": "Own series",
+      "years": "2014",
+      "title": "No Normal",
+      "beat": "Ms. Marvel #1 follows Kamala as she gets her powers and learns to balance heroics with school and family."
+    },
+    {
+      "era": "Avengers",
+      "years": "2015",
+      "title": "Joining the team",
+      "beat": "Kamala joins the Avengers in the all-new, all-different roster, where she fan-girls over her teammates."
+    },
+    {
+      "era": "Champions",
+      "years": "2016",
+      "title": "Young heroes",
+      "beat": "She co-founds the Champions, a team of teenage heroes who step up when adults fall short."
+    },
+    {
+      "era": "Neighbourhood hero",
+      "years": "2014–2019",
+      "title": "Home first",
+      "beat": "Her series keeps its focus on her family, friends and Jersey City, even as her adventures get bigger."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Marvel promoted her as the first Muslim character to headline her own comic series.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "Kamala is a fan fiction writer, and in the story she writes Avengers fan stories.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Her first costume is made from a burkini-style outfit, a scarf and a gold lightning bolt she designs herself.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Her gold lightning bolt echoes the emblem on Carol Danvers' earlier Ms. Marvel costume.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which hero does Kamala idolise before becoming Ms. Marvel?",
+      "options": [
+        "Black Widow",
+        "Captain Marvel",
+        "Storm",
+        "Thor"
+      ],
+      "answer": 1,
+      "why": "Carol Danvers, Captain Marvel."
+    },
+    {
+      "q": "Where does Kamala Khan live?",
+      "options": [
+        "Brooklyn",
+        "Gotham",
+        "Jersey City",
+        "Los Angeles"
+      ],
+      "answer": 2,
+      "why": "Jersey City, New Jersey."
+    },
+    {
+      "q": "What does Kamala love to write?",
+      "options": [
+        "Songs",
+        "Newspapers",
+        "Poems",
+        "Fan fiction"
+      ],
+      "answer": 3,
+      "why": "She writes superhero fan fiction."
+    },
+    {
+      "q": "What team did Kamala co-found in 2016?",
+      "options": [
+        "The Thunderbolts",
+        "The Defenders",
+        "The Invaders",
+        "The Champions"
+      ],
+      "answer": 3,
+      "why": "The Champions."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "captain-marvel",
+    "spider-man",
+    "iron-man"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#1f5aa6",
+      "c2": "#d7263d",
+      "c3": "#f5c518"
+    },
+    "motif": "bolt",
+    "mood": "light",
+    "tagline": "Big heart, bigger fists, small-town hero."
+  },
+  "timeline": [
+    {
+      "year": 2013,
+      "kind": "debut",
+      "title": "Meet Kamala",
+      "note": "Captain Marvel #14 introduces Kamala Khan."
+    },
+    {
+      "year": 2014,
+      "kind": "comic",
+      "title": "Ms. Marvel #1",
+      "note": "Her own series launches with writer G. Willow Wilson and artist Adrian Alphona."
+    },
+    {
+      "year": 2015,
+      "kind": "turn",
+      "title": "Avengers member",
+      "note": "Kamala joins the Avengers in the all-new lineup.",
+      "with": "iron-man"
+    },
+    {
+      "year": 2016,
+      "kind": "legacy",
+      "title": "Champions",
+      "note": "She co-founds the Champions, a team of young heroes."
+    }
+  ],
+  "heat": 82,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Kamala_Khan"
+  }
+}

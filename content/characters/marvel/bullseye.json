@@ -1,0 +1,166 @@
+{
+  "slug": "bullseye",
+  "name": "Bullseye",
+  "realName": "Benjamin Poindexter",
+  "universe": "marvel",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A hired killer who never misses, Bullseye can turn any object into a deadly projectile and is Daredevil's most personal enemy.",
+  "origin": "Bullseye can hit any target with almost any thrown object, from playing cards to paperclips. The character first appeared as a hired killer in Daredevil #131 in 1976, created by Marv Wolfman and John Romita Sr., and later stories tied him to the Kingpin's operations. He is best known for killing Daredevil's love interest Elektra in Frank Miller's 1982 run, a crime that made him Daredevil's chief nemesis. Norman Osborn later gave him a Hawkeye costume in Dark Avengers, a twisted take on a hero's identity.",
+  "creators": [
+    "Marv Wolfman (writer)",
+    "John Romita Sr. (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Daredevil",
+    "issue": "131",
+    "year": 1976
+  },
+  "powers": [
+    "Perfect aim with any object",
+    "Skilled martial artist",
+    "Enhanced reflexes",
+    "Expert marksman"
+  ],
+  "affiliations": [
+    "Kingpin's operation",
+    "Dark Avengers"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1976",
+      "title": "A killer is born",
+      "beat": "Bullseye debuts in Daredevil #131 and shows he can turn any object into a weapon."
+    },
+    {
+      "era": "Elektra",
+      "years": "1982",
+      "title": "A hero's loss",
+      "beat": "In Frank Miller's Daredevil run he kills Elektra, a turning point in the series."
+    },
+    {
+      "era": "Kingpin",
+      "years": "1980s",
+      "title": "Kingpin's hitman",
+      "beat": "He works for Wilson Fisk and returns in different stories as a hired killer."
+    },
+    {
+      "era": "Dark Avengers",
+      "years": "2009",
+      "title": "Hawkeye",
+      "beat": "Norman Osborn dresses Bullseye as a hero in Dark Avengers."
+    },
+    {
+      "era": "Modern",
+      "years": "2010s",
+      "title": "Back again",
+      "beat": "He remains Daredevil's most dangerous personal enemy."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He is best known for killing Elektra.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "Playing cards are among his signature weapons.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Fans think Bullseye is one of Marvel's most dangerous non-powered villains.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "Dark Avengers had him pose as Hawkeye.",
+      "spice": 2
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who did Bullseye kill in Frank Miller's run?",
+      "options": [
+        "Karen Page",
+        "Elektra",
+        "Foggy Nelson",
+        "Black Widow"
+      ],
+      "answer": 1,
+      "why": "Elektra."
+    },
+    {
+      "q": "What kind of aim does Bullseye have?",
+      "options": [
+        "Perfect",
+        "Average",
+        "Random",
+        "None"
+      ],
+      "answer": 0,
+      "why": "Perfect aim."
+    },
+    {
+      "q": "Which hero is Bullseye's main enemy?",
+      "options": [
+        "Daredevil",
+        "Spider-Man",
+        "Thor",
+        "Hulk"
+      ],
+      "answer": 0,
+      "why": "Daredevil."
+    }
+  ],
+  "rivals": [
+    "daredevil",
+    "black-widow"
+  ],
+  "allies": [
+    "kingpin"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#1a2a6a",
+      "c2": "#d8d8d8",
+      "c3": "#d4202a"
+    },
+    "motif": "shadow",
+    "mood": "dark",
+    "tagline": "Aim is his only religion."
+  },
+  "timeline": [
+    {
+      "year": 1976,
+      "kind": "debut",
+      "title": "Daredevil #131",
+      "note": "Bullseye debuts, created by Marv Wolfman and John Romita Sr."
+    },
+    {
+      "year": 1982,
+      "kind": "death",
+      "title": "Elektra's fate",
+      "note": "Bullseye kills Elektra in Daredevil #181."
+    },
+    {
+      "year": 2009,
+      "kind": "turn",
+      "title": "Dark Avengers",
+      "note": "Norman Osborn dresses him as Hawkeye."
+    },
+    {
+      "year": 2012,
+      "kind": "legacy",
+      "title": "Still deadly",
+      "note": "Bullseye remains Daredevil's most dangerous foe."
+    }
+  ],
+  "heat": 60,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Bullseye_(comics)"
+  }
+}

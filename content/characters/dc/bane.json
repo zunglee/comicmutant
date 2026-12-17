@@ -1,0 +1,181 @@
+{
+  "slug": "bane",
+  "name": "Bane",
+  "realName": "Unknown (raised in Peña Duro prison)",
+  "universe": "dc",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "summary": "A prison-born genius who pumps himself full of the drug Venom. Bane is the villain who broke Batman's back, then took apart his whole rogues' gallery to do it.",
+  "origin": "Bane was born inside Peña Duro, a brutal prison on the Caribbean island of Santa Prisca, where he served his father's life sentence. He spent years reading, training and surviving, and he survived an experimental drug called Venom that boosts strength at a terrible price. Chuck Dixon, Doug Moench and Graham Nolan introduced him in Batman: Vengeance of Bane #1 in 1993. He is as dangerous in the brain as in the muscle: he worked out that Batman was Bruce Wayne through simple deduction and planned a campaign to wear the Dark Knight down before facing him.",
+  "creators": [
+    "Chuck Dixon (writer)",
+    "Doug Moench (writer)",
+    "Graham Nolan (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Batman: Vengeance of Bane",
+    "issue": "1",
+    "year": 1993
+  },
+  "powers": [
+    "Superhuman strength through Venom",
+    "Genius-level strategist",
+    "Elite hand-to-hand fighter",
+    "Deduced Batman's identity"
+  ],
+  "affiliations": [
+    "Secret Six",
+    "Suicide Squad",
+    "Birds of Prey",
+    "Santa Prisca Prison"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1993",
+      "title": "Vengeance of Bane",
+      "beat": "Bane arrives in a one-shot that shows his prison origin and his vow to defeat Batman, a hero he has only heard of in rumour."
+    },
+    {
+      "era": "Knightfall",
+      "years": "1993",
+      "title": "The breakout",
+      "beat": "Bane frees every inmate in Arkham Asylum so Batman will exhaust himself recapturing them, then arrives at Wayne Manor to finish the job."
+    },
+    {
+      "era": "Broken",
+      "years": "1993",
+      "title": "The back",
+      "beat": "In Batman #497 Bane breaks Batman's spine over his knee and leaves him crippled. Jean-Paul Valley later takes over the cowl."
+    },
+    {
+      "era": "Secret Six",
+      "years": "2005–2008",
+      "title": "Anti-villain",
+      "beat": "Bane joins the Secret Six and shows a code of honour and a surprising loyalty to his teammates."
+    },
+    {
+      "era": "Return to Gotham",
+      "years": "2017",
+      "title": "I Am Bane",
+      "beat": "Tom King's Batman run builds a long arc around Bane as a manipulator and a ruler of Gotham's underworld."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He worked out Batman's secret identity by deduction before Knightfall began.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "The Knightfall story ran across several Batman titles for months in 1993 and 1994, a landmark event for the character.",
+      "spice": 1
+    },
+    {
+      "type": "myth",
+      "text": "Venom is the only reason Bane is strong.",
+      "spice": 3
+    },
+    {
+      "type": "gossip",
+      "text": "His name, pronounced like the English word for a curse, suits a villain who is a living plague for Batman.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which story saw Bane break Batman's back?",
+      "options": [
+        "Knightfall",
+        "Hush",
+        "No Man's Land",
+        "Year One"
+      ],
+      "answer": 0,
+      "why": "Knightfall, 1993 and 1994."
+    },
+    {
+      "q": "What drug powers Bane?",
+      "options": [
+        "Joker Toxin",
+        "Venom",
+        "Fear Toxin",
+        "Mirakuru"
+      ],
+      "answer": 1,
+      "why": "A strength drug called Venom."
+    },
+    {
+      "q": "Where was Bane born?",
+      "options": [
+        "Arkham Asylum",
+        "Blackgate",
+        "Peña Duro in Santa Prisca",
+        "Belle Reve"
+      ],
+      "answer": 2,
+      "why": "The Peña Duro prison."
+    },
+    {
+      "q": "Who briefly replaces Batman after the injury?",
+      "options": [
+        "Dick Grayson",
+        "Tim Drake",
+        "Jason Todd",
+        "Jean-Paul Valley"
+      ],
+      "answer": 3,
+      "why": "Jean-Paul Valley, also called Azrael."
+    }
+  ],
+  "rivals": [
+    "batman",
+    "nightwing"
+  ],
+  "allies": [
+    "deathstroke",
+    "ras-al-ghul"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#5c1a1a",
+      "c2": "#c9c9a8",
+      "c3": "#7ac143"
+    },
+    "motif": "strength",
+    "mood": "dark",
+    "tagline": "He didn't fight Batman. He outlasted him."
+  },
+  "timeline": [
+    {
+      "year": 1993,
+      "kind": "debut",
+      "title": "Prison-born menace",
+      "note": "Batman: Vengeance of Bane #1 introduces Bane and his Venom-fuelled plan."
+    },
+    {
+      "year": 1993,
+      "kind": "turn",
+      "title": "Broken Bat",
+      "note": "Batman #497 shows Bane breaking Batman's back, a defining moment for both."
+    },
+    {
+      "year": 2005,
+      "kind": "comic",
+      "title": "Secret Six",
+      "note": "Bane joins the Secret Six in Villains United and reinvents himself as a stern antihero."
+    },
+    {
+      "year": 2017,
+      "kind": "legacy",
+      "title": "I Am Bane",
+      "note": "A Tom King storyline makes Bane the central enemy of a long Batman run."
+    }
+  ],
+  "heat": 85,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Bane_(character)"
+  }
+}

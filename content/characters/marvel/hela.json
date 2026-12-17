@@ -1,0 +1,165 @@
+{
+  "slug": "hela",
+  "name": "Hela",
+  "universe": "marvel",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "The Asgardian goddess of death, Hela rules the underworld of Hel and has long clashed with Thor and Odin.",
+  "origin": "Hela is the Asgardian goddess of death and ruler of Hel, where souls of the unworthy go. In Marvel's comics she is a daughter of Loki, not a sister of Thor as in the movies. Stan Lee, Larry Lieber and Jack Kirby introduced her in Journey into Mystery #102 in 1964, and she has plagued Thor ever since. She commands armies of the dead and can drain life with a touch, though she holds to old laws about death and often bargains with heroes.",
+  "creators": [
+    "Stan Lee (writer)",
+    "Larry Lieber (writer)",
+    "Jack Kirby (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Journey into Mystery",
+    "issue": "102",
+    "year": 1964
+  },
+  "powers": [
+    "Death touch",
+    "Rules Hel and the dead",
+    "Superhuman strength",
+    "Sorcery"
+  ],
+  "affiliations": [
+    "Hel",
+    "Asgardian gods"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1964",
+      "title": "Goddess of death",
+      "beat": "Hela appears in Journey into Mystery #102 and shows that she rules the realm of the dead."
+    },
+    {
+      "era": "Thor",
+      "years": "1960s",
+      "title": "Fighting Thor",
+      "beat": "She challenges Thor and Odin in many stories."
+    },
+    {
+      "era": "Hel",
+      "years": "1970s",
+      "title": "The dead",
+      "beat": "She uses armies of dead souls."
+    },
+    {
+      "era": "Ragnarok",
+      "years": "1980s",
+      "title": "Dark times",
+      "beat": "She is part of the apocalypse stories in Asgard."
+    },
+    {
+      "era": "Modern",
+      "years": "2000s",
+      "title": "Still queen of Hel",
+      "beat": "Modern stories explore her bargains."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "In the comics Hela is Loki's daughter.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "She debuted in Journey into Mystery #102.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Movie fans know her as Thor's sister, but that is not comic canon.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "She rules the realm of Hel.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What does Hela rule?",
+      "options": [
+        "Hel",
+        "Asgard",
+        "Midgard",
+        "Vanaheim"
+      ],
+      "answer": 0,
+      "why": "She rules Hel."
+    },
+    {
+      "q": "Who is Hela's father in the comics?",
+      "options": [
+        "Loki",
+        "Odin",
+        "Thor",
+        "Tyr"
+      ],
+      "answer": 0,
+      "why": "Loki."
+    },
+    {
+      "q": "Which comic introduced Hela?",
+      "options": [
+        "Journey into Mystery",
+        "X-Men",
+        "Avengers",
+        "Hulk"
+      ],
+      "answer": 0,
+      "why": "Journey into Mystery #102."
+    }
+  ],
+  "rivals": [
+    "thor"
+  ],
+  "allies": [
+    "loki"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#1f6a3a",
+      "c2": "#101010",
+      "c3": "#d4af37"
+    },
+    "motif": "shadow",
+    "mood": "dark",
+    "tagline": "Everyone comes to her in the end."
+  },
+  "timeline": [
+    {
+      "year": 1964,
+      "kind": "debut",
+      "title": "Journey into Mystery #102",
+      "note": "Hela debuts, created by Stan Lee, Larry Lieber and Jack Kirby."
+    },
+    {
+      "year": 1968,
+      "kind": "comic",
+      "title": "Thor feuds",
+      "note": "She keeps challenging Thor and Odin."
+    },
+    {
+      "year": 2008,
+      "kind": "turn",
+      "title": "Modern Asgard",
+      "note": "New Thor stories rework her role."
+    },
+    {
+      "year": 2017,
+      "kind": "legacy",
+      "title": "Still queen of death",
+      "note": "She remains Asgard's death goddess."
+    }
+  ],
+  "heat": 58,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Hela_(comics)"
+  }
+}

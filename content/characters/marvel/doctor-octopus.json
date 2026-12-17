@@ -1,0 +1,172 @@
+{
+  "slug": "doctor-octopus",
+  "name": "Doctor Octopus",
+  "realName": "Otto Octavius",
+  "universe": "marvel",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A brilliant nuclear scientist fused to four mechanical arms, Doctor Octopus is one of Spider-Man's smartest and deadliest foes.",
+  "origin": "Otto Octavius was a brilliant nuclear physicist until a lab accident fused a set of mechanical arms to his body. The arms respond to his thoughts and are strong enough to crush steel. Stan Lee and Steve Ditko introduced him in The Amazing Spider-Man #3 in 1963, and he has been Spider-Man's recurring nemesis ever since. He was a founding member of the Sinister Six, and he once became so close to Aunt May that he proposed marriage. In the 2010s he swapped minds with Peter Parker and briefly became the Superior Spider-Man.",
+  "creators": [
+    "Stan Lee (writer)",
+    "Steve Ditko (artist)"
+  ],
+  "firstAppearance": {
+    "title": "The Amazing Spider-Man",
+    "issue": "3",
+    "year": 1963
+  },
+  "powers": [
+    "Four telepathically controlled mechanical arms",
+    "Genius-level scientific mind",
+    "Strong tactician",
+    "Superhuman reach"
+  ],
+  "affiliations": [
+    "Sinister Six",
+    "Masters of Evil"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1963",
+      "title": "The first arch-foe",
+      "beat": "Doc Ock debuts in ASM #3 and quickly proves that Spider-Man's enemies can be as smart as he is."
+    },
+    {
+      "era": "Sinister Six",
+      "years": "1964",
+      "title": "Gathering the foes",
+      "beat": "Octavius leads the first Sinister Six in the Amazing Spider-Man Annual."
+    },
+    {
+      "era": "Aunt May",
+      "years": "1970s",
+      "title": "A softer side",
+      "beat": "He develops a strange romance with Aunt May, a plot that shows his human side."
+    },
+    {
+      "era": "Superior",
+      "years": "2012",
+      "title": "Mind swap",
+      "beat": "In Amazing Spider-Man #700 he swaps bodies with Peter Parker and becomes the Superior Spider-Man."
+    },
+    {
+      "era": "Return",
+      "years": "2010s",
+      "title": "Back in his body",
+      "beat": "Peter Parker returns, and Otto returns to his villain role, with a new respect for his enemy."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Doc Ock was the third supervillain Spider-Man faced in the comics, after the Chameleon and the Vulture.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He got engaged to Aunt May at one point.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "Many fans think he is Spider-Man's best villain because his arms make every fight different.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His Superior Spider-Man run ran for about two years of stories.",
+      "spice": 2
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How many mechanical arms does Doc Ock have?",
+      "options": [
+        "Two",
+        "Four",
+        "Six",
+        "Eight"
+      ],
+      "answer": 1,
+      "why": "Four."
+    },
+    {
+      "q": "Which issue began the Superior Spider-Man era?",
+      "options": [
+        "ASM #50",
+        "ASM #300",
+        "ASM #700",
+        "ASM #800"
+      ],
+      "answer": 2,
+      "why": "Amazing Spider-Man #700."
+    },
+    {
+      "q": "Who did Otto Octavius get engaged to?",
+      "options": [
+        "Mary Jane",
+        "Aunt May",
+        "Black Cat",
+        "Gwen Stacy"
+      ],
+      "answer": 1,
+      "why": "Aunt May."
+    }
+  ],
+  "rivals": [
+    "spider-man"
+  ],
+  "allies": [
+    "vulture",
+    "mysterio"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#2f7d2f",
+      "c2": "#d4af37",
+      "c3": "#101018"
+    },
+    "motif": "tech",
+    "mood": "dark",
+    "tagline": "Four arms, one grudge."
+  },
+  "timeline": [
+    {
+      "year": 1963,
+      "kind": "debut",
+      "title": "ASM #3",
+      "note": "Doc Ock makes his first appearance, by Stan Lee and Steve Ditko."
+    },
+    {
+      "year": 1964,
+      "kind": "comic",
+      "title": "Sinister Six",
+      "note": "He leads the original Sinister Six."
+    },
+    {
+      "year": 1994,
+      "kind": "screen",
+      "title": "Animated Spider-Man",
+      "note": "Spider-Man: The Animated Series makes him a recurring antagonist."
+    },
+    {
+      "year": 2012,
+      "kind": "turn",
+      "title": "Superior Spider-Man",
+      "note": "Amazing Spider-Man #700 puts Otto in Peter Parker's body."
+    },
+    {
+      "year": 2014,
+      "kind": "return",
+      "title": "Peter returns",
+      "note": "Peter Parker regains control and Otto returns to villainy."
+    }
+  ],
+  "heat": 70,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Doctor_Octopus"
+  }
+}

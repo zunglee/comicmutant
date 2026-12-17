@@ -1,0 +1,172 @@
+{
+  "slug": "kraven-the-hunter",
+  "name": "Kraven the Hunter",
+  "realName": "Sergei Kravinoff",
+  "universe": "marvel",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A Russian aristocrat obsessed with hunting the greatest prey, Kraven believes that beating Spider-Man will make him the best hunter alive.",
+  "origin": "Sergei Kravinoff left a life of noble privilege behind to hunt the world's deadliest animals, using a jungle potion that boosted his strength and senses. Stan Lee and Steve Ditko introduced him in The Amazing Spider-Man #15 in 1964, and he was soon after Spider-Man as the ultimate prey. He joined the original Sinister Six and spent years trying to claim his trophy. His best-known story is Kraven's Last Hunt in 1987, in which he buries Spider-Man alive, takes his place and then, having proved his point, ends his own life.",
+  "creators": [
+    "Stan Lee (writer)",
+    "Steve Ditko (artist)"
+  ],
+  "firstAppearance": {
+    "title": "The Amazing Spider-Man",
+    "issue": "15",
+    "year": 1964
+  },
+  "powers": [
+    "Peak human strength and speed",
+    "Master tracker and hunter",
+    "Expert with spears and knives",
+    "Jungle potion enhancements"
+  ],
+  "affiliations": [
+    "Sinister Six",
+    "Kravinoff family"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1964",
+      "title": "Hunting a hero",
+      "beat": "Kraven debuts in ASM #15 and chooses Spider-Man as the prey that will make his legend."
+    },
+    {
+      "era": "Sinister Six",
+      "years": "1964",
+      "title": "The first six",
+      "beat": "He joins the original Sinister Six."
+    },
+    {
+      "era": "Obsession",
+      "years": "1970s",
+      "title": "A hunter's code",
+      "beat": "He keeps coming back to Spider-Man, convinced that only victory will satisfy his pride."
+    },
+    {
+      "era": "Last Hunt",
+      "years": "1987",
+      "title": "The great story",
+      "beat": "In Kraven's Last Hunt he buries Spider-Man, wears his costume, and then ends his life."
+    },
+    {
+      "era": "Grim Hunt",
+      "years": "2010",
+      "title": "Family returns",
+      "beat": "In Grim Hunt the Kravinoff family brings Kraven back and drags Spider-Man into the hunt once more."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Kraven's Last Hunt is a famous 1987 Spider-Man story by J. M. DeMatteis and Mike Zeck.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "He is a founding Sinister Six member.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Many fans rate Last Hunt among the best Spider-Man stories ever.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "His family includes children who later take up hunting too.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is Kraven's real name?",
+      "options": [
+        "Sergei Kravinoff",
+        "Victor Creed",
+        "Flint Marko",
+        "Otto Octavius"
+      ],
+      "answer": 0,
+      "why": "Sergei Kravinoff."
+    },
+    {
+      "q": "Which 1987 story is Kraven best known for?",
+      "options": [
+        "The Last Hunt",
+        "Secret Wars",
+        "Civil War",
+        "Maximum Carnage"
+      ],
+      "answer": 0,
+      "why": "Kraven's Last Hunt."
+    },
+    {
+      "q": "What hero does Kraven hunt?",
+      "options": [
+        "Spider-Man",
+        "Thor",
+        "Hulk",
+        "Iron Man"
+      ],
+      "answer": 0,
+      "why": "Spider-Man."
+    }
+  ],
+  "rivals": [
+    "spider-man"
+  ],
+  "allies": [
+    "doctor-octopus",
+    "vulture"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#b8742a",
+      "c2": "#2a1a0a",
+      "c3": "#d4c74a"
+    },
+    "motif": "claw",
+    "mood": "dark",
+    "tagline": "The hunt ends only when someone is hanging on the wall."
+  },
+  "timeline": [
+    {
+      "year": 1964,
+      "kind": "debut",
+      "title": "ASM #15",
+      "note": "Kraven debuts, created by Stan Lee and Steve Ditko."
+    },
+    {
+      "year": 1964,
+      "kind": "comic",
+      "title": "Sinister Six",
+      "note": "He joins the original Sinister Six."
+    },
+    {
+      "year": 1987,
+      "kind": "death",
+      "title": "Kraven's Last Hunt",
+      "note": "In the classic story he buries Spider-Man alive, then ends his own life."
+    },
+    {
+      "year": 1994,
+      "kind": "screen",
+      "title": "Animated Spider-Man",
+      "note": "Spider-Man: The Animated Series features Kraven."
+    },
+    {
+      "year": 2010,
+      "kind": "return",
+      "title": "Grim Hunt",
+      "note": "The Kravinoff family brings Kraven back in Grim Hunt."
+    }
+  ],
+  "heat": 55,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Kraven_the_Hunter"
+  }
+}

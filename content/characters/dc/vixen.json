@@ -1,0 +1,160 @@
+{
+  "slug": "vixen",
+  "name": "Vixen",
+  "universe": "dc",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "realName": "Mari Jiwe McCabe",
+  "summary": "A hero who channels the power of any animal. Vixen draws on a mystic totem to borrow speed, strength and senses from the creatures of the Earth.",
+  "origin": "Mari McCabe is a model and former wildlife fighter from the fictional African country of Zambesi. She wields the Tantu Totem, which lets her take on the abilities of any animal. Gerry Conway and Bob Oksner introduced her in Action Comics #521 in 1981 in a story with Superman. She went on to join the Justice League, the Suicide Squad and other teams. She is considered one of the first Black superheroines in mainstream comics.",
+  "creators": [
+    "Gerry Conway (writer)",
+    "Bob Oksner (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Action Comics",
+    "issue": "521",
+    "year": 1981
+  },
+  "powers": [
+    "Animal-power channeling",
+    "Enhanced senses",
+    "Enhanced strength and speed",
+    "Skilled fighter"
+  ],
+  "affiliations": [
+    "Justice League",
+    "Justice League Detroit"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1981",
+      "title": "Action Comics #521",
+      "beat": "Vixen debuts in Action Comics #521 alongside Superman."
+    },
+    {
+      "era": "Justice League",
+      "years": "1984",
+      "title": "Detroit era",
+      "beat": "Vixen joins the Justice League during its Detroit period."
+    },
+    {
+      "era": "Vixen miniseries",
+      "years": "2008",
+      "title": "Return of the Lion",
+      "beat": "G. Willow Wilson writes the Vixen: Return of the Lion miniseries."
+    },
+    {
+      "era": "Ongoing",
+      "years": "2000s",
+      "title": "Justice League member",
+      "beat": "She keeps returning as a Justice League teammate in later eras."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "She is one of the first Black superheroines in mainstream comics.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "Her Tantu Totem is an artifact.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "In her day job Mari McCabe is a fashion model.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "The Tantu Totem is a mystic relic passed down through her family.",
+      "spice": 2
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What object gives Vixen her powers?",
+      "options": [
+        "Magic ring",
+        "Amulet of Anubis",
+        "Wand",
+        "Tantu Totem"
+      ],
+      "answer": 3,
+      "why": "The Tantu Totem."
+    },
+    {
+      "q": "Which hero debuted with Vixen in 1981?",
+      "options": [
+        "Superman",
+        "Batman",
+        "Flash",
+        "Aquaman"
+      ],
+      "answer": 0,
+      "why": "Superman."
+    },
+    {
+      "q": "Which author wrote Vixen: Return of the Lion?",
+      "options": [
+        "Brian Michael Bendis",
+        "G. Willow Wilson",
+        "Geoff Johns",
+        "Gail Simone"
+      ],
+      "answer": 1,
+      "why": "G. Willow Wilson."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "superman",
+    "batman",
+    "wonder-woman",
+    "black-canary"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#c27a1f",
+      "c2": "#1a1a1a",
+      "c3": "#2e8b57"
+    },
+    "motif": "nature",
+    "mood": "dark",
+    "tagline": "Borrows the strength of every wild thing."
+  },
+  "timeline": [
+    {
+      "year": 1981,
+      "kind": "debut",
+      "title": "Vixen",
+      "note": "Action Comics #521 introduces Vixen."
+    },
+    {
+      "year": 1984,
+      "kind": "turn",
+      "title": "Justice League Detroit",
+      "note": "Vixen joins the Justice League in the Detroit era."
+    },
+    {
+      "year": 2008,
+      "kind": "comic",
+      "title": "Return of the Lion",
+      "note": "G. Willow Wilson writes a Vixen miniseries."
+    },
+    {
+      "year": 2012,
+      "kind": "legacy",
+      "title": "New 52",
+      "note": "Vixen is reintroduced in the New 52 era."
+    }
+  ],
+  "heat": 40,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Vixen_(character)"
+  }
+}

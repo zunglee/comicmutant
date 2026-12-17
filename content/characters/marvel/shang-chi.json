@@ -1,0 +1,177 @@
+{
+  "slug": "shang-chi",
+  "name": "Shang-Chi",
+  "realName": "Shang-Chi",
+  "universe": "marvel",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "Marvel's Master of Kung Fu. Shang-Chi was raised to serve his father's criminal empire, then turned against it and became one of the world's greatest martial artists.",
+  "origin": "Shang-Chi debuted in Special Marvel Edition #15 in 1973, created by Steve Englehart and Jim Starlin, at a time when kung fu films and TV were hugely popular. In the original story he is trained from birth by his father, a master criminal, and sent out to kill, only to discover the truth and rebel. He is a quiet, disciplined fighter who prefers peace but can defeat armies, and his 1970s series Master of Kung Fu with Doug Moench and Paul Gulacy became a cult classic.",
+  "creators": [
+    "Steve Englehart (writer)",
+    "Jim Starlin (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Special Marvel Edition",
+    "issue": "15",
+    "year": 1973
+  },
+  "powers": [
+    "Master of many martial arts styles",
+    "Ability to read an opponent's moves",
+    "Peak human speed and agility",
+    "Skilled with traditional weapons"
+  ],
+  "affiliations": [
+    "Avengers",
+    "Secret Avengers",
+    "MI6"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1973",
+      "title": "Raised to kill",
+      "beat": "Shang-Chi learns his father is a criminal mastermind and breaks away from his path."
+    },
+    {
+      "era": "New title",
+      "years": "1974",
+      "title": "Master of Kung Fu",
+      "beat": "The series is retitled Master of Kung Fu and runs for almost a decade."
+    },
+    {
+      "era": "Moench and Gulacy",
+      "years": "1970s",
+      "title": "Spy thrillers",
+      "beat": "Doug Moench and Paul Gulacy turn Shang-Chi into the star of a moody spy-and-martial-arts series."
+    },
+    {
+      "era": "Avengers",
+      "years": "2010s",
+      "title": "Team player",
+      "beat": "He works alongside Marvel's Avengers teams as a respected fighter."
+    },
+    {
+      "era": "New era",
+      "years": "2020",
+      "title": "Gene Luen Yang's run",
+      "beat": "Writer Gene Luen Yang and artist Dike Ruan relaunch Shang-Chi with a fresh focus on his family."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Shang-Chi was created partly to ride the kung fu craze of the early 1970s.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Marvel first wanted to adapt the Kung Fu TV series, and when that fell through it launched Shang-Chi instead.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "His name can be translated as rising of the spirit.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "The long run of Master of Kung Fu by Doug Moench and Paul Gulacy is often called a high point of 1970s Marvel.",
+      "spice": 2
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is Shang-Chi's title in the comics?",
+      "options": [
+        "Master of Kung Fu",
+        "King of Wakanda",
+        "Sorcerer Supreme",
+        "First Avenger"
+      ],
+      "answer": 0,
+      "why": "The Master of Kung Fu."
+    },
+    {
+      "q": "In which decade did Shang-Chi first appear?",
+      "options": [
+        "2010s",
+        "1950s",
+        "1970s",
+        "1990s"
+      ],
+      "answer": 2,
+      "why": "He debuted in 1973."
+    },
+    {
+      "q": "Which writer-artist pair is famous for Master of Kung Fu?",
+      "options": [
+        "Stan Lee and Steve Ditko",
+        "Frank Miller and Klaus Janson",
+        "Doug Moench and Paul Gulacy",
+        "Chris Claremont and John Byrne"
+      ],
+      "answer": 2,
+      "why": "Doug Moench and Paul Gulacy."
+    },
+    {
+      "q": "Who wrote the 2020 Shang-Chi series?",
+      "options": [
+        "Gene Luen Yang",
+        "G. Willow Wilson",
+        "Jason Aaron",
+        "Brian Michael Bendis"
+      ],
+      "answer": 0,
+      "why": "Gene Luen Yang."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "spider-man",
+    "iron-man",
+    "captain-america"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#b3202a",
+      "c2": "#f3c969",
+      "c3": "#161616"
+    },
+    "motif": "strength",
+    "mood": "dark",
+    "tagline": "A thousand moves, one calm mind."
+  },
+  "timeline": [
+    {
+      "year": 1973,
+      "kind": "debut",
+      "title": "Special Marvel Edition #15",
+      "note": "Shang-Chi debuts, created by Steve Englehart and Jim Starlin."
+    },
+    {
+      "year": 1974,
+      "kind": "comic",
+      "title": "Master of Kung Fu",
+      "note": "He gets his own series, Master of Kung Fu, in 1974."
+    },
+    {
+      "year": 2010,
+      "kind": "turn",
+      "title": "Avenger",
+      "note": "Shang-Chi works with Marvel's Avengers teams in the 2010s."
+    },
+    {
+      "year": 2020,
+      "kind": "legacy",
+      "title": "New series",
+      "note": "Gene Luen Yang and Dike Ruan relaunch his story."
+    }
+  ],
+  "heat": 70,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Shang-Chi"
+  }
+}

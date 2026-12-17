@@ -1,0 +1,179 @@
+{
+  "slug": "miles-morales-spider-man",
+  "name": "Miles Morales (Spider-Man)",
+  "realName": "Miles Gonzalo Morales",
+  "universe": "marvel",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A Brooklyn teenager bitten by a spider who becomes Spider-Man. Miles Morales has venom blasts and invisibility alongside the classic Spidey skills.",
+  "origin": "Miles Morales debuted in Ultimate Fallout #4 in 2011, created by Brian Michael Bendis and Sara Pichelli, after the Ultimate Peter Parker's death. A Brooklyn teen of Black and Puerto Rican heritage, he is bitten by a genetically altered spider and becomes the new Spider-Man. He has Spidey's wall-crawling, plus a venom sting and the power to turn invisible. In 2015 he joins the main Marvel universe in the Secret Wars event. His black-and-red suit and heartfelt story make him a new face of Spider-Man.",
+  "creators": [
+    "Brian Michael Bendis (writer)",
+    "Sara Pichelli (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Ultimate Fallout",
+    "issue": "4",
+    "year": 2011
+  },
+  "powers": [
+    "Wall-crawling",
+    "Venom blast",
+    "Camouflage and invisibility",
+    "Spider-sense and agility"
+  ],
+  "affiliations": [
+    "Avengers",
+    "Champions"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "2011",
+      "title": "New Spider-Man",
+      "beat": "Miles debuts after the Ultimate Peter Parker dies."
+    },
+    {
+      "era": "Own series",
+      "years": "2011",
+      "title": "Ultimate Spider-Man",
+      "beat": "A new Ultimate Spider-Man series follows Miles."
+    },
+    {
+      "era": "Secret Wars",
+      "years": "2015",
+      "title": "Joining 616",
+      "beat": "Miles moves into the main Marvel universe after Secret Wars."
+    },
+    {
+      "era": "Avengers",
+      "years": "2015",
+      "title": "Team",
+      "beat": "He joins the Avengers."
+    },
+    {
+      "era": "Champions",
+      "years": "2016",
+      "title": "Young team",
+      "beat": "He co-founds the Champions."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Miles Morales is a Black and Puerto Rican teenager from Brooklyn.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "The design was reportedly influenced by fan campaigns around Donald Glover.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "His black suit with red webbing is one of the most popular Spider-Man designs.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His venom sting is a power the original Spider-Man does not have.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which city is Miles from?",
+      "options": [
+        "Brooklyn",
+        "Queens",
+        "Manhattan",
+        "Chicago"
+      ],
+      "answer": 0,
+      "why": "Brooklyn."
+    },
+    {
+      "q": "What special power does Miles have that Peter does not?",
+      "options": [
+        "Fire",
+        "Venom blast",
+        "Flight",
+        "Super strength"
+      ],
+      "answer": 1,
+      "why": "A venom blast."
+    },
+    {
+      "q": "In which comic did Miles debut?",
+      "options": [
+        "Spider-Man #1",
+        "Avengers #1",
+        "Ultimate Fallout #4",
+        "Amazing Fantasy #15"
+      ],
+      "answer": 2,
+      "why": "Ultimate Fallout #4."
+    },
+    {
+      "q": "Who created Miles?",
+      "options": [
+        "Lee and Ditko",
+        "Claremont and Byrne",
+        "Miller and Mazzucchelli",
+        "Bendis and Pichelli"
+      ],
+      "answer": 3,
+      "why": "Brian Michael Bendis and Sara Pichelli."
+    }
+  ],
+  "rivals": [
+    "green-goblin"
+  ],
+  "allies": [
+    "spider-man",
+    "iron-man",
+    "captain-america"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#101010",
+      "c2": "#d11f2d",
+      "c3": "#ffffff"
+    },
+    "motif": "web",
+    "mood": "dark",
+    "tagline": "Another Spider-Man. A whole new swing."
+  },
+  "timeline": [
+    {
+      "year": 2011,
+      "kind": "debut",
+      "title": "Ultimate Fallout #4",
+      "note": "Miles Morales debuts as the new Spider-Man.",
+      "with": "spider-man"
+    },
+    {
+      "year": 2011,
+      "kind": "comic",
+      "title": "Own series",
+      "note": "A new Ultimate Spider-Man series features Miles."
+    },
+    {
+      "year": 2015,
+      "kind": "turn",
+      "title": "Main universe",
+      "note": "Miles joins the main Marvel universe after Secret Wars."
+    },
+    {
+      "year": 2016,
+      "kind": "legacy",
+      "title": "Champions",
+      "note": "He helps found the Champions."
+    }
+  ],
+  "heat": 92,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Miles_Morales"
+  }
+}

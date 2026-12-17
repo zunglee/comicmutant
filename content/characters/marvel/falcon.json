@@ -1,0 +1,180 @@
+{
+  "slug": "falcon",
+  "name": "Falcon",
+  "realName": "Samuel Thomas Wilson",
+  "universe": "marvel",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A winged hero and Captain America's partner. Sam Wilson flies with mechanical wings and his falcon Redwing, and later takes up the Captain America shield.",
+  "origin": "The Falcon debuted in Captain America #117 in 1969, created by Stan Lee and Gene Colan, and is often called the first mainstream African-American superhero. Sam Wilson is a social worker from Harlem who teams up with Steve Rogers and gets a wing harness and a trained falcon, Redwing. He becomes a long-time partner of Captain America, and the title is renamed Captain America and the Falcon. In 2014, Sam becomes Captain America himself.",
+  "creators": [
+    "Stan Lee (writer)",
+    "Gene Colan (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Captain America",
+    "issue": "117",
+    "year": 1969
+  },
+  "powers": [
+    "Flight via mechanical wings",
+    "Telepathic bond with Redwing",
+    "Expert fighter",
+    "Skilled strategist"
+  ],
+  "affiliations": [
+    "Avengers",
+    "S.H.I.E.L.D."
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1969",
+      "title": "Partner",
+      "beat": "Sam Wilson debuts as Captain America's partner."
+    },
+    {
+      "era": "Duo",
+      "years": "1971",
+      "title": "Title change",
+      "beat": "The title becomes Captain America and the Falcon."
+    },
+    {
+      "era": "Avengers",
+      "years": "1979",
+      "title": "Team",
+      "beat": "Falcon becomes an Avenger."
+    },
+    {
+      "era": "Cap",
+      "years": "2014",
+      "title": "New Captain America",
+      "beat": "Sam takes up the Captain America mantle."
+    },
+    {
+      "era": "Own book",
+      "years": "2015",
+      "title": "Sam Wilson",
+      "beat": "Captain America: Sam Wilson launches."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He is often called the first mainstream African-American superhero in comics.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "His falcon, Redwing, is his companion and a trained bird.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "The 2014 change made headlines when Sam Wilson took over from Steve Rogers.",
+      "spice": 3
+    },
+    {
+      "type": "fact",
+      "text": "His wing harness is a mechanical set of red wings.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who was the Falcon's partner?",
+      "options": [
+        "Captain America",
+        "Iron Man",
+        "Thor",
+        "Hulk"
+      ],
+      "answer": 0,
+      "why": "Captain America."
+    },
+    {
+      "q": "What is the name of his falcon?",
+      "options": [
+        "Sparrow",
+        "Redwing",
+        "Soarer",
+        "Skyhawk"
+      ],
+      "answer": 1,
+      "why": "Redwing."
+    },
+    {
+      "q": "Who took over as Captain America in 2014?",
+      "options": [
+        "Tony Stark",
+        "Clint Barton",
+        "Sam Wilson",
+        "Bucky Barnes"
+      ],
+      "answer": 2,
+      "why": "Sam Wilson."
+    },
+    {
+      "q": "What did he do before becoming a hero?",
+      "options": [
+        "Soldier",
+        "Pilot",
+        "Doctor",
+        "Social worker"
+      ],
+      "answer": 3,
+      "why": "Social worker."
+    }
+  ],
+  "rivals": [
+    "red-skull"
+  ],
+  "allies": [
+    "captain-america",
+    "black-widow",
+    "iron-man"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#b3151f",
+      "c2": "#ffffff",
+      "c3": "#222222"
+    },
+    "motif": "speed",
+    "mood": "light",
+    "tagline": "Wings up, shield up."
+  },
+  "timeline": [
+    {
+      "year": 1969,
+      "kind": "debut",
+      "title": "Captain America #117",
+      "note": "The Falcon debuts as a partner for Captain America.",
+      "with": "captain-america"
+    },
+    {
+      "year": 1971,
+      "kind": "comic",
+      "title": "Co-title",
+      "note": "Captain America becomes Captain America and the Falcon."
+    },
+    {
+      "year": 2014,
+      "kind": "turn",
+      "title": "Sam becomes Cap",
+      "note": "Sam Wilson takes up the shield.",
+      "with": "captain-america"
+    },
+    {
+      "year": 2015,
+      "kind": "comic",
+      "title": "Sam Wilson series",
+      "note": "Captain America: Sam Wilson launches."
+    }
+  ],
+  "heat": 73,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Falcon_(comics)"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "slug": "john-constantine",
+  "name": "John Constantine",
+  "universe": "dc",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "realName": "John Constantine",
+  "summary": "A sarcastic occult detective from Liverpool. John Constantine is a trench-coated con man and mage who bluffs his way through magical disasters.",
+  "origin": "John Constantine is a working-class English warlock who cons demons and angels alike. He debuted in Swamp Thing #37 in 1985, created by Alan Moore, Stephen Bissette and John Totleben, and was reportedly modelled on the musician Sting. His own series, Hellblazer, began in 1988 and became the longest-running title of DC's Vertigo imprint. He is cynical, chain-smoking and often leaves friends worse off.",
+  "creators": [
+    "Alan Moore (writer)",
+    "Stephen R. Bissette (artist)",
+    "John Totleben (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Swamp Thing",
+    "issue": "37",
+    "year": 1985
+  },
+  "powers": [
+    "Skilled occultist and exorcist",
+    "Master con man",
+    "Sharp-witted",
+    "Knows the mystical underworld"
+  ],
+  "affiliations": [
+    "Justice League Dark",
+    "Sentinels of Magic"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1985",
+      "title": "Swamp Thing #37",
+      "beat": "Constantine first appears in Swamp Thing #37, guiding the hero through his journey."
+    },
+    {
+      "era": "Hellblazer",
+      "years": "1988",
+      "title": "Own series",
+      "beat": "Hellblazer #1 launches the character's own long-running series."
+    },
+    {
+      "era": "Dangerous Habits",
+      "years": "1991",
+      "title": "Garth Ennis",
+      "beat": "Garth Ennis writes Dangerous Habits, in which Constantine cheats the devils."
+    },
+    {
+      "era": "Justice League Dark",
+      "years": "2011",
+      "title": "New 52",
+      "beat": "He joins Justice League Dark in the New 52."
+    },
+    {
+      "era": "Final issue",
+      "years": "2013",
+      "title": "Hellblazer ends",
+      "beat": "Hellblazer ends with issue #300."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "His look was modelled on Sting.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "Hellblazer ran for 300 issues.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He was born in Liverpool and lives in London.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "Garth Ennis made him a cancer patient who outwitted devils.",
+      "spice": 2
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which musician inspired Constantine's look?",
+      "options": [
+        "Mick Jagger",
+        "David Bowie",
+        "Ozzy Osbourne",
+        "Sting"
+      ],
+      "answer": 3,
+      "why": "Sting."
+    },
+    {
+      "q": "In which comic did he debut?",
+      "options": [
+        "Swamp Thing #37",
+        "Batman #1",
+        "Detective Comics #27",
+        "Hellblazer #1"
+      ],
+      "answer": 0,
+      "why": "Swamp Thing #37."
+    },
+    {
+      "q": "What was his solo series called?",
+      "options": [
+        "Nightfall",
+        "Hellblazer",
+        "Dark Arts",
+        "Constantine"
+      ],
+      "answer": 1,
+      "why": "Hellblazer."
+    }
+  ],
+  "rivals": [],
+  "allies": [
+    "swamp-thing",
+    "zatanna",
+    "doctor-fate-kent-nelson",
+    "batman"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#c9a227",
+      "c2": "#1a1a1a",
+      "c3": "#8a8a8a"
+    },
+    "motif": "magic",
+    "mood": "dark",
+    "tagline": "Smoke, a smirk, and a plan that might work."
+  },
+  "timeline": [
+    {
+      "year": 1985,
+      "kind": "debut",
+      "title": "Constantine",
+      "note": "Swamp Thing #37 introduces John Constantine."
+    },
+    {
+      "year": 1988,
+      "kind": "comic",
+      "title": "Hellblazer",
+      "note": "Hellblazer #1 launches."
+    },
+    {
+      "year": 1991,
+      "kind": "comic",
+      "title": "Dangerous Habits",
+      "note": "Garth Ennis writes Dangerous Habits."
+    },
+    {
+      "year": 2013,
+      "kind": "turn",
+      "title": "End of Hellblazer",
+      "note": "Hellblazer ends with issue #300."
+    }
+  ],
+  "heat": 70,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/John_Constantine"
+  }
+}

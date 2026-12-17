@@ -1,0 +1,172 @@
+{
+  "slug": "modok",
+  "name": "MODOK",
+  "realName": "George Tarleton",
+  "universe": "marvel",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A scientist turned into a giant floating head, MODOK is the mad mind of A.I.M. and a bullying genius with a hovering chair.",
+  "origin": "MODOK stands for Mental Organism Designed Only for Killing. George Tarleton was an A.I.M. technician who was turned into a floating giant-headed supercomputer. Stan Lee and Jack Kirby introduced him in Tales of Suspense #93 in 1967 as a major foe for Captain America. He is arrogant and vicious, using mind blasts and machines, and A.I.M. under his leadership sells weapons to villains.",
+  "creators": [
+    "Stan Lee (writer)",
+    "Jack Kirby (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Tales of Suspense",
+    "issue": "93",
+    "year": 1967
+  },
+  "powers": [
+    "Psionic mind blasts",
+    "Genius intellect",
+    "Hovering chair with weapons",
+    "Leader of A.I.M."
+  ],
+  "affiliations": [
+    "A.I.M.",
+    "Masters of Evil"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1967",
+      "title": "The giant head",
+      "beat": "MODOK debuts in Tales of Suspense #93."
+    },
+    {
+      "era": "Leader",
+      "years": "1970s",
+      "title": "Running A.I.M.",
+      "beat": "He takes over A.I.M. and fights several heroes."
+    },
+    {
+      "era": "Feuds",
+      "years": "1980s",
+      "title": "Hulk and Captain America",
+      "beat": "He clashes with major heroes."
+    },
+    {
+      "era": "Comedy",
+      "years": "1990s",
+      "title": "Absurd villain",
+      "beat": "Writers lean into his silly design."
+    },
+    {
+      "era": "Modern",
+      "years": "2000s",
+      "title": "Still plotting",
+      "beat": "He appears in many Marvel events."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "MODOK stands for Mental Organism Designed Only for Killing.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He debuted in Tales of Suspense #93.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Fans love his goofy giant head.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "He leads A.I.M.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What does MODOK stand for?",
+      "options": [
+        "Mental Organism Designed Only for Killing",
+        "Master of Doom",
+        "Mighty Organic Doom",
+        "Mind of Death"
+      ],
+      "answer": 0,
+      "why": "Mental Organism Designed Only for Killing."
+    },
+    {
+      "q": "What organisation does MODOK lead?",
+      "options": [
+        "A.I.M.",
+        "S.H.I.E.L.D.",
+        "Hydra",
+        "Hellfire Club"
+      ],
+      "answer": 0,
+      "why": "A.I.M."
+    },
+    {
+      "q": "What carries MODOK around?",
+      "options": [
+        "A hovering chair",
+        "Wings",
+        "Robot legs",
+        "A cape"
+      ],
+      "answer": 0,
+      "why": "A hovering chair."
+    }
+  ],
+  "rivals": [
+    "captain-america",
+    "hulk"
+  ],
+  "allies": [
+    "red-skull"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#d4af37",
+      "c2": "#c8202a",
+      "c3": "#2a1a4a"
+    },
+    "motif": "mind",
+    "mood": "dark",
+    "tagline": "A brain so big it needed its own chair."
+  },
+  "timeline": [
+    {
+      "year": 1967,
+      "kind": "debut",
+      "title": "Tales of Suspense #93",
+      "note": "MODOK debuts, created by Stan Lee and Jack Kirby."
+    },
+    {
+      "year": 1970,
+      "kind": "comic",
+      "title": "A.I.M. leader",
+      "note": "He leads A.I.M."
+    },
+    {
+      "year": 1990,
+      "kind": "turn",
+      "title": "Goofy menace",
+      "note": "Comic writers lean into his silly design."
+    },
+    {
+      "year": 2010,
+      "kind": "legacy",
+      "title": "Still scheming",
+      "note": "He appears in many events."
+    },
+    {
+      "year": 2021,
+      "kind": "screen",
+      "title": "Animated series",
+      "note": "A stop-motion animated series stars MODOK."
+    }
+  ],
+  "heat": 52,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/M.O.D.O.K."
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "slug": "gambit",
+  "name": "Gambit",
+  "realName": "Remy Etienne LeBeau",
+  "universe": "marvel",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A Cajun thief with kinetic energy cards. Gambit charms, steals and fights with a bo staff, and his glowing red-on-black eyes mark him as a gambler with secrets.",
+  "origin": "Gambit appeared in Uncanny X-Men Annual #14 in 1990, with his full debut in Uncanny X-Men #266, from Chris Claremont and Jim Lee. Remy LeBeau is a New Orleans thief raised in the Thieves' Guild who charges objects, especially playing cards, with kinetic energy. He is charming, secretive and troubled by his past. He joins the X-Men and falls for Rogue. His mix of charm, danger and a long coat made him a 1990s favourite.",
+  "creators": [
+    "Chris Claremont (writer)",
+    "Jim Lee (artist)"
+  ],
+  "firstAppearance": {
+    "title": "The Uncanny X-Men",
+    "issue": "266",
+    "year": 1990
+  },
+  "powers": [
+    "Charges objects with kinetic energy",
+    "Master thief and card thrower",
+    "Skilled bo staff fighter",
+    "Charm and persuasion"
+  ],
+  "affiliations": [
+    "X-Men",
+    "Thieves' Guild"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1990",
+      "title": "Mystery thief",
+      "beat": "Gambit appears as a mysterious thief who joins the X-Men."
+    },
+    {
+      "era": "Joining the team",
+      "years": "1990",
+      "title": "Cajun in the mansion",
+      "beat": "He becomes a core X-Men member as the team starts a new era."
+    },
+    {
+      "era": "Rogue",
+      "years": "1990s",
+      "title": "A love story",
+      "beat": "Gambit and Rogue's relationship becomes a major X-Men thread."
+    },
+    {
+      "era": "Past revealed",
+      "years": "1990s",
+      "title": "The secret",
+      "beat": "Stories dive into his past with the Thieves' Guild and a dark secret."
+    },
+    {
+      "era": "Solo",
+      "years": "1999",
+      "title": "Gambit series",
+      "beat": "Gambit stars in his own solo comic series."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "His first name Remy and his Cajun accent make him instantly recognisable.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He debuted with a cameo in an annual and then fully in Uncanny X-Men #266.",
+      "spice": 1
+    },
+    {
+      "type": "gossip",
+      "text": "Jim Lee's artwork on the X-Men made Gambit an instant fan favourite.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His eyes glow red on black.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What does Gambit charge with energy?",
+      "options": [
+        "Playing cards",
+        "Swords",
+        "Arrows",
+        "Hammers"
+      ],
+      "answer": 0,
+      "why": "Playing cards."
+    },
+    {
+      "q": "Where is Gambit from?",
+      "options": [
+        "Chicago",
+        "New Orleans",
+        "Moscow",
+        "Paris"
+      ],
+      "answer": 1,
+      "why": "New Orleans."
+    },
+    {
+      "q": "Which weapon does he often carry besides cards?",
+      "options": [
+        "Bow",
+        "Whip",
+        "Bo staff",
+        "Axe"
+      ],
+      "answer": 2,
+      "why": "A bo staff."
+    },
+    {
+      "q": "Who is Gambit's love interest?",
+      "options": [
+        "Storm",
+        "Jean Grey",
+        "Psylocke",
+        "Rogue"
+      ],
+      "answer": 3,
+      "why": "Rogue."
+    }
+  ],
+  "rivals": [
+    "magneto"
+  ],
+  "allies": [
+    "rogue",
+    "wolverine",
+    "storm",
+    "cyclops"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#7a3b8f",
+      "c2": "#d83a7a",
+      "c3": "#4a2a1a"
+    },
+    "motif": "bolt",
+    "mood": "dark",
+    "tagline": "Never bet against a man who deals in charm."
+  },
+  "timeline": [
+    {
+      "year": 1990,
+      "kind": "debut",
+      "title": "Uncanny X-Men #266",
+      "note": "Gambit makes his full debut."
+    },
+    {
+      "year": 1991,
+      "kind": "comic",
+      "title": "X-Men #1",
+      "note": "He is part of the X-Men Blue Team in X-Men vol. 2 #1, drawn by Jim Lee.",
+      "with": "rogue"
+    },
+    {
+      "year": 1999,
+      "kind": "comic",
+      "title": "Solo series",
+      "note": "Gambit gets his own comic series."
+    },
+    {
+      "year": 2012,
+      "kind": "comic",
+      "title": "New solo book",
+      "note": "A new Gambit series launches with writer James Asmus and artist Clay Mann."
+    }
+  ],
+  "heat": 80,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Gambit_(character)"
+  }
+}

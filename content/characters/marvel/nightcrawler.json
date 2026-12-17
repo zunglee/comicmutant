@@ -1,0 +1,180 @@
+{
+  "slug": "nightcrawler",
+  "name": "Nightcrawler",
+  "realName": "Kurt Wagner",
+  "universe": "marvel",
+  "kind": "hero",
+  "medium": "comics",
+  "publisher": "Marvel Comics",
+  "summary": "A blue-furred, teleporting mutant with a swashbuckler's spirit. Nightcrawler is a former circus acrobat, a devout believer and one of the kindest X-Men.",
+  "origin": "Nightcrawler debuted in Giant-Size X-Men #1 in 1975, created by Len Wein and Dave Cockrum. Kurt Wagner is a German-born mutant with blue fur, golden eyes, a pointed tail and the ability to teleport in a puff of brimstone. Raised in a circus after being hunted for his looks, he becomes a joyful acrobat and swordsman who is also a man of faith. Although he looks like a demon, he is gentle and funny. He is the son of the shapeshifter Mystique.",
+  "creators": [
+    "Len Wein (writer)",
+    "Dave Cockrum (artist)"
+  ],
+  "firstAppearance": {
+    "title": "Giant-Size X-Men",
+    "issue": "1",
+    "year": 1975
+  },
+  "powers": [
+    "Teleportation",
+    "Wall-crawling and prehensile tail",
+    "Acrobat and swordsman",
+    "Shadow blending"
+  ],
+  "affiliations": [
+    "X-Men",
+    "Excalibur"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1975",
+      "title": "A new X-Men",
+      "beat": "Giant-Size X-Men #1 introduces Nightcrawler as part of a new international team."
+    },
+    {
+      "era": "Uncanny",
+      "years": "1975–1980",
+      "title": "Joining the team",
+      "beat": "Nightcrawler becomes a core member of the X-Men with Chris Claremont and Dave Cockrum."
+    },
+    {
+      "era": "Excalibur",
+      "years": "1988",
+      "title": "Moving to England",
+      "beat": "He joins the British team Excalibur, a series of lighter, adventurous stories."
+    },
+    {
+      "era": "Family secret",
+      "years": "Later",
+      "title": "Mystique",
+      "beat": "Stories reveal that his mother is Mystique."
+    },
+    {
+      "era": "Return",
+      "years": "2000s",
+      "title": "Back to the X-Men",
+      "beat": "He remains a fan favourite, and his faith and humour stay central."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "Despite his demonic look, Kurt is a devout Catholic who considers the priesthood in some stories.",
+      "spice": 2
+    },
+    {
+      "type": "fact",
+      "text": "Each teleport leaves a puff of smoke and a distinctive sound effect.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He debuted in a 1975 story that relaunched the X-Men as a new international team.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "His mother is Mystique, who has been a recurring X-Men foe.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is Nightcrawler's real name?",
+      "options": [
+        "Kurt Wagner",
+        "Remy LeBeau",
+        "Piotr Rasputin",
+        "Hank McCoy"
+      ],
+      "answer": 0,
+      "why": "Kurt Wagner."
+    },
+    {
+      "q": "What is his main power?",
+      "options": [
+        "Ice",
+        "Teleportation",
+        "Flight",
+        "Super-strength"
+      ],
+      "answer": 1,
+      "why": "Teleportation."
+    },
+    {
+      "q": "Which British team did he join?",
+      "options": [
+        "Captain Britain Corps",
+        "Defenders",
+        "Excalibur",
+        "Avengers"
+      ],
+      "answer": 2,
+      "why": "Excalibur."
+    },
+    {
+      "q": "Who is Nightcrawler's mother?",
+      "options": [
+        "Storm",
+        "Jean Grey",
+        "Emma Frost",
+        "Mystique"
+      ],
+      "answer": 3,
+      "why": "Mystique."
+    }
+  ],
+  "rivals": [
+    "magneto"
+  ],
+  "allies": [
+    "wolverine",
+    "storm",
+    "cyclops",
+    "professor-x"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#1f2f8b",
+      "c2": "#c8102e",
+      "c3": "#ffd23f"
+    },
+    "motif": "shadow",
+    "mood": "dark",
+    "tagline": "Gone in a puff of smoke, back with a grin."
+  },
+  "timeline": [
+    {
+      "year": 1975,
+      "kind": "debut",
+      "title": "Giant-Size X-Men #1",
+      "note": "Nightcrawler debuts as part of the new X-Men."
+    },
+    {
+      "year": 1975,
+      "kind": "comic",
+      "title": "Uncanny X-Men #94",
+      "note": "The new team, including Nightcrawler, takes over the regular series.",
+      "with": "wolverine"
+    },
+    {
+      "year": 1988,
+      "kind": "turn",
+      "title": "Excalibur",
+      "note": "Nightcrawler heads to Britain to join Excalibur."
+    },
+    {
+      "year": 2004,
+      "kind": "comic",
+      "title": "Own series",
+      "note": "Nightcrawler gets his own ongoing series."
+    }
+  ],
+  "heat": 76,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Nightcrawler_(comics)"
+  }
+}

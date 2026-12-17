@@ -1,0 +1,177 @@
+{
+  "slug": "solomon-grundy",
+  "name": "Solomon Grundy",
+  "realName": "Cyrus Gold",
+  "universe": "dc",
+  "kind": "villain",
+  "medium": "comics",
+  "publisher": "DC Comics",
+  "summary": "A hulking undead creature who was born on a Monday and has been dying ever since.",
+  "origin": "Solomon Grundy is a swamp-risen zombie named after a nursery rhyme. He first appeared in All-American Comics #61 in 1944, created by Alfred Bester and Paul Reinman. He is Cyrus Gold, a murdered businessman who returns from Slaughter Swamp as a pale, huge monster. He is immensely strong and his powers wax and wane with the day of the week.",
+  "creators": [
+    "Alfred Bester (writer)",
+    "Paul Reinman (artist)"
+  ],
+  "firstAppearance": {
+    "title": "All-American Comics",
+    "issue": "61",
+    "year": 1944
+  },
+  "powers": [
+    "Superhuman strength",
+    "Regeneration",
+    "Near-invulnerability",
+    "Immortality"
+  ],
+  "affiliations": [
+    "Legion of Doom",
+    "Injustice Society",
+    "Secret Society"
+  ],
+  "storyline": [
+    {
+      "era": "Debut",
+      "years": "1944",
+      "title": "Swamp monster",
+      "beat": "All-American Comics #61 introduces him."
+    },
+    {
+      "era": "Legion of Doom",
+      "years": "1978",
+      "title": "Super Friends",
+      "beat": "He joins the cartoon team."
+    },
+    {
+      "era": "Injustice",
+      "years": "2002",
+      "title": "League",
+      "beat": "He appears in the animated series."
+    },
+    {
+      "era": "Blackest Night",
+      "years": "2009",
+      "title": "Lantern",
+      "beat": "He is a Black Lantern in Blackest Night."
+    },
+    {
+      "era": "Modern",
+      "years": "2010s",
+      "title": "Monster",
+      "beat": "He remains a monster."
+    }
+  ],
+  "gossip": [
+    {
+      "type": "fact",
+      "text": "He debuted in 1944.",
+      "spice": 1
+    },
+    {
+      "type": "fact",
+      "text": "He is named from a rhyme.",
+      "spice": 1
+    },
+    {
+      "type": "myth",
+      "text": "He's just a zombie.",
+      "spice": 2
+    },
+    {
+      "type": "gossip",
+      "text": "He first fought Green Lantern.",
+      "spice": 1
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is his real name?",
+      "options": [
+        "Victor Fries",
+        "Floyd Lawton",
+        "Cyrus Gold",
+        "Basil Karlo"
+      ],
+      "answer": 2,
+      "why": "Cyrus Gold."
+    },
+    {
+      "q": "Which year did he debut?",
+      "options": [
+        "1960",
+        "1980",
+        "2000",
+        "1944"
+      ],
+      "answer": 3,
+      "why": "1944."
+    },
+    {
+      "q": "Where was he born?",
+      "options": [
+        "Slaughter Swamp",
+        "Atlantis",
+        "Gotham",
+        "Paris"
+      ],
+      "answer": 0,
+      "why": "Slaughter Swamp."
+    },
+    {
+      "q": "What day was he born?",
+      "options": [
+        "Friday",
+        "Monday",
+        "Sunday",
+        "Wednesday"
+      ],
+      "answer": 1,
+      "why": "Monday."
+    }
+  ],
+  "rivals": [
+    "green-lantern-hal-jordan"
+  ],
+  "allies": [
+    "lex-luthor"
+  ],
+  "theme": {
+    "palette": {
+      "c1": "#6a7a5a",
+      "c2": "#2a2a3a",
+      "c3": "#c9c9a8"
+    },
+    "motif": "strength",
+    "mood": "dark",
+    "tagline": "Born on a Monday. Still buried."
+  },
+  "timeline": [
+    {
+      "year": 1944,
+      "kind": "debut",
+      "title": "Swamp zombie",
+      "note": "All-American Comics #61 introduces him."
+    },
+    {
+      "year": 1978,
+      "kind": "screen",
+      "title": "Legion of Doom",
+      "note": "He joins the cartoon team."
+    },
+    {
+      "year": 2002,
+      "kind": "screen",
+      "title": "Injustice for All",
+      "note": "He appears in animation."
+    },
+    {
+      "year": 2009,
+      "kind": "comic",
+      "title": "Blackest Night",
+      "note": "He becomes a Black Lantern."
+    }
+  ],
+  "heat": 62,
+  "sources": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Solomon_Grundy"
+  }
+}
